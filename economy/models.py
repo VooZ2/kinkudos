@@ -216,11 +216,17 @@ class FamilySettings(models.Model):
 
     @property
     def display_name(self):
-        return f"{self.family_name.strip()} {str(_('Family'))}".strip()
+        name = self.family_name.strip()
+        if not name:
+            return str(_("Family"))
+        return str(_("%(name)s Family") % {"name": name})
 
     @property
     def header_name(self):
-        return f"{self.family_name.strip()} {str(_('family'))}".strip()
+        name = self.family_name.strip()
+        if not name:
+            return str(_("family"))
+        return str(_("%(name)s family") % {"name": name})
 
 
 class Theme(models.TextChoices):

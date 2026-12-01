@@ -117,6 +117,7 @@ LANGUAGE_CODE = os.environ.get("KINKUDOS_DEFAULT_LANGUAGE", "en")
 LANGUAGES = [
     ("en", _("English")),
     ("lt", _("Lithuanian")),
+    ("de", _("German")),
 ]
 LOCALE_PATHS = [BASE_DIR / "locale"]
 TIME_ZONE = "Europe/Vilnius"

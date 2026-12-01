@@ -1328,7 +1328,7 @@
       <span>GitHub</span>
     </a>
     <span aria-hidden="true">·</span>
-    <a href="{% if LANGUAGE_CODE == 'lt' %}https://docs.kinkudos.app/index.lt/{% else %}https://docs.kinkudos.app/{% endif %}" target="_blank" rel="noreferrer">
+    <a href="{% if LANGUAGE_CODE == 'lt' %}https://docs.kinkudos.app/index.lt/{% elif LANGUAGE_CODE == 'de' %}https://docs.kinkudos.app/index.de/{% else %}https://docs.kinkudos.app/{% endif %}" target="_blank" rel="noreferrer">
       <span class="footer-docs-long">{% translate "Documentation" %}</span><span class="footer-docs-short">{% translate "Docs" %}</span>
     </a>
     <span aria-hidden="true">·</span>

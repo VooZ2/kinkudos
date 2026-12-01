@@ -16,6 +16,12 @@ msgstr "%(family_display_name)s – slaptažodžio atkūrimas"
 msgid "%(name)s 4-digit PIN: "
 msgstr "%(name)s 4 skaitmenų PIN: "
 
+msgid "%(name)s Family"
+msgstr "%(name)s Šeima"
+
+msgid "%(name)s family"
+msgstr "%(name)s šeima"
+
 msgid "%(name)s gave you %(currency)s."
 msgstr "%(name)s tau padovanojo %(currency)s."
 
@@ -1443,6 +1449,9 @@ msgstr "Galerija"
 
 msgid "General"
 msgstr "Bendrieji"
+
+msgid "German"
+msgstr "Vokiečių"
 
 msgid "Get a new link"
 msgstr "Gauti naują nuorodą"

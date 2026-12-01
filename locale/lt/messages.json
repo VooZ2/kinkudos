@@ -1362,5 +1362,8 @@
   "Choose how long activity data and photos are kept.": "Pasirinkite, kiek laiko saugomi veiklos duomenys ir nuotraukos.",
   "Control network restrictions and device access.": "Valdykite tinklo ribojimus ir įrenginių prieigą.",
   "Configure email delivery and notifications.": "Konfigūruokite el. laiškų siuntimą ir pranešimus.",
-  "Protect the family database and uploaded photos.": "Apsaugokite šeimos duomenų bazę ir įkeltas nuotraukas."
+  "Protect the family database and uploaded photos.": "Apsaugokite šeimos duomenų bazę ir įkeltas nuotraukas.",
+  "%(name)s Family": "%(name)s Šeima",
+  "%(name)s family": "%(name)s šeima",
+  "German": "Vokiečių"
 }

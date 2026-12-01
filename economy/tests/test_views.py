@@ -56,9 +56,17 @@ class LanguageSelectionTests(TestCase):
         )
         self.assertContains(response, ">🇱🇹</span>", html=False)
         self.assertNotContains(response, "🇱🇹 LT</span>", html=False)
-        self.assertContains(response, 'class="language-switcher-option"', count=2, html=False)
+        self.assertContains(
+            response, 'class="language-switcher-option"', count=len(settings.LANGUAGES), html=False
+        )
         self.assertNotContains(response, "🇱🇹 LT", html=False)
         self.assertNotContains(response, "🇬🇧 EN", html=False)
+
+    def test_browser_german_is_used_without_saved_preference(self):
+        response = self.client.get(reverse("home"), HTTP_ACCEPT_LANGUAGE="de-DE,de;q=0.9")
+        self.assertContains(response, '<html lang="de">', html=False)
+        self.assertContains(response, "Kleine Aufgaben.")
+        self.assertContains(response, ">🇩🇪</span>", html=False)
 
     def test_saved_language_overrides_browser_and_persists(self):
         response = self.client.post(
@@ -82,6 +90,10 @@ class LanguageSelectionTests(TestCase):
         self.client.cookies[settings.LANGUAGE_COOKIE_NAME] = "lt"
         response = self.client.get(reverse("home"))
         self.assertContains(response, "Aurora šeima")
+
+        self.client.cookies[settings.LANGUAGE_COOKIE_NAME] = "de"
+        response = self.client.get(reverse("home"))
+        self.assertContains(response, "Familie Aurora")
 
     def test_language_menu_is_centred_under_its_button(self):
         stylesheet = Path(settings.BASE_DIR, "static/css/app.css").read_text(
@@ -914,7 +926,9 @@ class AccessAndWorkflowTests(TestCase):
             "settings-section-standalone",
             html=False,
         )
-        self.assertContains(response, 'class="language-switcher-option"', count=2, html=False)
+        self.assertContains(
+            response, 'class="language-switcher-option"', count=len(settings.LANGUAGES), html=False
+        )
         self.assertContains(response, "🇱🇹", html=False)
         self.assertContains(response, "🇬🇧", html=False)
         self.assertNotContains(response, "🇱🇹 LT", html=False)
