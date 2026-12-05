@@ -13,6 +13,7 @@ class Command(BaseCommand):
 
     def handle(self, *args, **options):
         call_command("purge_task_evidence")
+        call_command("retry_media_deletions")
         cutoff = timezone.now() - timedelta(days=1)
         counters, _ = AttemptCounter.objects.filter(window_start__lt=cutoff).delete()
         links, _ = DevicePairingLink.objects.filter(

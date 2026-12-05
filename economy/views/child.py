@@ -5,6 +5,7 @@ from uuid import uuid4
 from django.contrib import messages
 from django.core.exceptions import ValidationError
 from django.core.files.base import ContentFile
+from django.db import transaction
 from django.db.models import Count, Max, Q, Sum, Value
 from django.db.models.functions import Coalesce
 from django.http import FileResponse, Http404, JsonResponse
@@ -42,6 +43,7 @@ from economy.lottery import (
     purchase_lottery_ticket,
     reveal_lottery_ticket,
 )
+from economy.media_cleanup import queue_media_file_deletion
 from economy.models import (
     AssignedTask,
     AssignedTaskBatch,
@@ -946,10 +948,18 @@ def child_set_avatar(request):
     child = request.child
     old_name = child.avatar.name
     file_name = f"{slugify(child.name) or 'vaikas'}-{uuid4().hex}.webp"
-    child.avatar.save(file_name, ContentFile(avatar_bytes), save=False)
-    child.save(update_fields=["avatar"])
-    if old_name:
-        child.avatar.storage.delete(old_name)
+    new_name = ""
+    try:
+        child.avatar.save(file_name, ContentFile(avatar_bytes), save=False)
+        new_name = child.avatar.name
+        with transaction.atomic():
+            child.save(update_fields=["avatar"])
+            if old_name:
+                queue_media_file_deletion(old_name)
+    except Exception:
+        if new_name:
+            queue_media_file_deletion(new_name)
+        raise
     messages.success(request, _("Avatar changed."))
     return redirect(f"{reverse('child_dashboard')}#nustatymai")
 
@@ -962,6 +972,10 @@ def _delete_task_evidence(claim, *, mark_purged=False):
         if claim.evidence_thumbnail
         else None,
     ]
+    for item in names:
+        if item:
+            storage, name = item
+            storage.delete(name)
     claim.evidence_image = ""
     claim.evidence_thumbnail = ""
     if mark_purged:
@@ -973,10 +987,6 @@ def _delete_task_evidence(claim, *, mark_purged=False):
             *(["evidence_purged_at"] if mark_purged else []),
         ]
     )
-    for item in names:
-        if item:
-            storage, name = item
-            storage.delete(name)
 
 def _replace_task_evidence(claim, processed):
     old_names = [
@@ -988,30 +998,39 @@ def _replace_task_evidence(claim, processed):
         else None,
     ]
     identifier = uuid4().hex
-    claim.evidence_image.save(
-        f"{identifier}.webp",
-        ContentFile(processed.image),
-        save=False,
-    )
-    claim.evidence_thumbnail.save(
-        f"{identifier}-thumb.webp",
-        ContentFile(processed.thumbnail),
-        save=False,
-    )
-    claim.evidence_uploaded_at = timezone.now()
-    claim.evidence_purged_at = None
-    claim.save(
-        update_fields=[
-            "evidence_image",
-            "evidence_thumbnail",
-            "evidence_uploaded_at",
-            "evidence_purged_at",
-        ]
-    )
-    for item in old_names:
-        if item:
-            storage, name = item
-            storage.delete(name)
+    new_names = []
+    try:
+        claim.evidence_image.save(
+            f"{identifier}.webp",
+            ContentFile(processed.image),
+            save=False,
+        )
+        new_names.append(claim.evidence_image.name)
+        claim.evidence_thumbnail.save(
+            f"{identifier}-thumb.webp",
+            ContentFile(processed.thumbnail),
+            save=False,
+        )
+        new_names.append(claim.evidence_thumbnail.name)
+        with transaction.atomic():
+            claim.evidence_uploaded_at = timezone.now()
+            claim.evidence_purged_at = None
+            claim.save(
+                update_fields=[
+                    "evidence_image",
+                    "evidence_thumbnail",
+                    "evidence_uploaded_at",
+                    "evidence_purged_at",
+                ]
+            )
+            for item in old_names:
+                if item:
+                    _storage, name = item
+                    queue_media_file_deletion(name)
+    except Exception:
+        for name in new_names:
+            queue_media_file_deletion(name)
+        raise
 
 def child_avatar(request, child_id):
     child = get_object_or_404(ChildProfile, pk=child_id, is_active=True)

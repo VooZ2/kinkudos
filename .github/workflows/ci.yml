@@ -46,7 +46,7 @@ jobs:
           echo "docs_only=$docs_only" >> "$GITHUB_OUTPUT"
 
       - name: Set up Python 3.12
-        uses: actions/setup-python@0a5c61591373683505ea898e09a3ea4f39ef2b9c # v5
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: "3.12"
 
@@ -124,6 +124,29 @@ jobs:
           KINKUDOS_SECURE_SSL_REDIRECT: "false"
           KINKUDOS_DEVICE_PAIRING_REQUIRED: "false"
         run: python manage.py test
+
+      - name: Build and smoke-test container without publishing
+        if: steps.changes.outputs.docs_only == 'false'
+        shell: bash
+        run: |
+          docker build --tag kinkudos:ci .
+          container_name=kinkudos-ci-smoke
+          trap 'docker rm --force "$container_name" >/dev/null 2>&1 || true' EXIT
+          docker run --detach --name "$container_name" \
+            --publish 127.0.0.1:8000:8000 \
+            --env KINKUDOS_DEBUG=false \
+            --env KINKUDOS_SECRET_KEY=ci-test-only-9Fq7wR2mX8vK4pL6sN1cD5hJ3tB0zA7yE9uQ \
+            --env KINKUDOS_ALLOWED_HOSTS=127.0.0.1 \
+            --env KINKUDOS_SECURE_SSL_REDIRECT=false \
+            kinkudos:ci
+          for attempt in $(seq 1 30); do
+            if curl --silent --fail http://127.0.0.1:8000/health/; then
+              exit 0
+            fi
+            sleep 2
+          done
+          docker logs "$container_name"
+          exit 1
 
       - name: Install documentation build dependencies
         if: steps.changes.outputs.docs_only == 'true'
