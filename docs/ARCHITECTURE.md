@@ -251,7 +251,11 @@ parent-approved; one pending request per child at a time.
 paired child device (exactly one owner, enforced by a DB constraint). Browser
 endpoints must be public HTTPS URLs with bounded, structurally valid Web Push
 keys; hostname endpoints are resolved and every address must be globally
-routable (literal private IPs and special local names are rejected).
+routable both when saved and immediately before delivery. Delivery pins the
+connection to one of the checked public IP addresses while preserving the
+endpoint hostname for the HTTP Host header and verified TLS certificate.
+Proxies and redirects are disabled, and literal private IPs and special local
+names are rejected.
 Subscription counts are bounded per parent and child device. Parent
 queries include only active users. Parents are notified of new/revised task
 submissions, reward requests, suggestions, and birthday-change requests;
@@ -279,6 +283,11 @@ delivery is best-effort after the database commit on a short-lived background
 thread, with a hard per-endpoint timeout; push failures must not fail the user
 action. Push subscriptions are available to both parent and child sessions.
 iOS requires the app to be added to the home screen for Web Push to work.
+
+When avatar or task-evidence files are replaced, their model references update
+atomically with durable cleanup records for the old private files. Storage
+deletion runs after commit; failed deletions stay queued and are retried by
+daily maintenance.
 
 Application URL paths are canonical, lowercase English paths using kebab-case
 where needed and do not change with the selected interface language. Named URL

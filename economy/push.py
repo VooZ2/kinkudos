@@ -9,6 +9,7 @@ from django.utils.translation import gettext as _
 from pywebpush import WebPushException, webpush
 
 from .models import PushSubscription
+from .push_transport import NoRedirectPushSession
 from .templatetags.economy_tags import currency_unit, theme_text
 
 logger = logging.getLogger(__name__)
@@ -43,18 +44,20 @@ def _deliver_webpush(data, subscription_rows):
     try:
         for row in subscription_rows:
             try:
-                webpush(
-                    subscription_info={
-                        "endpoint": row["endpoint"],
-                        "keys": {"p256dh": row["p256dh"], "auth": row["auth"]},
-                    },
-                    data=data,
-                    vapid_private_key=settings.VAPID_PRIVATE_KEY,
-                    vapid_claims={"sub": settings.VAPID_SUBJECT},
-                    ttl=86400,
-                    # Never block a request worker forever on a blackholed push endpoint.
-                    timeout=10,
-                )
+                with NoRedirectPushSession() as session:
+                    webpush(
+                        subscription_info={
+                            "endpoint": row["endpoint"],
+                            "keys": {"p256dh": row["p256dh"], "auth": row["auth"]},
+                        },
+                        data=data,
+                        vapid_private_key=settings.VAPID_PRIVATE_KEY,
+                        vapid_claims={"sub": settings.VAPID_SUBJECT},
+                        ttl=86400,
+                        # Never block a request worker forever on a blackholed push endpoint.
+                        timeout=10,
+                        requests_session=session,
+                    )
             except WebPushException as exc:
                 status_code = getattr(getattr(exc, "response", None), "status_code", None)
                 if status_code in {404, 410}:

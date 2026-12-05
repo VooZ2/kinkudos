@@ -396,6 +396,20 @@ class ReleaseDeploymentTests(SimpleTestCase):
         self.assertIn('KINKUDOS_DEBUG: "false"', migration_check)
         self.assertIn("KINKUDOS_SECRET_KEY: ci-test-only-", migration_check)
 
+    def test_pull_request_ci_builds_and_smokes_container_without_publishing(self):
+        workflow = (ROOT / ".github" / "workflows" / "ci.yml").read_text(
+            encoding="utf-8"
+        )
+        container_check = workflow.split(
+            "      - name: Build and smoke-test container without publishing\n", 1
+        )[1].split("      - name:", 1)[0]
+
+        self.assertIn("docker build --tag kinkudos:ci .", container_check)
+        self.assertIn("docker run --detach --name", container_check)
+        self.assertIn("http://127.0.0.1:8000/health/", container_check)
+        self.assertNotIn("docker push", container_check)
+        self.assertNotIn("--push", container_check)
+
     def test_legacy_hostinger_caddy_profile_is_removed(self):
         legacy_paths = (
             "Caddyfile.hostinger",

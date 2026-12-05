@@ -11,8 +11,18 @@ from django.urls import reverse
 from django.utils import timezone
 from PIL import Image
 
-from economy.models import ChildProfile, FamilySettings, LedgerEntry, RequestStatus, Task, TaskClaim
+from economy.images import ProcessedEvidence
+from economy.models import (
+    ChildProfile,
+    FamilySettings,
+    LedgerEntry,
+    PendingMediaDeletion,
+    RequestStatus,
+    Task,
+    TaskClaim,
+)
 from economy.services import approve_task_claim
+from economy.views.child import _replace_task_evidence
 
 
 class TaskEvidenceWorkflowTests(TestCase):
@@ -314,6 +324,90 @@ class TaskEvidenceWorkflowTests(TestCase):
         self.assertEqual(claim.status, RequestStatus.PENDING)
         self.assertFalse(storage.exists(full_name))
         self.assertFalse(storage.exists(thumbnail_name))
+
+    def test_replacing_evidence_queues_old_private_files_for_retry(self):
+        self.client.post(
+            reverse("child_submit_task", args=[self.task.pk]),
+            {"proof": self.photo()},
+        )
+        claim = TaskClaim.objects.get()
+        old_names = (claim.evidence_image.name, claim.evidence_thumbnail.name)
+        storage = claim.evidence_image.storage
+
+        self.client.logout()
+        self.client.login(username="parent", password="Safe-visual-test-123!")
+        self.client.post(
+            reverse("parent_decide_task", args=[claim.pk, "revise"]),
+            {"reason": "Please add a note."},
+        )
+        self.client.logout()
+        session = self.client.session
+        session["child_id"] = self.child.pk
+        session.save()
+
+        with (
+            patch.object(storage, "delete", side_effect=OSError("storage unavailable")),
+            self.captureOnCommitCallbacks(execute=True),
+        ):
+            response = self.client.post(
+                reverse("child_resubmit_task", args=[claim.pk]),
+                {"proof": self.photo(), "child_note": "Done."},
+            )
+
+        self.assertEqual(response.status_code, 302)
+        claim.refresh_from_db()
+        new_names = (claim.evidence_image.name, claim.evidence_thumbnail.name)
+        self.assertNotEqual(new_names, old_names)
+        self.assertTrue(all(storage.exists(name) for name in old_names))
+        self.assertTrue(all(storage.exists(name) for name in new_names))
+        self.assertEqual(
+            set(
+                PendingMediaDeletion.objects.values_list("name", flat=True)
+            ),
+            set(old_names),
+        )
+
+        call_command("retry_media_deletions")
+
+        claim.refresh_from_db()
+        self.assertEqual(
+            (claim.evidence_image.name, claim.evidence_thumbnail.name),
+            new_names,
+        )
+        self.assertTrue(all(storage.exists(name) for name in new_names))
+        self.assertFalse(any(storage.exists(name) for name in old_names))
+        self.assertFalse(PendingMediaDeletion.objects.exists())
+
+    def test_failed_evidence_update_keeps_old_files_and_queues_new_files(self):
+        self.client.post(
+            reverse("child_submit_task", args=[self.task.pk]),
+            {"proof": self.photo()},
+        )
+        claim = TaskClaim.objects.get()
+        old_names = (claim.evidence_image.name, claim.evidence_thumbnail.name)
+        storage = claim.evidence_image.storage
+        replacement = ProcessedEvidence(image=b"new-image", thumbnail=b"new-thumb")
+
+        with patch.object(TaskClaim, "save", side_effect=OSError("database unavailable")):
+            with self.assertRaisesMessage(OSError, "database unavailable"):
+                _replace_task_evidence(claim, replacement)
+
+        queued_names = set(PendingMediaDeletion.objects.values_list("name", flat=True))
+        self.assertEqual(len(queued_names), 2)
+        self.assertTrue(queued_names.isdisjoint(old_names))
+        self.assertTrue(all(storage.exists(name) for name in old_names))
+        self.assertTrue(all(storage.exists(name) for name in queued_names))
+
+        call_command("retry_media_deletions")
+
+        claim.refresh_from_db()
+        self.assertEqual(
+            (claim.evidence_image.name, claim.evidence_thumbnail.name),
+            old_names,
+        )
+        self.assertTrue(all(storage.exists(name) for name in old_names))
+        self.assertFalse(any(storage.exists(name) for name in queued_names))
+        self.assertFalse(PendingMediaDeletion.objects.exists())
 
 
 class ChildClaimNoteTests(TestCase):

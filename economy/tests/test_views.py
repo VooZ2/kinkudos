@@ -10,6 +10,7 @@ from django.contrib.auth import get_user_model
 from django.contrib.auth.hashers import check_password
 from django.core import mail
 from django.core.files.uploadedfile import SimpleUploadedFile
+from django.core.management import call_command
 from django.test import Client, TestCase, override_settings
 from django.urls import reverse
 from django.utils import timezone
@@ -21,6 +22,7 @@ from economy.models import (
     FamilySettings,
     LedgerKind,
     PenaltyTemplate,
+    PendingMediaDeletion,
     Proposal,
     ProposalType,
     PushSubscription,
@@ -2011,6 +2013,65 @@ class AccessAndWorkflowTests(TestCase):
                 )
                 self.assertEqual(avatar_response.status_code, 200)
                 self.assertEqual(avatar_response["Content-Type"], "image/webp")
+
+    def test_avatar_replacement_queues_old_private_file_for_retry(self):
+        with tempfile.TemporaryDirectory() as media_root:
+            with override_settings(MEDIA_ROOT=media_root):
+                self.login_child(self.child_one, "1234")
+                first_bytes = BytesIO()
+                Image.new("RGB", (64, 64), "#7c3aed").save(first_bytes, format="PNG")
+                self.client.post(
+                    reverse("child_set_avatar"),
+                    {
+                        "avatar": SimpleUploadedFile(
+                            "first.png",
+                            first_bytes.getvalue(),
+                            content_type="image/png",
+                        )
+                    },
+                )
+                self.child_one.refresh_from_db()
+                old_name = self.child_one.avatar.name
+                storage = self.child_one.avatar.storage
+
+                second_bytes = BytesIO()
+                Image.new("RGB", (64, 64), "#be123c").save(second_bytes, format="PNG")
+                with (
+                    patch.object(
+                        storage,
+                        "delete",
+                        side_effect=OSError("storage unavailable"),
+                    ),
+                    self.captureOnCommitCallbacks(execute=True),
+                ):
+                    response = self.client.post(
+                        reverse("child_set_avatar"),
+                        {
+                            "avatar": SimpleUploadedFile(
+                                "second.png",
+                                second_bytes.getvalue(),
+                                content_type="image/png",
+                            )
+                        },
+                    )
+
+                self.assertEqual(response.status_code, 302)
+                self.child_one.refresh_from_db()
+                new_name = self.child_one.avatar.name
+                self.assertNotEqual(new_name, old_name)
+                self.assertTrue(storage.exists(old_name))
+                self.assertTrue(storage.exists(new_name))
+                self.assertTrue(
+                    PendingMediaDeletion.objects.filter(name=old_name).exists()
+                )
+
+                call_command("retry_media_deletions")
+
+                self.child_one.refresh_from_db()
+                self.assertEqual(self.child_one.avatar.name, new_name)
+                self.assertFalse(storage.exists(old_name))
+                self.assertTrue(storage.exists(new_name))
+                self.assertFalse(PendingMediaDeletion.objects.exists())
 
     def test_child_can_upload_iphone_heic_avatar(self):
         image_bytes = BytesIO()
