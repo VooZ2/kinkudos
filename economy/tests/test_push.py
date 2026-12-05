@@ -42,6 +42,7 @@ from economy.push import (
     notify_reward_request,
     notify_task_decision,
 )
+from economy.push_transport import NoRedirectPushSession, PinnedPushAdapter
 
 
 class SyncPushDeliveryMixin:
@@ -187,6 +188,10 @@ class ChildDecisionPushTests(SyncPushDeliveryMixin, TestCase):
 
         webpush.assert_called_once()
         self.assertEqual(webpush.call_args.kwargs["timeout"], 10)
+        session = webpush.call_args.kwargs["requests_session"]
+        self.assertIsInstance(session, NoRedirectPushSession)
+        self.assertFalse(session.trust_env)
+        self.assertIsInstance(session.get_adapter("https://"), PinnedPushAdapter)
 
     @patch("economy.push.webpush")
     def test_task_decision_targets_only_the_affected_child(self, webpush):

@@ -10,6 +10,7 @@ from django.contrib.auth import get_user_model
 from django.contrib.auth.hashers import check_password
 from django.core import mail
 from django.core.files.uploadedfile import SimpleUploadedFile
+from django.core.management import call_command
 from django.test import Client, TestCase, override_settings
 from django.urls import reverse
 from django.utils import timezone
@@ -21,6 +22,7 @@ from economy.models import (
     FamilySettings,
     LedgerKind,
     PenaltyTemplate,
+    PendingMediaDeletion,
     Proposal,
     ProposalType,
     PushSubscription,
@@ -78,6 +80,11 @@ class LanguageSelectionTests(TestCase):
         self.assertEqual(response.cookies[settings.LANGUAGE_COOKIE_NAME].value, "en")
         response = self.client.get(reverse("home"), HTTP_ACCEPT_LANGUAGE="lt")
         self.assertContains(response, "A shared family space")
+
+    def test_browser_brazilian_portuguese_is_used_without_saved_preference(self):
+        response = self.client.get(reverse("home"), HTTP_ACCEPT_LANGUAGE="pt-BR,pt;q=0.9")
+        self.assertContains(response, '<html lang="pt-br">', html=False)
+        self.assertContains(response, "Pequenas tarefas.")
 
     def test_family_name_is_combined_with_localized_family_label(self):
         family = FamilySettings.load()
@@ -913,7 +920,7 @@ class AccessAndWorkflowTests(TestCase):
     def test_parent_dashboard_has_v060_labels_and_collapsed_catalogs(self):
         self.client.login(username="tevai", password=self.parent_password)
         response = self.client.get(reverse("parent_dashboard"))
-        self.assertContains(response, "v26.8.4")
+        self.assertContains(response, "v26.8.5")
         self.assertContains(response, f'href="{reverse("changelog")}"', html=False)
         self.assertContains(response, "taškai")
         self.assertContains(response, "Kreditas -100")
@@ -1000,7 +1007,7 @@ class AccessAndWorkflowTests(TestCase):
         self.assertContains(response, 'class="topbar landing-topbar"', html=False)
         self.assertContains(response, 'class="site-footer"', html=False)
         self.assertContains(response, 'class="footer-product">KinKudos · ', html=False)
-        self.assertContains(response, "v26.8.4")
+        self.assertContains(response, "v26.8.5")
         self.assertContains(response, "Dokumentacija")
         self.assertContains(response, "https://docs.kinkudos.app/index.lt/")
         self.assertContains(response, "https://github.com/VooZ2/kinkudos")
@@ -1413,10 +1420,10 @@ class AccessAndWorkflowTests(TestCase):
         self.assertEqual(response.status_code, 200)
         self.assertContains(response, "Kas naujo?")
         self.assertContains(response, "Kas pataisyta?")
-        self.assertContains(response, "v26.8.4")
+        self.assertContains(response, "v26.8.5")
         self.assertContains(response, "Dabartinė versija")
         current_release = response.context["releases"][0]
-        self.assertEqual(current_release["version"], "26.8.4")
+        self.assertEqual(current_release["version"], "26.8.5")
         self.assertEqual(len(response.context["releases"]), 5)
         self.assertEqual(response.context["release_page"].paginator.per_page, 5)
         current_copy = " ".join(current_release["new"] + current_release["fixed"]).lower()
@@ -1424,7 +1431,7 @@ class AccessAndWorkflowTests(TestCase):
         self.assertNotIn("demo", current_copy)
         next_page = self.client.get(reverse("changelog"), {"page": 2})
         self.assertEqual(next_page.status_code, 200)
-        self.assertNotContains(next_page, "<h2>v26.8.4</h2>", html=False)
+        self.assertNotContains(next_page, "<h2>v26.8.5</h2>", html=False)
         self.assertContains(next_page, "Pakeitimų istorijos puslapiai")
 
     def test_parent_can_create_another_parent_account(self):
@@ -2026,6 +2033,65 @@ class AccessAndWorkflowTests(TestCase):
                 self.assertEqual(avatar_response.status_code, 200)
                 self.assertEqual(avatar_response["Content-Type"], "image/webp")
 
+    def test_avatar_replacement_queues_old_private_file_for_retry(self):
+        with tempfile.TemporaryDirectory() as media_root:
+            with override_settings(MEDIA_ROOT=media_root):
+                self.login_child(self.child_one, "1234")
+                first_bytes = BytesIO()
+                Image.new("RGB", (64, 64), "#7c3aed").save(first_bytes, format="PNG")
+                self.client.post(
+                    reverse("child_set_avatar"),
+                    {
+                        "avatar": SimpleUploadedFile(
+                            "first.png",
+                            first_bytes.getvalue(),
+                            content_type="image/png",
+                        )
+                    },
+                )
+                self.child_one.refresh_from_db()
+                old_name = self.child_one.avatar.name
+                storage = self.child_one.avatar.storage
+
+                second_bytes = BytesIO()
+                Image.new("RGB", (64, 64), "#be123c").save(second_bytes, format="PNG")
+                with (
+                    patch.object(
+                        storage,
+                        "delete",
+                        side_effect=OSError("storage unavailable"),
+                    ),
+                    self.captureOnCommitCallbacks(execute=True),
+                ):
+                    response = self.client.post(
+                        reverse("child_set_avatar"),
+                        {
+                            "avatar": SimpleUploadedFile(
+                                "second.png",
+                                second_bytes.getvalue(),
+                                content_type="image/png",
+                            )
+                        },
+                    )
+
+                self.assertEqual(response.status_code, 302)
+                self.child_one.refresh_from_db()
+                new_name = self.child_one.avatar.name
+                self.assertNotEqual(new_name, old_name)
+                self.assertTrue(storage.exists(old_name))
+                self.assertTrue(storage.exists(new_name))
+                self.assertTrue(
+                    PendingMediaDeletion.objects.filter(name=old_name).exists()
+                )
+
+                call_command("retry_media_deletions")
+
+                self.child_one.refresh_from_db()
+                self.assertEqual(self.child_one.avatar.name, new_name)
+                self.assertFalse(storage.exists(old_name))
+                self.assertTrue(storage.exists(new_name))
+                self.assertFalse(PendingMediaDeletion.objects.exists())
+
     def test_child_can_upload_iphone_heic_avatar(self):
         image_bytes = BytesIO()
         Image.new("RGB", (640, 960), "#be123c").save(image_bytes, format="HEIF")
@@ -2089,10 +2155,10 @@ class AccessAndWorkflowTests(TestCase):
         home = self.client.get(reverse("home"))
         self.assertContains(
             home,
-            '/static/icons/favicon-32.png?v=26.8.4',
+            '/static/icons/favicon-32.png?v=26.8.5',
         )
-        self.assertContains(home, "/static/css/app.css?v=26.8.4")
-        self.assertContains(home, "/static/js/app.js?v=26.8.4")
+        self.assertContains(home, "/static/css/app.css?v=26.8.5")
+        self.assertContains(home, "/static/js/app.js?v=26.8.5")
         manifest = self.client.get(reverse("manifest"))
         self.assertEqual(manifest.status_code, 200)
         self.assertEqual(manifest.json()["display"], "standalone")
@@ -2100,11 +2166,11 @@ class AccessAndWorkflowTests(TestCase):
         self.assertEqual(manifest.json()["theme_color"], "#4C1D95")
         self.assertEqual(
             manifest.json()["icons"][0]["src"],
-            "/static/icons/icon-192.png?v=26.8.4",
+            "/static/icons/icon-192.png?v=26.8.5",
         )
         worker = self.client.get(reverse("service_worker"))
         self.assertEqual(worker.status_code, 200)
-        self.assertContains(worker, "/static/icons/icon-192.png?v=26.8.4")
+        self.assertContains(worker, "/static/icons/icon-192.png?v=26.8.5")
         self.assertContains(worker, 'self.addEventListener("push"', html=False)
         self.assertContains(worker, 'self.addEventListener("notificationclick"', html=False)
         self.assertNotContains(worker, 'self.addEventListener("fetch"', html=False)

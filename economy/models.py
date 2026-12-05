@@ -1352,6 +1352,23 @@ class FeedbackReport(models.Model):
         ]
 
 
+class PendingMediaDeletion(models.Model):
+    """Durable retry record for private files no longer referenced by a model."""
+
+    storage_alias = models.CharField(max_length=64, default="default")
+    name = models.CharField(max_length=1024)
+    created_at = models.DateTimeField(auto_now_add=True)
+
+    class Meta:
+        ordering = ["created_at", "pk"]
+        constraints = [
+            models.UniqueConstraint(
+                fields=["storage_alias", "name"],
+                name="pending_media_deletion_unique_file",
+            )
+        ]
+
+
 CAREGIVER_INVITE_LIFETIME = timedelta(hours=6)
 CAREGIVER_LOGIN_CODE_LENGTH = 8
 

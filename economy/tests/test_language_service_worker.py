@@ -50,6 +50,21 @@ class LanguageSwitchFlowTests(TestCase):
             html=False,
         )
 
+        response = self.switch_language("pt-br", destination)
+
+        self.assertEqual(response.status_code, 302)
+        self.assertEqual(response.url, destination)
+        self.assertEqual(response.cookies[settings.LANGUAGE_COOKIE_NAME].value, "pt-br")
+        redirected = self.client.get(response.url)
+        self.assertContains(redirected, '<html lang="pt-br">', html=False)
+        self.assertContains(redirected, "Entrar")
+        self.assertContains(
+            redirected,
+            'value="pt-br" type="submit" aria-label="Português (Brasil)" '
+            'lang="pt-BR" aria-current="true"',
+            html=False,
+        )
+
         response = self.switch_language("en", destination)
 
         self.assertEqual(response.status_code, 302)

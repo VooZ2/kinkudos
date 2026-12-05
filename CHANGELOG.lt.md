@@ -11,6 +11,32 @@ schema.
 
 - Kol kas nieko.
 
+## [26.8.5] - 2026-12-05
+
+### Pakeista
+
+- Atnaujinta tėvų darbo erdvės tipografija, navigacija ir paviršiai; vaikų temos
+  išsaugo savitą stilių.
+- Atnaujintas Python konteinerio pagrindinis atvaizdas ir programos
+  priklausomybės.
+
+### Pataisyta
+
+- Tėvų pradžios puslapyje paslėpta tuščia būsena, kol laukiama prašymų;
+  patvirtinimo suktukas centruojamas, o tikslų veiksmai siauruose ekranuose
+  išdėstomi aiškiau.
+- Tikslo taupymo režimas nekeičiamas, kol tėvai neišsprendžia užbaigimo prašymo.
+- Nepavykusius medijos failų valymo veiksmus galima pakartoti, o nepavykus ištrinti
+  įrodymo failo išsaugoma jo duomenų bazės nuoroda; svečių paskyros
+  neįskaičiuojamos saugant paskutinę tėvų paskyrą.
+
+### Saugumas
+
+- Django atnaujintas iki 5.2.20, atnaujintos cryptography, vaizdų ir Web Push
+  priklausomybės.
+- Web Push siuntimo metu DNS adresai patikrinami iš naujo ir ryšys pririšamas prie
+  patikrinto viešo IP adreso; peradresavimai atmetami, kad neapeitų adreso patikros.
+
 ## [26.8.4] - 2026-11-03
 
 ### Pakeista

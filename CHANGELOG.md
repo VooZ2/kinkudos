@@ -9,6 +9,31 @@ Keep a Changelog and versions use `YY.FEATURE.FIX`.
 
 - Nothing yet.
 
+## [26.8.5] - 2026-12-05
+
+### Changed
+
+- Refreshed the parent workspace with consistent typography, clearer navigation,
+  and simpler surfaces while keeping child themes distinct.
+- Updated the Python container base image and application dependencies.
+
+### Fixed
+
+- Kept the parent Home empty state hidden while requests are pending, centered
+  the approval spinner, and improved goal controls on narrow screens.
+- Kept a savings goal's mode unchanged while its completion request awaits a
+  parent decision.
+- Queued failed media cleanup for retry and preserved evidence references when
+  storage deletion fails; excluded caregiver accounts from the last full-parent
+  guard.
+
+### Security
+
+- Updated Django to 5.2.20 and refreshed the cryptography, image, and Web Push
+  dependencies.
+- Web Push now revalidates and pins connections to checked public IP addresses
+  and rejects redirects, preventing DNS rebinding from bypassing endpoint checks.
+
 ## [26.8.4] - 2026-11-03
 
 ### Changed
