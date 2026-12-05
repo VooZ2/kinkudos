@@ -9,7 +9,7 @@ Keep a Changelog and versions use `YY.FEATURE.FIX`.
 
 - Nothing yet.
 
-## [26.8.5] - 2026-11-16
+## [26.8.5] - 2026-12-05
 
 ### Changed
 
@@ -23,13 +23,16 @@ Keep a Changelog and versions use `YY.FEATURE.FIX`.
   the approval spinner, and improved goal controls on narrow screens.
 - Kept a savings goal's mode unchanged while its completion request awaits a
   parent decision.
-- Preserved evidence references when storage deletion fails so cleanup can be
-  retried, and excluded caregiver accounts from the last full-parent guard.
+- Queued failed media cleanup for retry and preserved evidence references when
+  storage deletion fails; excluded caregiver accounts from the last full-parent
+  guard.
 
 ### Security
 
-- Updated Django, cryptography, image, and Web Push dependencies; the locked
-  production dependencies pass the vulnerability audit.
+- Updated Django to 5.2.20 and refreshed the cryptography, image, and Web Push
+  dependencies.
+- Web Push now revalidates and pins connections to checked public IP addresses
+  and rejects redirects, preventing DNS rebinding from bypassing endpoint checks.
 
 ## [26.8.4] - 2026-11-03
 

@@ -11,7 +11,7 @@ schema.
 
 - Kol kas nieko.
 
-## [26.8.5] - 2026-11-16
+## [26.8.5] - 2026-12-05
 
 ### Pakeista
 
@@ -26,13 +26,16 @@ schema.
   patvirtinimo suktukas centruojamas, o tikslų veiksmai siauruose ekranuose
   išdėstomi aiškiau.
 - Tikslo taupymo režimas nekeičiamas, kol tėvai neišsprendžia užbaigimo prašymo.
-- Nepavykus ištrinti įrodymo failo, išsaugoma jo nuoroda ir galima bandyti dar kartą;
-  svečių paskyros neįskaičiuojamos saugant paskutinę tėvų paskyrą.
+- Nepavykusius medijos failų valymo veiksmus galima pakartoti, o nepavykus ištrinti
+  įrodymo failo išsaugoma jo duomenų bazės nuoroda; svečių paskyros
+  neįskaičiuojamos saugant paskutinę tėvų paskyrą.
 
 ### Saugumas
 
-- Atnaujintos Django, cryptography, paveikslėlių ir Web Push priklausomybės;
-  užrakintas jų rinkinys sėkmingai patikrintas dėl žinomų spragų.
+- Django atnaujintas iki 5.2.20, atnaujintos cryptography, vaizdų ir Web Push
+  priklausomybės.
+- Web Push siuntimo metu DNS adresai patikrinami iš naujo ir ryšys pririšamas prie
+  patikrinto viešo IP adreso; peradresavimai atmetami, kad neapeitų adreso patikros.
 
 ## [26.8.4] - 2026-11-03
 
