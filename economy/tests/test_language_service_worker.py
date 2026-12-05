@@ -36,6 +36,20 @@ class LanguageSwitchFlowTests(TestCase):
         self.assertContains(redirected, '<html lang="lt">', html=False)
         self.assertContains(redirected, "Prisijungti")
 
+        response = self.switch_language("de", destination)
+
+        self.assertEqual(response.status_code, 302)
+        self.assertEqual(response.url, destination)
+        self.assertEqual(response.cookies[settings.LANGUAGE_COOKIE_NAME].value, "de")
+        redirected = self.client.get(response.url)
+        self.assertContains(redirected, '<html lang="de">', html=False)
+        self.assertContains(redirected, "Anmelden")
+        self.assertContains(
+            redirected,
+            'value="de" type="submit" aria-label="Deutsch" lang="de" aria-current="true"',
+            html=False,
+        )
+
         response = self.switch_language("pt-br", destination)
 
         self.assertEqual(response.status_code, 302)
@@ -71,7 +85,7 @@ class LanguageSwitchFlowTests(TestCase):
 
     def test_unsupported_lang_query_parameter_is_ignored(self):
         self.client.cookies[settings.LANGUAGE_COOKIE_NAME] = "en"
-        response = self.client.get(f"{reverse('parent_login')}?lang=de")
+        response = self.client.get(f"{reverse('parent_login')}?lang=xx")
         self.assertContains(response, '<html lang="en">', html=False)
         self.assertNotIn(settings.LANGUAGE_COOKIE_NAME, response.cookies)
 
