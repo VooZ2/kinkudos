@@ -9,6 +9,24 @@ Keep a Changelog and versions use `YY.FEATURE.FIX`.
 
 - Nothing yet.
 
+## [26.9.0] - 2026-12-05
+
+### Added
+
+- Added German and Brazilian Portuguese interface languages, including browser
+  language detection and language selection during setup.
+- Added a local Docker Compose development environment that keeps the database
+  and uploaded files in a persistent volume.
+
+### Changed
+
+- Family names and themed currency units now follow the selected language.
+
+### Fixed
+
+- Corrected Brazilian Portuguese wording for Web Push endpoint validation, the
+  S3 bucket name, and iPhone and iPad notification setup.
+
 ## [26.8.5] - 2026-12-05
 
 ### Changed

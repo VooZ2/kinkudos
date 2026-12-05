@@ -11,6 +11,25 @@ schema.
 
 - Kol kas nieko.
 
+## [26.9.0] - 2026-12-05
+
+### Pridėta
+
+- Pridėtos vokiečių ir Brazilijos portugalų sąsajos kalbos; jos pasirenkamos
+  kalbos perjungiklyje ir pradiniame nustatyme, taip pat parenkamos pagal
+  naršyklės kalbą.
+- Pridėta vietinė Docker Compose kūrimo aplinka, kuri duomenų bazę ir įkeltus
+  failus saugo išliekančiame tome.
+
+### Pakeista
+
+- Šeimos pavadinimai ir teminių valiutų vienetai rodomi pasirinkta kalba.
+
+### Pataisyta
+
+- Patikslinti Brazilijos portugalų Web Push adreso patikros, S3 bucket
+  pavadinimo ir iPhone bei iPad pranešimų nustatymo vertimai.
+
 ## [26.8.5] - 2026-12-05
 
 ### Pakeista
