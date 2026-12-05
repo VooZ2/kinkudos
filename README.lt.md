@@ -105,7 +105,7 @@ Paleiskite KinKudos savo namų serveryje ar VPS ir nuspręskite, kur saugomi še
 - Nėra viešos registracijos, reklamų, profiliavimo ar integruotos analitikos
 - Įkeltos darbų nuotraukos sumažinamos, konvertuojamos į WebP ir išvalomos nuo EXIF metaduomenų
 - Pasirenkamos šifruotos nuotolinės kopijos
-- Sąsaja lietuvių, anglų ir Brazilijos portugalų kalbomis
+- Lietuvių ir anglų sąsajos
 
 ## 🏡 Sukurta šeimos kasdienybei
 
