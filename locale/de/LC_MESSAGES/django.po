@@ -1,0 +1,4142 @@
+msgid ""
+msgstr "Project-Id-Version: KinKudos\nLanguage: de\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "%(amount)s points are available for rewards again."
+msgstr "%(amount)s Punkte sind wieder für Belohnungen verfügbar."
+
+msgid "%(amount)s saved points will be returned to %(child_name)s’s available balance before this goal is removed."
+msgstr "%(amount)s gesparte Punkte werden dem verfügbaren Guthaben von %(child_name)s gutgeschrieben, bevor dieses Ziel entfernt wird."
+
+msgid "%(family)s – guest access"
+msgstr "%(family)s – Gastzugang"
+
+msgid "%(family_display_name)s – password reset"
+msgstr "%(family_display_name)s – Passwort zurücksetzen"
+
+msgid "%(name)s 4-digit PIN: "
+msgstr "4-stellige PIN für %(name)s: "
+
+msgid "%(name)s Family"
+msgstr "Familie %(name)s"
+
+msgid "%(name)s family"
+msgstr "Familie %(name)s"
+
+msgid "%(name)s gave you %(currency)s."
+msgstr "%(name)s hat dir %(currency)s geschenkt."
+
+msgid "%(name)s received %(count)s penalty/penalties (total %(total)s)."
+msgstr "%(name)s hat %(count)s Strafe(n) erhalten (insgesamt %(total)s)."
+
+msgid "%(name)s received %(count)s task(s) (total +%(total)s)."
+msgstr "%(name)s hat %(count)s Aufgabe(n) erhalten (insgesamt +%(total)s)."
+
+msgid "%(name)s unlocked."
+msgstr "%(name)s wurde entsperrt."
+
+msgid "%(name)s's avatar"
+msgstr "Avatar von %(name)s"
+
+msgid "%(task)s: +%(amount)s"
+msgstr "%(task)s: +%(amount)s"
+
+msgid "%(unit)s available"
+msgstr "%(unit)s verfügbar"
+
+msgid "30 days"
+msgstr "30 Tage"
+
+msgid "4 digits"
+msgstr "4 Ziffern"
+
+msgid "7 days"
+msgstr "7 Tage"
+
+msgid "90 days"
+msgstr "90 Tage"
+
+msgid "A birthday change is already waiting for parent approval."
+msgstr "Eine Geburtstagsänderung wartet bereits auf die Freigabe durch die Eltern."
+
+msgid "A birthday change is awaiting approval"
+msgstr "Eine Geburtstagsänderung wartet auf Freigabe"
+
+msgid "A child profile with this name already exists."
+msgstr "Ein Kinderprofil mit diesem Namen gibt es bereits."
+
+msgid "A different theme will be selected automatically once a day."
+msgstr "Einmal am Tag wird automatisch ein anderes Thema gewählt."
+
+msgid "A new suggestion is awaiting approval"
+msgstr "Ein neuer Vorschlag wartet auf Freigabe"
+
+msgid "A new task is awaiting approval"
+msgstr "Eine neue Aufgabe wartet auf Freigabe"
+
+msgid "A parent created this private link. Continue to allow child access on this device."
+msgstr "Ein Elternteil hat diesen privaten Link erstellt. Fahre fort, um Kindern den Zugang auf diesem Gerät zu erlauben."
+
+msgid "A parent shared temporary guest access with you. Continue to create your PIN."
+msgstr "Ein Elternteil hat einen befristeten Gastzugang mit dir geteilt. Fahre fort, um deine PIN festzulegen."
+
+msgid "A reason is required."
+msgstr "Eine Begründung ist erforderlich."
+
+msgid "A rejection reason is required."
+msgstr "Ein Grund für die Ablehnung ist erforderlich."
+
+msgid "A reward is awaiting approval"
+msgstr "Eine Belohnung wartet auf Freigabe"
+
+msgid "A secret one-time key. Open it on the child's device — then it vanishes."
+msgstr "Ein geheimer Einmal-Schlüssel. Öffne ihn auf dem Gerät des Kindes – danach verschwindet er."
+
+msgid "A shared family space"
+msgstr "Ein gemeinsamer Ort für die Familie"
+
+msgid "A surprise card can be bought only with %(cost)s points you have earned."
+msgstr "Eine Überraschungskarte kann nur mit %(cost)s selbst verdienten Punkten gekauft werden."
+
+msgid "A task needs a little more work"
+msgstr "Eine Aufgabe braucht noch etwas Arbeit"
+
+msgid "About credit"
+msgstr "Über Vorschuss"
+
+msgid "About surprise cards"
+msgstr "Über Überraschungskarten"
+
+msgid "Access"
+msgstr "Zugang"
+
+msgid "Access code"
+msgstr "Zugangscode"
+
+msgid "Access for %(name)s. Choose a 4-digit PIN you will use to sign in."
+msgstr "Zugang für %(name)s. Wähle eine 4-stellige PIN, mit der du dich anmeldest."
+
+msgid "Access is not allowed from this network"
+msgstr "Zugriff aus diesem Netzwerk ist nicht erlaubt"
+
+msgid "Access restricted"
+msgstr "Zugriff eingeschränkt"
+
+msgid "Access valid until"
+msgstr "Zugang gültig bis"
+
+msgid "Account type"
+msgstr "Kontotyp"
+
+msgid "Accounts"
+msgstr "Konten"
+
+msgid "Activate"
+msgstr "Aktivieren"
+
+msgid "Activate mission"
+msgstr "Mission aktivieren"
+
+msgid "Active"
+msgstr "Aktiv"
+
+msgid "Active guests"
+msgstr "Aktive Gäste"
+
+msgid "Activity Log"
+msgstr "Aktivitätsprotokoll"
+
+msgid "Activity history"
+msgstr "Aktivitätsverlauf"
+
+msgid "Activity history pages"
+msgstr "Seiten des Aktivitätsverlaufs"
+
+msgid "Activity type"
+msgstr "Aktivitätstyp"
+
+msgid "Add"
+msgstr "Hinzufügen"
+
+msgid "Add at least one allowed IP address or network."
+msgstr "Füge mindestens eine erlaubte IP-Adresse oder ein Netzwerk hinzu."
+
+msgid "Add completed task"
+msgstr "Erledigte Aufgabe hinzufügen"
+
+msgid "Add new"
+msgstr "Neu hinzufügen"
+
+msgid "Add points"
+msgstr "Punkte hinzufügen"
+
+msgid "Add task"
+msgstr "Aufgabe hinzufügen"
+
+msgid "Added by"
+msgstr "Hinzugefügt von"
+
+msgid "Adjust points"
+msgstr "Punkte anpassen"
+
+msgid "Adjusted by"
+msgstr "Angepasst von"
+
+msgid "Adjustment"
+msgstr "Anpassung"
+
+msgid "Admin login by IP"
+msgstr "Admin-Anmeldung nach IP"
+
+msgid "After"
+msgstr "Danach"
+
+msgid "All"
+msgstr "Alle"
+
+msgid "All access restricted"
+msgstr "Jeder Zugriff eingeschränkt"
+
+msgid "All activity"
+msgstr "Alle Aktivitäten"
+
+msgid "All child devices revoked"
+msgstr "Alle Kindergeräte widerrufen"
+
+msgid "All child devices were revoked."
+msgstr "Alle Kindergeräte wurden widerrufen."
+
+msgid "All children"
+msgstr "Alle Kinder"
+
+msgid "All statuses"
+msgstr "Alle Status"
+
+msgid "All types"
+msgstr "Alle Typen"
+
+msgid "Allow child access"
+msgstr "Kinderzugang erlauben"
+
+msgid "Allow children on this device"
+msgstr "Kinder auf diesem Gerät erlauben"
+
+msgid "Allow on this device"
+msgstr "Auf diesem Gerät erlauben"
+
+msgid "Allowed IP addresses and networks"
+msgstr "Erlaubte IP-Adressen und Netzwerke"
+
+msgid "An assigned task was completed"
+msgstr "Eine zugewiesene Aufgabe wurde erledigt"
+
+msgid "Android phone"
+msgstr "Android-Handy"
+
+msgid "Android tablet"
+msgstr "Android-Tablet"
+
+msgid "Annual Blockville Gift!"
+msgstr "Jährliches Blockville-Geschenk!"
+
+msgid "Any time"
+msgstr "Jederzeit"
+
+msgid "Anyone with this link can activate guest access until it expires. Send it privately."
+msgstr "Jeder mit diesem Link kann den Gastzugang aktivieren, bis er abläuft. Schicke ihn nur privat."
+
+msgid "Anyone with this link can pair one device until it expires. Send it privately."
+msgstr "Jeder mit diesem Link kann ein Gerät koppeln, bis er abläuft. Schicke ihn nur privat."
+
+msgid "Appearance"
+msgstr "Darstellung"
+
+msgid "Application key"
+msgstr "Anwendungsschlüssel"
+
+msgid "Application key ID"
+msgstr "Anwendungsschlüssel-ID"
+
+msgid "Apply"
+msgstr "Anwenden"
+
+msgid "Approve"
+msgstr "Freigeben"
+
+msgid "Approve birthday change"
+msgstr "Geburtstagsänderung freigeben"
+
+msgid "Approved"
+msgstr "Freigegeben"
+
+msgid "Approved by"
+msgstr "Freigegeben von"
+
+msgid "Approving this will replace the current goal."
+msgstr "Wenn du das freigibst, wird das aktuelle Ziel ersetzt."
+
+msgid "Art Studio"
+msgstr "Kunststudio"
+
+msgid "Ask a parent to allow child access on this device or open the private pairing link they created."
+msgstr "Bitte ein Elternteil, Kindern den Zugang auf diesem Gerät zu erlauben, oder öffne den privaten Kopplungslink, den es erstellt hat."
+
+msgid "Ask to improve"
+msgstr "Verbesserung erbitten"
+
+msgid "Assign"
+msgstr "Zuweisen"
+
+msgid "Assign penalty"
+msgstr "Strafe vergeben"
+
+msgid "Assign selected penalties"
+msgstr "Ausgewählte Strafen vergeben"
+
+msgid "Assign tasks for today"
+msgstr "Aufgaben für heute zuweisen"
+
+msgid "Assign today"
+msgstr "Für heute zuweisen"
+
+msgid "Assigned by"
+msgstr "Zugewiesen von"
+
+msgid "Assigned task"
+msgstr "Zugewiesene Aufgabe"
+
+msgid "Assigned task completed. You received your points."
+msgstr "Zugewiesene Aufgabe erledigt. Du hast deine Punkte bekommen."
+
+msgid "Assignments"
+msgstr "Zuweisungen"
+
+msgid "At least 12 characters; cannot be similar to the username, commonly used, or entirely numeric."
+msgstr "Mindestens 12 Zeichen; darf dem Benutzernamen nicht ähneln, nicht zu verbreitet und nicht rein numerisch sein."
+
+msgid "Attach Proof"
+msgstr "Nachweis anhängen"
+
+msgid "Attention needed"
+msgstr "Aufmerksamkeit nötig"
+
+msgid "Available balance: %(balance)s %(unit)s"
+msgstr "Verfügbares Guthaben: %(balance)s %(unit)s"
+
+msgid "Available balance: {{ balance }} {{ unit }}"
+msgstr "Verfügbares Guthaben: {{ balance }} {{ unit }}"
+
+msgid "Available points count as progress and can still be spent."
+msgstr "Verfügbare Punkte zählen als Fortschritt und können trotzdem ausgegeben werden."
+
+msgid "Avatar"
+msgstr "Avatar"
+
+msgid "Avatar changed."
+msgstr "Avatar geändert."
+
+msgid "Awaiting approval"
+msgstr "Wartet auf Freigabe"
+
+msgid "Awaiting parent approval"
+msgstr "Wartet auf Freigabe durch die Eltern"
+
+msgid "Award selected tasks"
+msgstr "Ausgewählte Aufgaben vergüten"
+
+msgid "Back"
+msgstr "Zurück"
+
+msgid "Back to settings"
+msgstr "Zurück zu den Einstellungen"
+
+msgid "Back to sign in"
+msgstr "Zurück zur Anmeldung"
+
+msgid "Back up now"
+msgstr "Jetzt sichern"
+
+msgid "Backblaze B2 (recommended)"
+msgstr "Backblaze B2 (empfohlen)"
+
+msgid "Backup in progress..."
+msgstr "Sicherung läuft …"
+
+msgid "Backup settings"
+msgstr "Sicherungseinstellungen"
+
+msgid "Backup settings configured"
+msgstr "Sicherungseinstellungen eingerichtet"
+
+msgid "Backup settings were not saved: %(error)s"
+msgstr "Sicherungseinstellungen wurden nicht gespeichert: %(error)s"
+
+msgid "Backup setup"
+msgstr "Sicherung einrichten"
+
+msgid "Backup setup can be changed only by a parent administrator."
+msgstr "Die Sicherung kann nur von einem Eltern-Administrator geändert werden."
+
+msgid "Backup started. Refresh this page to see its status."
+msgstr "Sicherung gestartet. Lade diese Seite neu, um den Status zu sehen."
+
+msgid "Backup storage was verified and saved."
+msgstr "Der Sicherungsspeicher wurde geprüft und gespeichert."
+
+msgid "Backups"
+msgstr "Sicherungen"
+
+msgid "Backups not completed"
+msgstr "Sicherungen nicht abgeschlossen"
+
+msgid "Badges"
+msgstr "Abzeichen"
+
+msgid "Balance adjusted."
+msgstr "Guthaben angepasst."
+
+msgid "Bamboo"
+msgstr "Bambus"
+
+msgid "Bamboo Surprise"
+msgstr "Bambus-Überraschung"
+
+msgid "Bamboo is ready!"
+msgstr "Der Bambus ist fertig!"
+
+msgid "Before posting on GitHub, remove names, PINs, screenshots, email addresses, server details, and other family information."
+msgstr "Entferne vor dem Posten auf GitHub Namen, PINs, Screenshots, E-Mail-Adressen, Serverdetails und andere Familieninformationen."
+
+msgid "Big achievements."
+msgstr "Große Erfolge."
+
+msgid "Big comic cards. One tap."
+msgstr "Große Comic-Karten. Ein Tipp."
+
+msgid "Birthday"
+msgstr "Geburtstag"
+
+msgid "Birthday change"
+msgstr "Geburtstagsänderung"
+
+msgid "Birthday change approved."
+msgstr "Geburtstagsänderung freigegeben."
+
+msgid "Birthday change rejected."
+msgstr "Geburtstagsänderung abgelehnt."
+
+msgid "Birthday feast"
+msgstr "Geburtstagsfest"
+
+msgid "Birthday gift"
+msgstr "Geburtstagsgeschenk"
+
+msgid "Birthday points"
+msgstr "Geburtstagspunkte"
+
+msgid "Birthday saved."
+msgstr "Geburtstag gespeichert."
+
+msgid "Block World"
+msgstr "Blockwelt"
+
+msgid "Block quests"
+msgstr "Block-Quests"
+
+msgid "Block reward purchases"
+msgstr "Belohnungskäufe sperren"
+
+msgid "Block reward purchases until these tasks are finished"
+msgstr "Belohnungskäufe sperren, bis diese Aufgaben erledigt sind"
+
+msgid "Block sent to your parents for approval."
+msgstr "Block zur Freigabe an deine Eltern geschickt."
+
+msgid "Blockville World"
+msgstr "Blockville-Welt"
+
+msgid "Brazilian Portuguese"
+msgstr "Brasilianisches Portugiesisch"
+
+msgid "Bucket name"
+msgstr "Bucket-Name"
+
+msgid "Build my look"
+msgstr "Meinen Look bauen"
+
+msgid "Build this world"
+msgstr "Diese Welt bauen"
+
+msgid "Build tip"
+msgstr "Bau-Tipp"
+
+msgid "Building Plan"
+msgstr "Bauplan"
+
+msgid "Building plans"
+msgstr "Baupläne"
+
+msgid "Buy card for %(cost)s %(unit)s"
+msgstr "Karte für %(cost)s %(unit)s kaufen"
+
+msgid "Buy for %(cost)s %(unit)s"
+msgstr "Für %(cost)s %(unit)s kaufen"
+
+msgid "Cake day"
+msgstr "Kuchentag"
+
+msgid "Camera"
+msgstr "Kamera"
+
+msgid "Cancel"
+msgstr "Abbrechen"
+
+msgid "Cancel remaining"
+msgstr "Restliche abbrechen"
+
+msgid "Cancel this invite link?"
+msgstr "Diesen Einladungslink widerrufen?"
+
+msgid "Cancelled"
+msgstr "Abgebrochen"
+
+msgid "Capture"
+msgstr "Aufnehmen"
+
+msgid "Cards"
+msgstr "Karten"
+
+msgid "Cards left this week: %(remaining)s of %(limit)s."
+msgstr "Verbleibende Karten diese Woche: %(remaining)s von %(limit)s."
+
+msgid "Caregiver PIN by IP"
+msgstr "Betreuer-PIN nach IP"
+
+msgid "Caregiver PIN by profile"
+msgstr "Betreuer-PIN nach Profil"
+
+msgid "Caregiver invite by IP"
+msgstr "Betreuer-Einladung nach IP"
+
+msgid "Caregiver invite by parent"
+msgstr "Betreuer-Einladung nach Elternteil"
+
+msgid "Catalog item created."
+msgstr "Katalogeintrag erstellt."
+
+msgid "Catalogs"
+msgstr "Kataloge"
+
+msgid "Celebration day"
+msgstr "Feiertag"
+
+msgid "Challenge complete! Pending parent verification."
+msgstr "Herausforderung geschafft! Wartet auf Prüfung durch die Eltern."
+
+msgid "Challenge returned: fix issues"
+msgstr "Herausforderung zurückgegeben: bitte nachbessern"
+
+msgid "Change"
+msgstr "Ändern"
+
+msgid "Change PIN"
+msgstr "PIN ändern"
+
+msgid "Change credit"
+msgstr "Vorschuss ändern"
+
+msgid "Change my theme randomly every day"
+msgstr "Mein Thema jeden Tag zufällig wechseln"
+
+msgid "Change theme"
+msgstr "Thema wechseln"
+
+msgid "Changelog"
+msgstr "Änderungsprotokoll"
+
+msgid "Changelog pages"
+msgstr "Seiten des Änderungsprotokolls"
+
+msgid "Check the PIN fields."
+msgstr "Prüfe die PIN-Felder."
+
+msgid "Check the backup settings."
+msgstr "Prüfe die Sicherungseinstellungen."
+
+msgid "Check the balance adjustment."
+msgstr "Prüfe die Guthabenanpassung."
+
+msgid "Check the birthday date."
+msgstr "Prüfe das Geburtsdatum."
+
+msgid "Check the child profile details."
+msgstr "Prüfe die Angaben zum Kinderprofil."
+
+msgid "Check the comment."
+msgstr "Prüfe den Kommentar."
+
+msgid "Check the edited data."
+msgstr "Prüfe die bearbeiteten Daten."
+
+msgid "Check the email settings."
+msgstr "Prüfe die E-Mail-Einstellungen."
+
+msgid "Check the entered data."
+msgstr "Prüfe die eingegebenen Daten."
+
+msgid "Check the family settings."
+msgstr "Prüfe die Familieneinstellungen."
+
+msgid "Check the feedback description and screenshot."
+msgstr "Prüfe die Beschreibung und den Screenshot der Rückmeldung."
+
+msgid "Check the goal details."
+msgstr "Prüfe die Angaben zum Ziel."
+
+msgid "Check the guest invite form."
+msgstr "Prüfe das Formular für die Gasteinladung."
+
+msgid "Check the network access settings."
+msgstr "Prüfe die Einstellungen für den Netzwerkzugriff."
+
+msgid "Check the new child profile details."
+msgstr "Prüfe die Angaben zum neuen Kinderprofil."
+
+msgid "Check the new parent account details."
+msgstr "Prüfe die Angaben zum neuen Elternkonto."
+
+msgid "Check the parent account details."
+msgstr "Prüfe die Angaben zum Elternkonto."
+
+msgid "Check the suggestion details."
+msgstr "Prüfe die Angaben zum Vorschlag."
+
+msgid "Check your email"
+msgstr "Sieh in deinen E-Mails nach"
+
+msgid "Check your sign-in details."
+msgstr "Prüfe deine Anmeldedaten."
+
+msgid "Checking notifications"
+msgstr "Benachrichtigungen werden geprüft"
+
+msgid "Checking the private invite link…"
+msgstr "Privater Einladungslink wird geprüft …"
+
+msgid "Checking the private pairing link…"
+msgstr "Privater Kopplungslink wird geprüft …"
+
+msgid "Checking…"
+msgstr "Wird geprüft …"
+
+msgid "Child"
+msgstr "Kind"
+
+msgid "Child %(number)s name: "
+msgstr "Name von Kind %(number)s: "
+
+msgid "Child PIN by IP"
+msgstr "Kinder-PIN nach IP"
+
+msgid "Child PIN by device"
+msgstr "Kinder-PIN nach Gerät"
+
+msgid "Child PIN by profile"
+msgstr "Kinder-PIN nach Profil"
+
+msgid "Child PIN site-wide"
+msgstr "Kinder-PIN seitenweit"
+
+msgid "Child access"
+msgstr "Kinderzugang"
+
+msgid "Child access restricted"
+msgstr "Kinderzugang eingeschränkt"
+
+msgid "Child device"
+msgstr "Kindergerät"
+
+msgid "Child device paired"
+msgstr "Kindergerät gekoppelt"
+
+msgid "Child device revoked"
+msgstr "Kindergerät widerrufen"
+
+msgid "Child devices"
+msgstr "Kindergeräte"
+
+msgid "Child pages and the parent area are available only from the allowed IP addresses."
+msgstr "Kinderseiten und der Elternbereich sind nur von den erlaubten IP-Adressen aus erreichbar."
+
+msgid "Child pages are available only from the allowed IP addresses. Parent access is not restricted by IP."
+msgstr "Kinderseiten sind nur von den erlaubten IP-Adressen aus erreichbar. Der Elternzugang ist nicht nach IP eingeschränkt."
+
+msgid "Child profile"
+msgstr "Kinderprofil"
+
+msgid "Child profile “%(name)s” created."
+msgstr "Kinderprofil „%(name)s“ erstellt."
+
+msgid "Child profile “%(name)s” removed."
+msgstr "Kinderprofil „%(name)s“ entfernt."
+
+msgid "Child profile “%(name)s” updated."
+msgstr "Kinderprofil „%(name)s“ aktualisiert."
+
+msgid "Child profiles"
+msgstr "Kinderprofile"
+
+msgid "Child's name"
+msgstr "Name des Kindes"
+
+msgid "Children"
+msgstr "Kinder"
+
+msgid "Children and access"
+msgstr "Kinder und Zugang"
+
+msgid "Children can propose goals from their area. Approved goals appear here."
+msgstr "Kinder können in ihrem Bereich Ziele vorschlagen. Freigegebene Ziele erscheinen hier."
+
+msgid "Choose Save separately before adding points."
+msgstr "Wähle „Separat sparen“, bevor du Punkte hinzufügst."
+
+msgid "Choose a profile"
+msgstr "Wähle ein Profil"
+
+msgid "Choose a reward"
+msgstr "Wähle eine Belohnung"
+
+msgid "Choose a savings mode before completing this goal."
+msgstr "Wähle eine Sparart, bevor du dieses Ziel abschließt."
+
+msgid "Choose a savings mode for this goal."
+msgstr "Wähle eine Sparart für dieses Ziel."
+
+msgid "Choose a task"
+msgstr "Wähle eine Aufgabe"
+
+msgid "Choose a valid feedback status."
+msgstr "Wähle einen gültigen Status für die Rückmeldung."
+
+msgid "Choose a valid savings mode."
+msgstr "Wähle eine gültige Sparart."
+
+msgid "Choose a valid time zone."
+msgstr "Wähle eine gültige Zeitzone."
+
+msgid "Choose a weekday for the weekly set."
+msgstr "Wähle einen Wochentag für das Wochenset."
+
+msgid "Choose a world"
+msgstr "Wähle eine Welt"
+
+msgid "Choose an emoji or enter one using your device keyboard."
+msgstr "Wähle ein Emoji oder gib eines über die Tastatur deines Geräts ein."
+
+msgid "Choose an icon"
+msgstr "Wähle ein Symbol"
+
+msgid "Choose at least one active penalty."
+msgstr "Wähle mindestens eine aktive Strafe."
+
+msgid "Choose at least one active task."
+msgstr "Wähle mindestens eine aktive Aufgabe."
+
+msgid "Choose at least one penalty."
+msgstr "Wähle mindestens eine Strafe."
+
+msgid "Choose at least one task or add a custom task."
+msgstr "Wähle mindestens eine Aufgabe oder füge eine eigene Aufgabe hinzu."
+
+msgid "Choose at least one task."
+msgstr "Wähle mindestens eine Aufgabe."
+
+msgid "Choose at least one weekday."
+msgstr "Wähle mindestens einen Wochentag."
+
+msgid "Choose between 1 and 20 child profiles."
+msgstr "Wähle zwischen 1 und 20 Kinderprofile."
+
+msgid "Choose completed tasks"
+msgstr "Erledigte Aufgaben wählen"
+
+msgid "Choose from gallery"
+msgstr "Aus der Galerie wählen"
+
+msgid "Choose how long activity data and photos are kept."
+msgstr "Lege fest, wie lange Aktivitätsdaten und Fotos aufbewahrt werden."
+
+msgid "Choose how this savings goal should save points."
+msgstr "Lege fest, wie dieses Sparziel Punkte sparen soll."
+
+msgid "Choose how to save"
+msgstr "Sparart wählen"
+
+msgid "Choose how to save."
+msgstr "Wähle, wie gespart werden soll."
+
+msgid "Choose inspiration"
+msgstr "Inspiration wählen"
+
+msgid "Choose mode"
+msgstr "Modus wählen"
+
+msgid "Choose one short emoji."
+msgstr "Wähle ein kurzes Emoji."
+
+msgid "Choose penalties"
+msgstr "Strafen wählen"
+
+msgid "Choose photo"
+msgstr "Foto wählen"
+
+msgid "Choose tasks"
+msgstr "Aufgaben wählen"
+
+msgid "Choose the world you want to use. You can change it later in Settings."
+msgstr "Wähle die Welt, die du nutzen möchtest. Du kannst sie später in den Einstellungen ändern."
+
+msgid "Choose today or a future date."
+msgstr "Wähle heute oder ein Datum in der Zukunft."
+
+msgid "Choose who receives your points and how many to give."
+msgstr "Wähle, wer deine Punkte bekommt und wie viele du verschenkst."
+
+msgid "Choose your profile"
+msgstr "Wähle dein Profil"
+
+msgid "Choose your world"
+msgstr "Wähle deine Welt"
+
+msgid "Chosen weekdays"
+msgstr "Gewählte Wochentage"
+
+msgid "Claim prize"
+msgstr "Preis abholen"
+
+msgid "Classified Surprise"
+msgstr "Geheime Überraschung"
+
+msgid "Clear all filters"
+msgstr "Alle Filter zurücksetzen"
+
+msgid "Close"
+msgstr "Schließen"
+
+msgid "Close goal"
+msgstr "Ziel abschließen"
+
+msgid "Close notification"
+msgstr "Benachrichtigung schließen"
+
+msgid "Close this goal?"
+msgstr "Dieses Ziel abschließen?"
+
+msgid "Comment"
+msgstr "Kommentar"
+
+msgid "Comment (optional)"
+msgstr "Kommentar (optional)"
+
+msgid "Complete challenge"
+msgstr "Herausforderung abschließen"
+
+msgid "Complete each duty before the magic fades at midnight."
+msgstr "Erfülle jede Pflicht, bevor die Magie um Mitternacht verfliegt."
+
+msgid "Complete each task today. They expire at midnight."
+msgstr "Erledige heute jede Aufgabe. Sie laufen um Mitternacht ab."
+
+msgid "Complete every mission before midnight."
+msgstr "Erledige jede Mission vor Mitternacht."
+
+msgid "Complete every mission before the world resets at midnight."
+msgstr "Erledige jede Mission, bevor die Welt um Mitternacht zurückgesetzt wird."
+
+msgid "Complete every quest before the day resets at midnight."
+msgstr "Erledige jede Quest, bevor der Tag um Mitternacht neu beginnt."
+
+msgid "Complete goal"
+msgstr "Ziel abschließen"
+
+msgid "Complete tasks, earn points, and choose your reward."
+msgstr "Erledige Aufgaben, sammle Punkte und wähle deine Belohnung."
+
+msgid "Complete tasks, earn tokens, and choose your reward."
+msgstr "Erledige Aufgaben, sammle Münzen und wähle deine Belohnung."
+
+msgid "Complete the assigned tasks before buying a surprise card."
+msgstr "Erledige die zugewiesenen Aufgaben, bevor du eine Überraschungskarte kaufst."
+
+msgid "Complete the assigned tasks before requesting a new reward."
+msgstr "Erledige die zugewiesenen Aufgaben, bevor du eine neue Belohnung anfragst."
+
+msgid "Complete the assigned tasks to unlock new reward requests."
+msgstr "Erledige die zugewiesenen Aufgaben, um neue Belohnungsanfragen freizuschalten."
+
+msgid "Complete today's priority missions before midnight."
+msgstr "Erledige die wichtigen Missionen von heute vor Mitternacht."
+
+msgid "Completed"
+msgstr "Erledigt"
+
+msgid "Completed goal: %(title)s"
+msgstr "Abgeschlossenes Ziel: %(title)s"
+
+msgid "Completed task"
+msgstr "Erledigte Aufgabe"
+
+msgid "Computer"
+msgstr "Computer"
+
+msgid "Configure email delivery and notifications."
+msgstr "E-Mail-Versand und Benachrichtigungen einrichten."
+
+msgid "Configure email now"
+msgstr "E-Mail jetzt einrichten"
+
+msgid "Configure surprise cards and reward limits."
+msgstr "Überraschungskarten und Belohnungslimits einrichten."
+
+msgid "Confirm"
+msgstr "Bestätigen"
+
+msgid "Confirm lock"
+msgstr "Sperre bestätigen"
+
+msgid "Connect through an allowed home or VPN network and try again."
+msgstr "Verbinde dich über ein erlaubtes Heim- oder VPN-Netzwerk und versuche es erneut."
+
+msgid "Connect to your home network or VPN and try again."
+msgstr "Verbinde dich mit deinem Heimnetz oder VPN und versuche es erneut."
+
+msgid "Continue"
+msgstr "Weiter"
+
+msgid "Continue uncovering"
+msgstr "Weiter aufdecken"
+
+msgid "Control network restrictions and device access."
+msgstr "Netzwerkbeschränkungen und Gerätezugriff verwalten."
+
+msgid "Control points, balances, and task assignment."
+msgstr "Punkte, Guthaben und Aufgabenzuweisung verwalten."
+
+msgid "Control which devices can access child profiles."
+msgstr "Festlegen, welche Geräte auf Kinderprofile zugreifen dürfen."
+
+msgid "Copied"
+msgstr "Kopiert"
+
+msgid "Copy"
+msgstr "Kopieren"
+
+msgid "Copy link"
+msgstr "Link kopieren"
+
+msgid "Copying"
+msgstr "Wird kopiert"
+
+msgid "Cost"
+msgstr "Kosten"
+
+msgid "Could not change the notification setting."
+msgstr "Die Benachrichtigungseinstellung konnte nicht geändert werden."
+
+msgid "Could not create a guest sign-in link."
+msgstr "Es konnte kein Gast-Anmeldelink erstellt werden."
+
+msgid "Cover surface"
+msgstr "Fläche abdecken"
+
+msgid "Craft a recipe"
+msgstr "Ein Rezept zaubern"
+
+msgid "Create PIN"
+msgstr "PIN festlegen"
+
+msgid "Create a prize idea"
+msgstr "Eine Preisidee erstellen"
+
+msgid "Create account"
+msgstr "Konto erstellen"
+
+msgid "Create and manage temporary guest access."
+msgstr "Befristete Gastzugänge erstellen und verwalten."
+
+msgid "Create guest PIN"
+msgstr "Gast-PIN festlegen"
+
+msgid "Create guest invite"
+msgstr "Gasteinladung erstellen"
+
+msgid "Create invite"
+msgstr "Einladung erstellen"
+
+msgid "Create invite link"
+msgstr "Einladungslink erstellen"
+
+msgid "Create new accounts"
+msgstr "Neue Konten erstellen"
+
+msgid "Create penalty"
+msgstr "Strafe erstellen"
+
+msgid "Create private pairing link"
+msgstr "Privaten Kopplungslink erstellen"
+
+msgid "Create profile"
+msgstr "Profil erstellen"
+
+msgid "Create reward"
+msgstr "Belohnung erstellen"
+
+msgid "Create task"
+msgstr "Aufgabe erstellen"
+
+msgid "Create the first parent administrator account. Email setup is optional and can be configured later in Settings."
+msgstr "Erstelle das erste Eltern-Administratorkonto. Die E-Mail-Einrichtung ist optional und kann später in den Einstellungen erfolgen."
+
+msgid "Create your PIN"
+msgstr "Lege deine PIN fest"
+
+msgid "Creative Journal"
+msgstr "Kreativ-Tagebuch"
+
+msgid "Creative Projects"
+msgstr "Kreativprojekte"
+
+msgid "Credit"
+msgstr "Vorschuss"
+
+msgid "Credit limit"
+msgstr "Vorschussgrenze"
+
+msgid "Credit limit changed."
+msgstr "Vorschussgrenze geändert."
+
+msgid "Credit:"
+msgstr "Vorschuss:"
+
+msgid "Cubes"
+msgstr "Würfel"
+
+msgid "Currency name [%(default)s]: "
+msgstr "Name der Währung [%(default)s]: "
+
+msgid "Current"
+msgstr "Aktuell"
+
+msgid "Current IP address"
+msgstr "Aktuelle IP-Adresse"
+
+msgid "Current PIN"
+msgstr "Aktuelle PIN"
+
+msgid "Current code"
+msgstr "Aktueller Code"
+
+msgid "Current goal"
+msgstr "Aktuelles Ziel"
+
+msgid "Current goal changed"
+msgstr "Aktuelles Ziel geändert"
+
+msgid "Current goal changed to %(title)s"
+msgstr "Aktuelles Ziel geändert zu %(title)s"
+
+msgid "Current version"
+msgstr "Aktuelle Version"
+
+msgid "Currently unavailable"
+msgstr "Derzeit nicht verfügbar"
+
+msgid "Custom amount"
+msgstr "Eigener Betrag"
+
+msgid "Custom range"
+msgstr "Eigener Zeitraum"
+
+msgid "Custom task"
+msgstr "Eigene Aufgabe"
+
+msgid "Custom task (optional)"
+msgstr "Eigene Aufgabe (optional)"
+
+msgid "Customize"
+msgstr "Anpassen"
+
+msgid "Daily encrypted copies protect the family database and uploaded photos."
+msgstr "Tägliche verschlüsselte Kopien schützen die Familiendatenbank und hochgeladene Fotos."
+
+msgid "Daily roll"
+msgstr "Tageswurf"
+
+msgid "Dark UI + glow — like a game menu."
+msgstr "Dunkle Oberfläche mit Leuchten – wie ein Spielmenü."
+
+msgid "Data and retention"
+msgstr "Daten und Aufbewahrung"
+
+msgid "Date"
+msgstr "Datum"
+
+msgid "Default language"
+msgstr "Standardsprache"
+
+msgid "Delete"
+msgstr "Löschen"
+
+msgid "Delete goal"
+msgstr "Ziel löschen"
+
+msgid "Delete goal and return saved points?"
+msgstr "Ziel löschen und gesparte Punkte zurückgeben?"
+
+msgid "Delete goal?"
+msgstr "Ziel löschen?"
+
+msgid "Delete penalty “%(title)s”? Earlier history entries will remain."
+msgstr "Strafe „%(title)s“ löschen? Frühere Verlaufseinträge bleiben erhalten."
+
+msgid "Delete reward “%(title)s”? Earlier history entries will remain."
+msgstr "Belohnung „%(title)s“ löschen? Frühere Verlaufseinträge bleiben erhalten."
+
+msgid "Delete task “%(title)s”? Earlier history entries will remain."
+msgstr "Aufgabe „%(title)s“ löschen? Frühere Verlaufseinträge bleiben erhalten."
+
+msgid "Delete this saved set?"
+msgstr "Dieses gespeicherte Set löschen?"
+
+msgid "Deleted \"%(name)s\"."
+msgstr "„%(name)s“ gelöscht."
+
+msgid "Deleted by"
+msgstr "Gelöscht von"
+
+msgid "Describe a problem or suggest an improvement."
+msgstr "Beschreibe ein Problem oder schlage eine Verbesserung vor."
+
+msgid "Describe the problem or suggestion in a little more detail."
+msgstr "Beschreibe das Problem oder den Vorschlag etwas genauer."
+
+msgid "Description"
+msgstr "Beschreibung"
+
+msgid "Development device"
+msgstr "Entwicklungsgerät"
+
+msgid "Device"
+msgstr "Gerät"
+
+msgid "Device access revoked."
+msgstr "Gerätezugriff widerrufen."
+
+msgid "Device name"
+msgstr "Gerätename"
+
+msgid "Device name saved."
+msgstr "Gerätename gespeichert."
+
+msgid "Device pairing"
+msgstr "Gerätekopplung"
+
+msgid "Director's note"
+msgstr "Notiz der Regie"
+
+msgid "Disabled"
+msgstr "Deaktiviert"
+
+msgid "Do not include passwords, PINs, or other private information."
+msgstr "Gib keine Passwörter, PINs oder andere private Informationen an."
+
+msgid "Docs"
+msgstr "Doku"
+
+msgid "Documentation"
+msgstr "Dokumentation"
+
+msgid "Done"
+msgstr "Fertig"
+
+msgid "Dream Enchantments"
+msgstr "Traumzauber"
+
+msgid "Each child receives this many points once a year on their birthday. Use 0 to disable birthday gifts."
+msgstr "Jedes Kind bekommt einmal im Jahr an seinem Geburtstag so viele Punkte. 0 schaltet Geburtstagsgeschenke ab."
+
+msgid "Edit"
+msgstr "Bearbeiten"
+
+msgid "Edit accounts"
+msgstr "Konten bearbeiten"
+
+msgid "Edit child profile"
+msgstr "Kinderprofil bearbeiten"
+
+msgid "Edit email settings"
+msgstr "E-Mail-Einstellungen bearbeiten"
+
+msgid "Edit goal"
+msgstr "Ziel bearbeiten"
+
+msgid "Edit parent account"
+msgstr "Elternkonto bearbeiten"
+
+msgid "Edit settings"
+msgstr "Einstellungen bearbeiten"
+
+msgid "Email"
+msgstr "E-Mail"
+
+msgid "Email address"
+msgstr "E-Mail-Adresse"
+
+msgid "Email address not provided"
+msgstr "Keine E-Mail-Adresse angegeben"
+
+msgid "Email and notifications"
+msgstr "E-Mail und Benachrichtigungen"
+
+msgid "Email credentials are sensitive. Your parent password is required and the SMTP password is never displayed."
+msgstr "E-Mail-Zugangsdaten sind vertraulich. Dein Elternpasswort ist erforderlich, und das SMTP-Passwort wird nie angezeigt."
+
+msgid "Email notifications"
+msgstr "E-Mail-Benachrichtigungen"
+
+msgid "Email settings"
+msgstr "E-Mail-Einstellungen"
+
+msgid "Email settings were not saved. Check the server details and credentials."
+msgstr "Die E-Mail-Einstellungen wurden nicht gespeichert. Prüfe die Serverangaben und Zugangsdaten."
+
+msgid "Email settings were verified and saved."
+msgstr "Die E-Mail-Einstellungen wurden geprüft und gespeichert."
+
+msgid "Email setup"
+msgstr "E-Mail einrichten"
+
+msgid "Email setup can be changed only by a parent administrator."
+msgstr "Die E-Mail-Einrichtung kann nur von einem Eltern-Administrator geändert werden."
+
+msgid "Emeralds"
+msgstr "Smaragde"
+
+msgid "Enable email"
+msgstr "E-Mail aktivieren"
+
+msgid "Enable surprise cards"
+msgstr "Überraschungskarten aktivieren"
+
+msgid "Enable surprise cards for this child"
+msgstr "Überraschungskarten für dieses Kind aktivieren"
+
+msgid "Enabled"
+msgstr "Aktiviert"
+
+msgid "Enchanted Surprise"
+msgstr "Verzauberte Überraschung"
+
+msgid "Encryption"
+msgstr "Verschlüsselung"
+
+msgid "English"
+msgstr "Englisch"
+
+msgid "Enter a device name."
+msgstr "Gib einen Gerätenamen ein."
+
+msgid "Enter a name for this saved set."
+msgstr "Gib einen Namen für dieses gespeicherte Set ein."
+
+msgid "Enter a positive or negative point amount and its purpose."
+msgstr "Gib einen positiven oder negativen Punktebetrag und den Zweck ein."
+
+msgid "Enter a positive or negative token amount and its purpose."
+msgstr "Gib einen positiven oder negativen Münzbetrag und den Zweck ein."
+
+msgid "Enter a positive point amount."
+msgstr "Gib einen positiven Punktebetrag ein."
+
+msgid "Enter a positive token amount."
+msgstr "Gib einen positiven Münzbetrag ein."
+
+msgid "Enter a valid bucket name."
+msgstr "Gib einen gültigen Bucket-Namen ein."
+
+msgid "Enter a valid date range."
+msgstr "Gib einen gültigen Zeitraum ein."
+
+msgid "Enter a valid point amount."
+msgstr "Gib einen gültigen Punktebetrag ein."
+
+msgid "Enter both the custom task name and its point amount."
+msgstr "Gib sowohl den Namen der eigenen Aufgabe als auch ihre Punkte ein."
+
+msgid "Enter my world"
+msgstr "Meine Welt betreten"
+
+msgid "Enter one IPv4, IPv6, or CIDR network per line."
+msgstr "Gib pro Zeile eine IPv4-, IPv6-Adresse oder ein CIDR-Netzwerk ein."
+
+msgid "Enter the SMTP password again whenever you save these settings."
+msgstr "Gib das SMTP-Passwort bei jedem Speichern dieser Einstellungen erneut ein."
+
+msgid "Enter the birthday date."
+msgstr "Gib das Geburtsdatum ein."
+
+msgid "Enter the email address assigned to the parent account. If the account is active, we will send a link valid for one hour."
+msgstr "Gib die E-Mail-Adresse des Elternkontos ein. Ist das Konto aktiv, schicken wir einen Link, der eine Stunde gültig ist."
+
+msgid "Enter the final point amount."
+msgstr "Gib den endgültigen Punktebetrag ein."
+
+msgid "Enter the final token amount."
+msgstr "Gib den endgültigen Münzbetrag ein."
+
+msgid "Enter the same password again."
+msgstr "Gib dasselbe Passwort noch einmal ein."
+
+msgid "Enter the setup code configured for this installation."
+msgstr "Gib den Einrichtungscode ein, der für diese Installation festgelegt wurde."
+
+msgid "Enter this world"
+msgstr "Diese Welt betreten"
+
+msgid "Enter your PIN"
+msgstr "Gib deine PIN ein"
+
+msgid "Equip world"
+msgstr "Welt ausrüsten"
+
+msgid "Every day"
+msgstr "Jeden Tag"
+
+msgid "Everyday"
+msgstr "Alltag"
+
+msgid "Everyday Surprise"
+msgstr "Alltagsüberraschung"
+
+msgid "Exchange galleons"
+msgstr "Galeonen tauschen"
+
+msgid "Existing accounts"
+msgstr "Bestehende Konten"
+
+msgid "Expired"
+msgstr "Abgelaufen"
+
+msgid "FIRST SIGN-IN"
+msgstr "ERSTE ANMELDUNG"
+
+msgid "Family"
+msgstr "Familie"
+
+msgid "Family accounts and application settings"
+msgstr "Familienkonten und Anwendungseinstellungen"
+
+msgid "Family created."
+msgstr "Familie erstellt."
+
+msgid "Family feedback"
+msgstr "Rückmeldungen der Familie"
+
+msgid "Family feedback stays on this server and can be reviewed by parents."
+msgstr "Rückmeldungen der Familie bleiben auf diesem Server und können von den Eltern eingesehen werden."
+
+msgid "Family name"
+msgstr "Familienname"
+
+msgid "Family name or nickname: "
+msgstr "Familienname oder Spitzname: "
+
+msgid "Family settings"
+msgstr "Familieneinstellungen"
+
+msgid "Family settings saved."
+msgstr "Familieneinstellungen gespeichert."
+
+msgid "Feed the panda"
+msgstr "Füttere den Panda"
+
+msgid "Feedback"
+msgstr "Rückmeldung"
+
+msgid "Feedback is saved in KinKudos, but email notifications are not configured."
+msgstr "Die Rückmeldung wurde in KinKudos gespeichert, aber E-Mail-Benachrichtigungen sind nicht eingerichtet."
+
+msgid "Feedback pages"
+msgstr "Seiten der Rückmeldungen"
+
+msgid "Feedback recipient email address"
+msgstr "E-Mail-Adresse für Rückmeldungen"
+
+msgid "Feedback status updated."
+msgstr "Status der Rückmeldung aktualisiert."
+
+msgid "Feedback was saved, but the email notification could not be sent."
+msgstr "Die Rückmeldung wurde gespeichert, aber die E-Mail-Benachrichtigung konnte nicht gesendet werden."
+
+msgid "Files"
+msgstr "Dateien"
+
+msgid "Filter"
+msgstr "Filtern"
+
+msgid "Filters"
+msgstr "Filter"
+
+msgid "Final point amount"
+msgstr "Endgültiger Punktebetrag"
+
+msgid "Final token amount"
+msgstr "Endgültiger Münzbetrag"
+
+msgid "Find a task"
+msgstr "Aufgabe suchen"
+
+msgid "Finish every project before the studio closes at midnight."
+msgstr "Schließe jedes Projekt ab, bevor das Studio um Mitternacht schließt."
+
+msgid "Finish setup"
+msgstr "Einrichtung abschließen"
+
+msgid "Finish today's assigned missions before midnight."
+msgstr "Erledige die heute zugewiesenen Missionen vor Mitternacht."
+
+msgid "Finish today's assigned quests before the day resets."
+msgstr "Erledige die heute zugewiesenen Quests, bevor der Tag neu beginnt."
+
+msgid "Finish today's assigned tasks before midnight."
+msgstr "Erledige die heute zugewiesenen Aufgaben vor Mitternacht."
+
+msgid "Finish today's bamboo tasks before bedtime."
+msgstr "Erledige die Bambus-Aufgaben von heute vor dem Schlafengehen."
+
+msgid "Finish today's commissioned projects before midnight."
+msgstr "Schließe die heute beauftragten Projekte vor Mitternacht ab."
+
+msgid "Finish today's list before the magic fades tonight."
+msgstr "Erledige die heutige Liste, bevor die Magie heute Nacht verfliegt."
+
+msgid "Finish your open surprise card before buying another."
+msgstr "Löse deine offene Überraschungskarte ein, bevor du eine neue kaufst."
+
+msgid "Fix and resubmit"
+msgstr "Nachbessern und erneut einreichen"
+
+msgid "For example, kitchen tablet"
+msgstr "Zum Beispiel Küchen-Tablet"
+
+msgid "For example: s3.eu-central-003.backblazeb2.com"
+msgstr "Zum Beispiel: s3.eu-central-003.backblazeb2.com"
+
+msgid "Forgot password"
+msgstr "Passwort vergessen"
+
+msgid "Fri"
+msgstr "Fr"
+
+msgid "From"
+msgstr "Von"
+
+msgid "From date must not be later than To date."
+msgstr "Das Von-Datum darf nicht nach dem Bis-Datum liegen."
+
+msgid "From gallery"
+msgstr "Aus der Galerie"
+
+msgid "Gallery"
+msgstr "Galerie"
+
+msgid "General"
+msgstr "Allgemein"
+
+msgid "German"
+msgstr "Deutsch"
+
+msgid "Get a new link"
+msgstr "Neuen Link anfordern"
+
+msgid "Gift"
+msgstr "Geschenk"
+
+msgid "Gift from %(name)s"
+msgstr "Geschenk von %(name)s"
+
+msgid "Gift to %(name)s"
+msgstr "Geschenk an %(name)s"
+
+msgid "Gifts"
+msgstr "Geschenke"
+
+msgid "Give bamboo"
+msgstr "Bambus verschenken"
+
+msgid "Give points"
+msgstr "Punkte verschenken"
+
+msgid "Go to this world"
+msgstr "Zu dieser Welt"
+
+msgid "Goal"
+msgstr "Ziel"
+
+msgid "Goal child filter"
+msgstr "Ziele nach Kind filtern"
+
+msgid "Goal closed"
+msgstr "Ziel geschlossen"
+
+msgid "Goal closed."
+msgstr "Ziel geschlossen."
+
+msgid "Goal closed: %(title)s"
+msgstr "Ziel geschlossen: %(title)s"
+
+msgid "Goal completed"
+msgstr "Ziel erreicht"
+
+msgid "Goal completed."
+msgstr "Ziel abgeschlossen."
+
+msgid "Goal completed: %(title)s"
+msgstr "Ziel abgeschlossen: %(title)s"
+
+msgid "Goal completion"
+msgstr "Zielabschluss"
+
+msgid "Goal created"
+msgstr "Ziel erstellt"
+
+msgid "Goal created: %(title)s"
+msgstr "Ziel erstellt: %(title)s"
+
+msgid "Goal deleted and %(amount)s points returned."
+msgstr "Ziel gelöscht und %(amount)s Punkte zurückgegeben."
+
+msgid "Goal deleted."
+msgstr "Ziel gelöscht."
+
+msgid "Goal deleted: %(title)s"
+msgstr "Ziel gelöscht: %(title)s"
+
+msgid "Goal deleted: %(title)s · %(amount)s points returned"
+msgstr "Ziel gelöscht: %(title)s · %(amount)s Punkte zurückgegeben"
+
+msgid "Goal reached"
+msgstr "Ziel erreicht"
+
+msgid "Goal reached: %(title)s"
+msgstr "Ziel erreicht: %(title)s"
+
+msgid "Goal title"
+msgstr "Titel des Ziels"
+
+msgid "Goal updated."
+msgstr "Ziel aktualisiert."
+
+msgid "Goals"
+msgstr "Ziele"
+
+msgid "Got it"
+msgstr "Verstanden"
+
+msgid "Guest access"
+msgstr "Gastzugang"
+
+msgid "Guest access for “%(name)s” was removed."
+msgstr "Der Gastzugang für „%(name)s“ wurde entfernt."
+
+msgid "Guest access unavailable"
+msgstr "Gastzugang nicht verfügbar"
+
+msgid "Guest accounts sign in with a PIN link, not a parent password."
+msgstr "Gastkonten melden sich über einen PIN-Link an, nicht mit einem Elternpasswort."
+
+msgid "Guest area"
+msgstr "Gastbereich"
+
+msgid "Guest area sections"
+msgstr "Bereiche des Gastbereichs"
+
+msgid "Guest invite cancelled."
+msgstr "Gasteinladung widerrufen."
+
+msgid "Guest name"
+msgstr "Name des Gastes"
+
+msgid "Guest sign-in"
+msgstr "Gast-Anmeldung"
+
+msgid "HQ"
+msgstr "Zentrale"
+
+msgid "HQ Arsenal"
+msgstr "Arsenal der Zentrale"
+
+msgid "HQ is still waiting"
+msgstr "Die Zentrale wartet noch"
+
+msgid "HQ setup"
+msgstr "Einrichtung der Zentrale"
+
+msgid "HQ tip"
+msgstr "Tipp der Zentrale"
+
+msgid "Happy birthday!"
+msgstr "Alles Gute zum Geburtstag!"
+
+msgid "Hello!"
+msgstr "Hallo!"
+
+msgid "Hello, %(name)s!"
+msgstr "Hallo, %(name)s!"
+
+msgid "Help the panda finish every task before bedtime at midnight."
+msgstr "Hilf dem Panda, jede Aufgabe vor der Schlafenszeit um Mitternacht zu erledigen."
+
+msgid "Hero Missions"
+msgstr "Heldenmissionen"
+
+msgid "Hero portrait"
+msgstr "Heldenporträt"
+
+msgid "Hero profile"
+msgstr "Heldenprofil"
+
+msgid "Hi! I'm sharing temporary access to our family space. This is a temporary sign-in link — keep it private. After you open it, create your own PIN so you can approve requests and assign day-to-day tasks."
+msgstr "Hallo! Ich teile einen befristeten Zugang zu unserem Familienbereich. Das ist ein befristeter Anmeldelink – bitte behalte ihn für dich. Lege nach dem Öffnen deine eigene PIN fest, damit du Anfragen freigeben und alltägliche Aufgaben zuweisen kannst."
+
+msgid "Hidden"
+msgstr "Ausgeblendet"
+
+msgid "Hidden Emerald Grid"
+msgstr "Verborgenes Smaragdgitter"
+
+msgid "Hide"
+msgstr "Ausblenden"
+
+msgid "History"
+msgstr "Verlauf"
+
+msgid "Home"
+msgstr "Start"
+
+msgid "How do I enable notifications?"
+msgstr "Wie aktiviere ich Benachrichtigungen?"
+
+msgid "How does the credit limit work?"
+msgstr "Wie funktioniert die Vorschussgrenze?"
+
+msgid "How often?"
+msgstr "Wie oft?"
+
+msgid "I am a child"
+msgstr "Ich bin ein Kind"
+
+msgid "I have an idea"
+msgstr "Ich habe eine Idee"
+
+msgid "I understand"
+msgstr "Ich habe verstanden"
+
+msgid "ID"
+msgstr "ID"
+
+msgid "IP restrictions add an optional security layer on top of device pairing and sign-in limits."
+msgstr "IP-Beschränkungen sind eine optionale zusätzliche Sicherheitsebene neben Gerätekopplung und Anmeldelimits."
+
+msgid "IP restrictions are optional and add another layer on top of device pairing."
+msgstr "IP-Beschränkungen sind optional und bilden eine weitere Ebene zusätzlich zur Gerätekopplung."
+
+msgid "IP restrictions disabled"
+msgstr "IP-Beschränkungen deaktiviert"
+
+msgid "Icon"
+msgstr "Symbol"
+
+msgid "Idea"
+msgstr "Idee"
+
+msgid "If the address belongs to an active parent account, the reset email has been sent. Check your spam folder too."
+msgstr "Wenn die Adresse zu einem aktiven Elternkonto gehört, wurde die E-Mail zum Zurücksetzen verschickt. Sieh auch im Spam-Ordner nach."
+
+msgid "If you did not make this request, ignore this email; your password will not be changed."
+msgstr "Wenn du das nicht angefordert hast, ignoriere diese E-Mail; dein Passwort wird nicht geändert."
+
+msgid "Include your current IP address before restricting all access."
+msgstr "Nimm deine aktuelle IP-Adresse auf, bevor du jeden Zugriff einschränkst."
+
+msgid "Incoming HQ orders"
+msgstr "Eingehende Befehle der Zentrale"
+
+msgid "Incorrect PIN."
+msgstr "Falsche PIN."
+
+msgid "Incorrect changes can stop future backups. Continue only if you understand the storage credentials and have saved the repository password outside this server."
+msgstr "Fehlerhafte Änderungen können künftige Sicherungen verhindern. Fahre nur fort, wenn du die Speicherzugangsdaten verstehst und das Repository-Passwort außerhalb dieses Servers gesichert hast."
+
+msgid "Informational"
+msgstr "Zur Information"
+
+msgid "Initial credit"
+msgstr "Anfänglicher Vorschuss"
+
+msgid "Initial setup by IP"
+msgstr "Ersteinrichtung nach IP"
+
+msgid "Inspiration Shop"
+msgstr "Inspirationsladen"
+
+msgid "Install for notifications"
+msgstr "Für Benachrichtigungen installieren"
+
+msgid "Internet access"
+msgstr "Internetzugang"
+
+msgid "Invalid IP address or network: %(value)s"
+msgstr "Ungültige IP-Adresse oder ungültiges Netzwerk: %(value)s"
+
+msgid "Inventory"
+msgstr "Inventar"
+
+msgid "Invite link:"
+msgstr "Einladungslink:"
+
+msgid "It costs %(cost)s earned %(unit)s. Your points may go up by up to 150, stay the same, or go down by up to 50. The result cannot reduce your balance below your credit limit."
+msgstr "Sie kostet %(cost)s verdiente %(unit)s. Deine Punkte können um bis zu 150 steigen, gleich bleiben oder um bis zu 50 sinken. Das Ergebnis kann dein Guthaben nicht unter deine Vorschussgrenze senken."
+
+msgid "JPEG, PNG, WebP, HEIC, or HEIF, up to 5 MB. The image will be cropped to a square."
+msgstr "JPEG, PNG, WebP, HEIC oder HEIF, bis zu 5 MB. Das Bild wird quadratisch zugeschnitten."
+
+msgid "JavaScript is required to use the private invite link."
+msgstr "Für den privaten Einladungslink wird JavaScript benötigt."
+
+msgid "JavaScript is required to use the private pairing link."
+msgstr "Für den privaten Kopplungslink wird JavaScript benötigt."
+
+msgid "Keep active"
+msgstr "Aktiv lassen"
+
+msgid "Keep feedback images for"
+msgstr "Bilder von Rückmeldungen aufbewahren für"
+
+msgid "Keep indefinitely"
+msgstr "Unbegrenzt aufbewahren"
+
+msgid "Keep task photos for"
+msgstr "Aufgabenfotos aufbewahren für"
+
+msgid "Keep the selection above and send it automatically on a schedule."
+msgstr "Behalte die Auswahl oben und sende sie automatisch nach Zeitplan."
+
+msgid "Keep the tasks above. Choose when to send them automatically."
+msgstr "Behalte die Aufgaben oben. Wähle, wann sie automatisch gesendet werden."
+
+msgid "KinKudos child device pairing"
+msgstr "KinKudos-Kindergerät koppeln"
+
+msgid "KinKudos feedback #%(report_id)s: %(report_type)s"
+msgstr "KinKudos-Rückmeldung #%(report_id)s: %(report_type)s"
+
+msgid "Language"
+msgstr "Sprache"
+
+msgid "Last"
+msgstr "Letzte"
+
+msgid "Last integrity check"
+msgstr "Letzte Integritätsprüfung"
+
+msgid "Last successful backup"
+msgstr "Letzte erfolgreiche Sicherung"
+
+msgid "Last used"
+msgstr "Zuletzt verwendet"
+
+msgid "Leave blank to keep the current PIN."
+msgstr "Leer lassen, um die aktuelle PIN zu behalten."
+
+msgid "Leave blank to keep the current password."
+msgstr "Leer lassen, um das aktuelle Passwort zu behalten."
+
+msgid "Link expires"
+msgstr "Link läuft ab"
+
+msgid "Linux PC"
+msgstr "Linux-PC"
+
+msgid "Lithuanian"
+msgstr "Litauisch"
+
+msgid "Lock code"
+msgstr "Sperrcode"
+
+msgid "Log"
+msgstr "Protokoll"
+
+msgid "Log out"
+msgstr "Abmelden"
+
+msgid "Login"
+msgstr "Anmelden"
+
+msgid "Mac"
+msgstr "Mac"
+
+msgid "Magic Academy"
+msgstr "Zauberakademie"
+
+msgid "Magic Chronicle"
+msgstr "Zauberchronik"
+
+msgid "Magic Shop"
+msgstr "Zauberladen"
+
+msgid "Make a panda wish"
+msgstr "Einen Panda-Wunsch äußern"
+
+msgid "Make it mine"
+msgstr "Mach es zu meinem"
+
+msgid "Manage"
+msgstr "Verwalten"
+
+msgid "Manage parent, child, and guest accounts."
+msgstr "Eltern-, Kinder- und Gastkonten verwalten."
+
+msgid "Manage sections"
+msgstr "Bereiche verwalten"
+
+msgid "Manage the family name and default language."
+msgstr "Familiennamen und Standardsprache verwalten."
+
+msgid "Management"
+msgstr "Verwaltung"
+
+msgid "Manual backup requested"
+msgstr "Manuelle Sicherung angefordert"
+
+msgid "Message from the owl post"
+msgstr "Nachricht von der Eulenpost"
+
+msgid "Minimum allowed balance"
+msgstr "Niedrigstes erlaubtes Guthaben"
+
+msgid "Minimum balance"
+msgstr "Mindestguthaben"
+
+msgid "Mission Log"
+msgstr "Missionsprotokoll"
+
+msgid "Mission accomplished"
+msgstr "Mission erfüllt"
+
+msgid "Mission complete"
+msgstr "Mission abgeschlossen"
+
+msgid "Missions"
+msgstr "Missionen"
+
+msgid "Mon"
+msgstr "Mo"
+
+msgid "More"
+msgstr "Mehr"
+
+msgid "More actions"
+msgstr "Weitere Aktionen"
+
+msgid "More information"
+msgstr "Weitere Informationen"
+
+msgid "Move available points into this goal."
+msgstr "Verfügbare Punkte in dieses Ziel verschieben."
+
+msgid "Move points back"
+msgstr "Punkte zurückverschieben"
+
+msgid "Move points into this goal."
+msgstr "Punkte in dieses Ziel verschieben."
+
+msgid "Move saved points back"
+msgstr "Gesparte Punkte zurückverschieben"
+
+msgid "My Gallery"
+msgstr "Meine Galerie"
+
+msgid "My PIN"
+msgstr "Meine PIN"
+
+msgid "My cozy den"
+msgstr "Meine gemütliche Höhle"
+
+msgid "My magic"
+msgstr "Meine Magie"
+
+msgid "My panda face"
+msgstr "Mein Pandagesicht"
+
+msgid "My photo"
+msgstr "Mein Foto"
+
+msgid "My portrait"
+msgstr "Mein Porträt"
+
+msgid "My skin"
+msgstr "Mein Skin"
+
+msgid "My space"
+msgstr "Mein Bereich"
+
+msgid "My studio"
+msgstr "Mein Studio"
+
+msgid "Mystery Crate"
+msgstr "Geheimnisvolle Kiste"
+
+msgid "Need %(amount)s %(unit)s more"
+msgstr "Noch %(amount)s %(unit)s nötig"
+
+msgid "Needs a decision"
+msgstr "Entscheidung nötig"
+
+msgid "Needs a fix"
+msgstr "Korrektur nötig"
+
+msgid "Needs changes"
+msgstr "Änderungen nötig"
+
+msgid "Needs improvement"
+msgstr "Verbesserung nötig"
+
+msgid "Negative amount"
+msgstr "Negativer Betrag"
+
+msgid "Network access"
+msgstr "Netzwerkzugriff"
+
+msgid "Network access can be changed only by a parent administrator."
+msgstr "Der Netzwerkzugriff kann nur von einem Eltern-Administrator geändert werden."
+
+msgid "Network access changed"
+msgstr "Netzwerkzugriff geändert"
+
+msgid "Network access settings saved."
+msgstr "Einstellungen für den Netzwerkzugriff gespeichert."
+
+msgid "Network access setup"
+msgstr "Netzwerkzugriff einrichten"
+
+msgid "Network and security"
+msgstr "Netzwerk und Sicherheit"
+
+msgid "Neutral"
+msgstr "Neutral"
+
+msgid "New"
+msgstr "Neu"
+
+msgid "New PIN"
+msgstr "Neue PIN"
+
+msgid "New avatar"
+msgstr "Neuer Avatar"
+
+msgid "New balance: {balance}."
+msgstr "Neues Guthaben: {balance}."
+
+msgid "New child profile"
+msgstr "Neues Kinderprofil"
+
+msgid "New code"
+msgstr "Neuer Code"
+
+msgid "New codes didn’t match — try again"
+msgstr "Die neuen Codes stimmen nicht überein – versuche es noch einmal"
+
+msgid "New each day"
+msgstr "Jeden Tag neu"
+
+msgid "New each morning"
+msgstr "Jeden Morgen neu"
+
+msgid "New every day"
+msgstr "Jeden Tag neu"
+
+msgid "New lock"
+msgstr "Neues Schloss"
+
+msgid "New parent account"
+msgstr "Neues Elternkonto"
+
+msgid "New parent password: "
+msgstr "Neues Elternpasswort: "
+
+msgid "New passcode"
+msgstr "Neuer Zugangscode"
+
+msgid "New password"
+msgstr "Neues Passwort"
+
+msgid "New request received"
+msgstr "Neue Anfrage erhalten"
+
+msgid "New reward requests are paused after half of the credit limit is used. They will be available again when the balance improves."
+msgstr "Neue Belohnungsanfragen pausieren, sobald die Hälfte der Vorschussgrenze ausgeschöpft ist. Sie sind wieder möglich, wenn sich das Guthaben erholt."
+
+msgid "New reward requests are paused because half of the available credit has been used. Earn more points to unlock them."
+msgstr "Neue Belohnungsanfragen pausieren, weil die Hälfte des verfügbaren Vorschusses verbraucht ist. Sammle mehr Punkte, um sie freizuschalten."
+
+msgid "Next"
+msgstr "Weiter"
+
+msgid "No IP addresses are blocked. Device pairing and sign-in protections remain active."
+msgstr "Es sind keine IP-Adressen gesperrt. Gerätekopplung und Anmeldeschutz bleiben aktiv."
+
+msgid "No active guest access."
+msgstr "Kein aktiver Gastzugang."
+
+msgid "No activity matches these filters."
+msgstr "Keine Aktivität passt zu diesen Filtern."
+
+msgid "No child devices are paired yet."
+msgstr "Es sind noch keine Kindergeräte gekoppelt."
+
+msgid "No child profiles have been created yet."
+msgstr "Es wurden noch keine Kinderprofile erstellt."
+
+msgid "No new features in this release."
+msgstr "Keine neuen Funktionen in dieser Version."
+
+msgid "No pending requests"
+msgstr "Keine offenen Anfragen"
+
+msgid "No pending requests."
+msgstr "Keine offenen Anfragen."
+
+msgid "No points were taken away."
+msgstr "Es wurden keine Punkte abgezogen."
+
+msgid "No separate fixes in this release."
+msgstr "Keine separaten Fehlerbehebungen in dieser Version."
+
+msgid "No tasks match your search."
+msgstr "Keine Aufgabe passt zu deiner Suche."
+
+msgid "None"
+msgstr "Keine"
+
+msgid "Not configured"
+msgstr "Nicht eingerichtet"
+
+msgid "Not enabled"
+msgstr "Nicht aktiviert"
+
+msgid "Not enough points"
+msgstr "Nicht genug Punkte"
+
+msgid "Not now"
+msgstr "Nicht jetzt"
+
+msgid "Not used recently"
+msgstr "In letzter Zeit nicht verwendet"
+
+msgid "Not used while IP restrictions are disabled"
+msgstr "Wird nicht verwendet, solange IP-Beschränkungen deaktiviert sind"
+
+msgid "Note"
+msgstr "Notiz"
+
+msgid "Note (optional)"
+msgstr "Notiz (optional)"
+
+msgid "Note from parents"
+msgstr "Notiz der Eltern"
+
+msgid "Nothing from this set is available to assign today."
+msgstr "Aus diesem Set kann heute nichts zugewiesen werden."
+
+msgid "Notifications"
+msgstr "Benachrichtigungen"
+
+msgid "Notifications are blocked in the device settings. Allow this app's notifications and try again."
+msgstr "Benachrichtigungen sind in den Geräteeinstellungen blockiert. Erlaube Benachrichtigungen für diese App und versuche es erneut."
+
+msgid "Notifications blocked"
+msgstr "Benachrichtigungen blockiert"
+
+msgid "Notifications could not be enabled on this device."
+msgstr "Benachrichtigungen konnten auf diesem Gerät nicht aktiviert werden."
+
+msgid "Notifications off"
+msgstr "Benachrichtigungen aus"
+
+msgid "Notifications on"
+msgstr "Benachrichtigungen an"
+
+msgid "Notifications unavailable"
+msgstr "Benachrichtigungen nicht verfügbar"
+
+msgid "Number of child profiles [1]: "
+msgstr "Anzahl der Kinderprofile [1]: "
+
+msgid "Old PIN"
+msgstr "Alte PIN"
+
+msgid "Old code"
+msgstr "Alter Code"
+
+msgid "Old lock"
+msgstr "Altes Schloss"
+
+msgid "Old passcode"
+msgstr "Alter Zugangscode"
+
+msgid "On iPhone and iPad, notifications only work in the installed app. In Safari tap Share, choose Add to Home Screen, enable Open as Web App, then launch the app from its icon."
+msgstr "Auf iPhone und iPad funktionieren Benachrichtigungen nur in der installierten App. Tippe in Safari auf „Teilen“, wähle „Zum Home-Bildschirm“, aktiviere „Als Web-App öffnen“ und starte die App dann über ihr Symbol."
+
+msgid "Once a week"
+msgstr "Einmal pro Woche"
+
+msgid "One extra hour of screen time"
+msgstr "Eine zusätzliche Stunde Bildschirmzeit"
+
+msgid "One or more selected tasks are no longer available today."
+msgstr "Eine oder mehrere ausgewählte Aufgaben sind heute nicht mehr verfügbar."
+
+msgid "One-time recovery code (save it in your password manager):"
+msgstr "Einmaliger Wiederherstellungscode (speichere ihn in deinem Passwortmanager):"
+
+msgid "Only a parent administrator can change backup settings."
+msgstr "Nur ein Eltern-Administrator kann die Sicherungseinstellungen ändern."
+
+msgid "Only a parent administrator can change email settings."
+msgstr "Nur ein Eltern-Administrator kann die E-Mail-Einstellungen ändern."
+
+msgid "Only a parent administrator can change network access."
+msgstr "Nur ein Eltern-Administrator kann den Netzwerkzugriff ändern."
+
+msgid "Only a parent administrator can manage an administrator account."
+msgstr "Nur ein Eltern-Administrator kann ein Administratorkonto verwalten."
+
+msgid "Only a parent administrator can revoke all devices."
+msgstr "Nur ein Eltern-Administrator kann alle Geräte widerrufen."
+
+msgid "Only a parent administrator can start a backup."
+msgstr "Nur ein Eltern-Administrator kann eine Sicherung starten."
+
+msgid "Only a waiting assigned task can be cancelled."
+msgstr "Nur eine wartende zugewiesene Aufgabe kann abgebrochen werden."
+
+msgid "Only paired devices can see child profiles or enter a child PIN."
+msgstr "Nur gekoppelte Geräte können Kinderprofile sehen oder eine Kinder-PIN eingeben."
+
+msgid "Only screenshots from resolved feedback are removed automatically."
+msgstr "Nur Screenshots von erledigten Rückmeldungen werden automatisch entfernt."
+
+msgid "Only separately saved points can be returned."
+msgstr "Nur separat gesparte Punkte können zurückgegeben werden."
+
+msgid "Only the options for the chosen schedule are used."
+msgstr "Es werden nur die Optionen des gewählten Zeitplans verwendet."
+
+msgid "Open"
+msgstr "Öffnen"
+
+msgid "Open child's note"
+msgstr "Notiz des Kindes öffnen"
+
+msgid "Open feedback"
+msgstr "Rückmeldung öffnen"
+
+msgid "Open guest invite"
+msgstr "Gasteinladung öffnen"
+
+msgid "Open parent area"
+msgstr "Elternbereich öffnen"
+
+msgid "Open release notes"
+msgstr "Versionshinweise öffnen"
+
+msgid "Open screenshot"
+msgstr "Screenshot öffnen"
+
+msgid "Open task photo"
+msgstr "Aufgabenfoto öffnen"
+
+msgid "Open this link on the child's device. It can be used once and expires in 10 minutes."
+msgstr "Öffne diesen Link auf dem Gerät des Kindes. Er ist einmal verwendbar und läuft in 10 Minuten ab."
+
+msgid "Open treat chest"
+msgstr "Leckerli-Truhe öffnen"
+
+msgid "Optional IP restrictions add another layer on top of device pairing and sign-in limits."
+msgstr "Optionale IP-Beschränkungen bilden eine weitere Ebene zusätzlich zu Gerätekopplung und Anmeldelimits."
+
+msgid "Optional for providers that do not require a region."
+msgstr "Optional bei Anbietern, die keine Region benötigen."
+
+msgid "Optional — a short note for your parents"
+msgstr "Optional – eine kurze Notiz für deine Eltern"
+
+msgid "Optional. Used only when email sending is enabled."
+msgstr "Optional. Wird nur verwendet, wenn der E-Mail-Versand aktiviert ist."
+
+msgid "Order"
+msgstr "Reihenfolge"
+
+msgid "Organic cards — like paint swatches."
+msgstr "Organische Karten – wie Farbmuster."
+
+msgid "Origin day"
+msgstr "Ursprungstag"
+
+msgid "Owl tip"
+msgstr "Eulen-Tipp"
+
+msgid "Owls & galleons"
+msgstr "Eulen & Galeonen"
+
+msgid "PIN"
+msgstr "PIN"
+
+msgid "PIN change steps"
+msgstr "Schritte zur PIN-Änderung"
+
+msgid "PIN changed."
+msgstr "PIN geändert."
+
+msgid "PIN keypad"
+msgstr "PIN-Tastenfeld"
+
+msgid "PIN locked"
+msgstr "PIN gesperrt"
+
+msgid "Page"
+msgstr "Seite"
+
+msgid "Page %(number)s of %(total)s"
+msgstr "Seite %(number)s von %(total)s"
+
+msgid "Paint this world"
+msgstr "Diese Welt bemalen"
+
+msgid "Pair child device"
+msgstr "Kindergerät koppeln"
+
+msgid "Pair this device"
+msgstr "Dieses Gerät koppeln"
+
+msgid "Paired devices"
+msgstr "Gekoppelte Geräte"
+
+msgid "Pairing link"
+msgstr "Kopplungslink"
+
+msgid "Pairing link:"
+msgstr "Kopplungslink:"
+
+msgid "Panda Tasks"
+msgstr "Panda-Aufgaben"
+
+msgid "Panda Tracks"
+msgstr "Panda-Spuren"
+
+msgid "Panda World"
+msgstr "Pandawelt"
+
+msgid "Panda den"
+msgstr "Pandahöhle"
+
+msgid "Panda priority"
+msgstr "Panda-Priorität"
+
+msgid "Panda tip"
+msgstr "Panda-Tipp"
+
+msgid "Panda's Dream"
+msgstr "Pandas Traum"
+
+msgid "Parent"
+msgstr "Elternteil"
+
+msgid "Parent account"
+msgstr "Elternkonto"
+
+msgid "Parent account “%(username)s” created."
+msgstr "Elternkonto „%(username)s“ erstellt."
+
+msgid "Parent account “%(username)s” removed."
+msgstr "Elternkonto „%(username)s“ entfernt."
+
+msgid "Parent account “%(username)s” updated."
+msgstr "Elternkonto „%(username)s“ aktualisiert."
+
+msgid "Parent accounts"
+msgstr "Elternkonten"
+
+msgid "Parent area"
+msgstr "Elternbereich"
+
+msgid "Parent area sections"
+msgstr "Bereiche des Elternbereichs"
+
+msgid "Parent email address (optional): "
+msgstr "E-Mail-Adresse eines Elternteils (optional): "
+
+msgid "Parent login by IP"
+msgstr "Eltern-Anmeldung nach IP"
+
+msgid "Parent login by account"
+msgstr "Eltern-Anmeldung nach Konto"
+
+msgid "Parent response"
+msgstr "Antwort der Eltern"
+
+msgid "Parent sign in"
+msgstr "Anmeldung für Eltern"
+
+msgid "Parent username [%(default)s]: "
+msgstr "Benutzername für Eltern [%(default)s]: "
+
+msgid "Parents may change this date without an additional approval."
+msgstr "Eltern können dieses Datum ohne weitere Freigabe ändern."
+
+msgid "Passcode"
+msgstr "Zugangscode"
+
+msgid "Password"
+msgstr "Passwort"
+
+msgid "Password changed"
+msgstr "Passwort geändert"
+
+msgid "Password reset by IP"
+msgstr "Passwort-Zurücksetzung nach IP"
+
+msgid "Password reset by account"
+msgstr "Passwort-Zurücksetzung nach Konto"
+
+msgid "Pause"
+msgstr "Pausieren"
+
+msgid "Paused"
+msgstr "Pausiert"
+
+msgid "Paused \"%(name)s\"."
+msgstr "„%(name)s“ pausiert."
+
+msgid "Pearls"
+msgstr "Perlen"
+
+msgid "Penalties"
+msgstr "Strafen"
+
+msgid "Penalty"
+msgstr "Strafe"
+
+msgid "Penalty assigned."
+msgstr "Strafe vergeben."
+
+msgid "Penalty “%(penalty)s” assigned to %(name)s."
+msgstr "Strafe „%(penalty)s“ an %(name)s vergeben."
+
+msgid "Pending"
+msgstr "Ausstehend"
+
+msgid "Pending Verification..."
+msgstr "Wartet auf Prüfung …"
+
+msgid "Pending and revision-requested task photos are never removed."
+msgstr "Aufgabenfotos, die noch ausstehen oder überarbeitet werden sollen, werden nie entfernt."
+
+msgid "Pending invites"
+msgstr "Offene Einladungen"
+
+msgid "Pending requests"
+msgstr "Offene Anfragen"
+
+msgid "People and devices"
+msgstr "Personen und Geräte"
+
+msgid "Phone"
+msgstr "Handy"
+
+msgid "Photo for %(task)s"
+msgstr "Foto für %(task)s"
+
+msgid "Photo removed"
+msgstr "Foto entfernt"
+
+msgid "Photo removed according to the retention setting"
+msgstr "Foto gemäß Aufbewahrungseinstellung entfernt"
+
+msgid "Photo selected"
+msgstr "Foto ausgewählt"
+
+msgid "Photos"
+msgstr "Fotos"
+
+msgid "Pick a biome"
+msgstr "Wähle ein Biom"
+
+msgid "Pick a mood"
+msgstr "Wähle eine Stimmung"
+
+msgid "Pick photo"
+msgstr "Foto wählen"
+
+msgid "Planned"
+msgstr "Geplant"
+
+msgid "Player birthday"
+msgstr "Geburtstag des Spielers"
+
+msgid "Player icon"
+msgstr "Spielersymbol"
+
+msgid "Player pad"
+msgstr "Spielerfeld"
+
+msgid "Point adjustments"
+msgstr "Punkteanpassungen"
+
+msgid "Point amount"
+msgstr "Punktebetrag"
+
+msgid "Point history"
+msgstr "Punkteverlauf"
+
+msgid "Point history is empty."
+msgstr "Der Punkteverlauf ist leer."
+
+msgid "Point transactions cannot be changed."
+msgstr "Punktebuchungen können nicht geändert werden."
+
+msgid "Point transactions cannot be deleted."
+msgstr "Punktebuchungen können nicht gelöscht werden."
+
+msgid "Points"
+msgstr "Punkte"
+
+msgid "Points and tasks"
+msgstr "Punkte und Aufgaben"
+
+msgid "Points for a task photo"
+msgstr "Punkte für ein Aufgabenfoto"
+
+msgid "Points returned from goal"
+msgstr "Punkte aus Ziel zurückgegeben"
+
+msgid "Points saved separately for goals. They cannot be used for rewards."
+msgstr "Separat für Ziele gesparte Punkte. Sie können nicht für Belohnungen verwendet werden."
+
+msgid "Points saved to goal"
+msgstr "Punkte im Ziel gespart"
+
+msgid "Points to add"
+msgstr "Hinzuzufügende Punkte"
+
+msgid "Points to give"
+msgstr "Zu verschenkende Punkte"
+
+msgid "Points were saved for this goal."
+msgstr "Für dieses Ziel wurden Punkte gespart."
+
+msgid "Present artwork"
+msgstr "Kunstwerk präsentieren"
+
+msgid "Previous"
+msgstr "Zurück"
+
+msgid "Priority"
+msgstr "Priorität"
+
+msgid "Priority build"
+msgstr "Prioritäts-Bau"
+
+msgid "Priority challenge"
+msgstr "Prioritäts-Herausforderung"
+
+msgid "Private pairing link"
+msgstr "Privater Kopplungslink"
+
+msgid "Private sign-in link"
+msgstr "Privater Anmeldelink"
+
+msgid "Private sketch code"
+msgstr "Privater Skizzencode"
+
+msgid "Privileges"
+msgstr "Berechtigungen"
+
+msgid "Prize requested!"
+msgstr "Preis angefragt!"
+
+msgid "Prize shop"
+msgstr "Preisladen"
+
+msgid "Problem"
+msgstr "Problem"
+
+msgid "Project finished"
+msgstr "Projekt fertig"
+
+msgid "Project ready for review"
+msgstr "Projekt bereit zur Prüfung"
+
+msgid "Project settings"
+msgstr "Projekteinstellungen"
+
+msgid "Propose a secret plan"
+msgstr "Einen geheimen Plan vorschlagen"
+
+msgid "Protect the family database and uploaded photos."
+msgstr "Die Familiendatenbank und hochgeladene Fotos schützen."
+
+msgid "Provider"
+msgstr "Anbieter"
+
+msgid "Purchases blocked"
+msgstr "Käufe gesperrt"
+
+msgid "Purpose"
+msgstr "Zweck"
+
+msgid "Quest complete"
+msgstr "Quest abgeschlossen"
+
+msgid "Quest tip"
+msgstr "Quest-Tipp"
+
+msgid "Quick actions"
+msgstr "Schnellaktionen"
+
+msgid "Random skin"
+msgstr "Zufälliger Skin"
+
+msgid "Reached goal"
+msgstr "Erreichtes Ziel"
+
+msgid "Ready for today"
+msgstr "Bereit für heute"
+
+msgid "Ready for today's tasks?"
+msgstr "Bereit für die Aufgaben von heute?"
+
+msgid "Ready to save"
+msgstr "Bereit zum Sparen"
+
+msgid "Reason"
+msgstr "Grund"
+
+msgid "Recent backup actions"
+msgstr "Letzte Sicherungsvorgänge"
+
+msgid "Recipient"
+msgstr "Empfänger"
+
+msgid "Refresh requests"
+msgstr "Anfragen aktualisieren"
+
+msgid "Region"
+msgstr "Region"
+
+msgid "Reject"
+msgstr "Ablehnen"
+
+msgid "Reject birthday change"
+msgstr "Geburtstagsänderung ablehnen"
+
+msgid "Reject task"
+msgstr "Aufgabe ablehnen"
+
+msgid "Rejected"
+msgstr "Abgelehnt"
+
+msgid "Rejected by"
+msgstr "Abgelehnt von"
+
+msgid "Rejection reason"
+msgstr "Grund der Ablehnung"
+
+msgid "Remove"
+msgstr "Entfernen"
+
+msgid "Remove child profile “%(name)s”? History will be preserved."
+msgstr "Kinderprofil „%(name)s“ entfernen? Der Verlauf bleibt erhalten."
+
+msgid "Remove guest access “%(name)s”?"
+msgstr "Gastzugang „%(name)s“ entfernen?"
+
+msgid "Remove names, PINs, screenshots, email addresses, server details, and other family information before posting publicly."
+msgstr "Entferne vor einer öffentlichen Veröffentlichung Namen, PINs, Screenshots, E-Mail-Adressen, Serverdetails und andere Familieninformationen."
+
+msgid "Remove parent account “%(username)s”?"
+msgstr "Elternkonto „%(username)s“ entfernen?"
+
+msgid "Remove photo"
+msgstr "Foto entfernen"
+
+msgid "Rename device"
+msgstr "Gerät umbenennen"
+
+msgid "Repeat"
+msgstr "Wiederholen"
+
+msgid "Repeat PIN"
+msgstr "PIN wiederholen"
+
+msgid "Repeat new"
+msgstr "Neu wiederholen"
+
+msgid "Repeat new PIN"
+msgstr "Neue PIN wiederholen"
+
+msgid "Repeat new code"
+msgstr "Neuen Code wiederholen"
+
+msgid "Repeat new password"
+msgstr "Neues Passwort wiederholen"
+
+msgid "Repeat password"
+msgstr "Passwort wiederholen"
+
+msgid "Repeat: "
+msgstr "Wiederholen: "
+
+msgid "Report a KinKudos bug"
+msgstr "Einen KinKudos-Fehler melden"
+
+msgid "Report a KinKudos software bug on GitHub"
+msgstr "Einen KinKudos-Softwarefehler auf GitHub melden"
+
+msgid "Report a bug"
+msgstr "Fehler melden"
+
+msgid "Repository"
+msgstr "Repository"
+
+msgid "Request a correction"
+msgstr "Korrektur anfordern"
+
+msgid "Request completion"
+msgstr "Abschluss melden"
+
+msgid "Request from arsenal"
+msgstr "Aus dem Arsenal anfordern"
+
+msgid "Requested birthday change: %(current)s → %(requested)s."
+msgstr "Angefragte Geburtstagsänderung: %(current)s → %(requested)s."
+
+msgid "Required before changing backup credentials."
+msgstr "Erforderlich, bevor die Sicherungszugangsdaten geändert werden."
+
+msgid "Required before changing network access."
+msgstr "Erforderlich, bevor der Netzwerkzugriff geändert wird."
+
+msgid "Required before changing sensitive email settings."
+msgstr "Erforderlich, bevor vertrauliche E-Mail-Einstellungen geändert werden."
+
+msgid "Reset"
+msgstr "Zurücksetzen"
+
+msgid "Reset link"
+msgstr "Link zum Zurücksetzen"
+
+msgid "Reset password"
+msgstr "Passwort zurücksetzen"
+
+msgid "Resolve the pending goal request before changing goal modes."
+msgstr "Kläre die ausstehende Zielanfrage, bevor du den Zielmodus änderst."
+
+msgid "Resolved"
+msgstr "Erledigt"
+
+msgid "Restored"
+msgstr "Wiederhergestellt"
+
+msgid "Restrict all access"
+msgstr "Jeden Zugriff einschränken"
+
+msgid "Restrict child access"
+msgstr "Kinderzugang einschränken"
+
+msgid "Resume"
+msgstr "Fortsetzen"
+
+msgid "Resumed \"%(name)s\"."
+msgstr "„%(name)s“ fortgesetzt."
+
+msgid "Retention"
+msgstr "Aufbewahrung"
+
+msgid "Return points and delete"
+msgstr "Punkte zurückgeben und löschen"
+
+msgid "Return saved points before closing"
+msgstr "Gesparte Punkte vor dem Schließen zurückgeben"
+
+msgid "Return saved points before closing this goal."
+msgstr "Gib die gesparten Punkte zurück, bevor du dieses Ziel schließt."
+
+msgid "Return the excess saved points before lowering this target."
+msgstr "Gib die überzähligen gesparten Punkte zurück, bevor du dieses Ziel herabsetzt."
+
+msgid "Return the saved points before changing this goal's mode."
+msgstr "Gib die gesparten Punkte zurück, bevor du die Sparart dieses Ziels änderst."
+
+msgid "Returned"
+msgstr "Zurückgegeben"
+
+msgid "Returned %(amount)s points from %(title)s"
+msgstr "%(amount)s Punkte aus %(title)s zurückgegeben"
+
+msgid "Returned by"
+msgstr "Zurückgegeben von"
+
+msgid "Returned from %(title)s"
+msgstr "Zurück aus %(title)s"
+
+msgid "Returned from goal"
+msgstr "Aus Ziel zurückgegeben"
+
+msgid "Revealed"
+msgstr "Aufgedeckt"
+
+msgid "Review feedback submitted by family members."
+msgstr "Rückmeldungen von Familienmitgliedern ansehen."
+
+msgid "Reviewed"
+msgstr "Angesehen"
+
+msgid "Revoke"
+msgstr "Widerrufen"
+
+msgid "Revoke all child devices"
+msgstr "Alle Kindergeräte widerrufen"
+
+msgid "Revoke all devices"
+msgstr "Alle Geräte widerrufen"
+
+msgid "Revoke child access for this device?"
+msgstr "Kinderzugang für dieses Gerät widerrufen?"
+
+msgid "Reward"
+msgstr "Belohnung"
+
+msgid "Reward Chest"
+msgstr "Belohnungstruhe"
+
+msgid "Reward approved."
+msgstr "Belohnung freigegeben."
+
+msgid "Reward request"
+msgstr "Belohnungsanfrage"
+
+msgid "Reward request rejected."
+msgstr "Belohnungsanfrage abgelehnt."
+
+msgid "Rewards"
+msgstr "Belohnungen"
+
+msgid "Role"
+msgstr "Rolle"
+
+msgid "Round cards — easy for little fingers."
+msgstr "Runde Karten – leicht für kleine Finger."
+
+msgid "Rub the silver surface with your finger. Three matching numbers reveal the result."
+msgstr "Rubbel mit dem Finger über die silberne Fläche. Drei gleiche Zahlen zeigen das Ergebnis."
+
+msgid "S3 endpoint"
+msgstr "S3-Endpunkt"
+
+msgid "S3-compatible storage"
+msgstr "S3-kompatibler Speicher"
+
+msgid "SMTP is used for password recovery and optional feedback notifications."
+msgstr "SMTP wird für die Passwort-Wiederherstellung und optionale Benachrichtigungen über Rückmeldungen verwendet."
+
+msgid "SMTP password"
+msgstr "SMTP-Passwort"
+
+msgid "SMTP port"
+msgstr "SMTP-Port"
+
+msgid "SMTP server"
+msgstr "SMTP-Server"
+
+msgid "SMTP username"
+msgstr "SMTP-Benutzername"
+
+msgid "SSL/TLS"
+msgstr "SSL/TLS"
+
+msgid "STARTTLS"
+msgstr "STARTTLS"
+
+msgid "Sat"
+msgstr "Sa"
+
+msgid "Saturday"
+msgstr "Samstag"
+
+msgid "Saturday and Sunday"
+msgstr "Samstag und Sonntag"
+
+msgid "Save"
+msgstr "Speichern"
+
+msgid "Save PIN"
+msgstr "PIN speichern"
+
+msgid "Save account"
+msgstr "Konto speichern"
+
+msgid "Save adjustment"
+msgstr "Anpassung speichern"
+
+msgid "Save as a set"
+msgstr "Als Set speichern"
+
+msgid "Save bamboo code"
+msgstr "Bambus-Code speichern"
+
+msgid "Save birthday"
+msgstr "Geburtstag speichern"
+
+msgid "Save code"
+msgstr "Code speichern"
+
+msgid "Save credit"
+msgstr "Vorschuss speichern"
+
+msgid "Save for a dream"
+msgstr "Für einen Traum sparen"
+
+msgid "Save lock code"
+msgstr "Sperrcode speichern"
+
+msgid "Save new PIN"
+msgstr "Neue PIN speichern"
+
+msgid "Save passcode"
+msgstr "Zugangscode speichern"
+
+msgid "Save password"
+msgstr "Passwort speichern"
+
+msgid "Save profile"
+msgstr "Profil speichern"
+
+msgid "Save secret code"
+msgstr "Geheimcode speichern"
+
+msgid "Save separately"
+msgstr "Separat sparen"
+
+msgid "Save set"
+msgstr "Set speichern"
+
+msgid "Save settings"
+msgstr "Einstellungen speichern"
+
+msgid "Save sketch code"
+msgstr "Skizzencode speichern"
+
+msgid "Save this recovery code in your password manager. It will not be shown again."
+msgstr "Speichere diesen Wiederherstellungscode in deinem Passwortmanager. Er wird nicht noch einmal angezeigt."
+
+msgid "Saved"
+msgstr "Gespart"
+
+msgid "Saved %(amount)s points for %(title)s"
+msgstr "%(amount)s Punkte für %(title)s gespart"
+
+msgid "Saved for %(title)s"
+msgstr "Gespart für %(title)s"
+
+msgid "Saved points"
+msgstr "Gesparte Punkte"
+
+msgid "Saved points are kept for this goal and cannot be used for rewards."
+msgstr "Gesparte Punkte bleiben für dieses Ziel reserviert und können nicht für Belohnungen verwendet werden."
+
+msgid "Saved separately"
+msgstr "Separat gespart"
+
+msgid "Saved set \"%(name)s\"."
+msgstr "Set „%(name)s“ gespeichert."
+
+msgid "Saved sets"
+msgstr "Gespeicherte Sets"
+
+msgid "Saved to goal"
+msgstr "Im Ziel gespart"
+
+msgid "Saves family preferences only."
+msgstr "Speichert nur die Familieneinstellungen."
+
+msgid "Savings goal"
+msgstr "Sparziel"
+
+msgid "Savings mode saved."
+msgstr "Sparart gespeichert."
+
+msgid "Savings mode selected"
+msgstr "Sparart gewählt"
+
+msgid "Savings mode selected for %(title)s"
+msgstr "Sparart für %(title)s gewählt"
+
+msgid "Say cheese"
+msgstr "Bitte lächeln"
+
+msgid "Say it again"
+msgstr "Sag es noch einmal"
+
+msgid "Screenshot"
+msgstr "Screenshot"
+
+msgid "Screenshot (optional)"
+msgstr "Screenshot (optional)"
+
+msgid "Screenshot removed"
+msgstr "Screenshot entfernt"
+
+msgid "Secret Plan"
+msgstr "Geheimer Plan"
+
+msgid "Secret bamboo code"
+msgstr "Geheimer Bambus-Code"
+
+msgid "Secret code"
+msgstr "Geheimcode"
+
+msgid "Sections"
+msgstr "Bereiche"
+
+msgid "See what was added and fixed in every application version."
+msgstr "Sieh, was in jeder Version der Anwendung hinzugefügt und behoben wurde."
+
+msgid "Select HQ theme"
+msgstr "Thema der Zentrale wählen"
+
+msgid "Select at least one child."
+msgstr "Wähle mindestens ein Kind."
+
+msgid "Select skin pack"
+msgstr "Skin-Paket wählen"
+
+msgid "Self-portrait"
+msgstr "Selbstporträt"
+
+msgid "Send a link"
+msgstr "Link senden"
+
+msgid "Send a signal to HQ"
+msgstr "Ein Signal an die Zentrale senden"
+
+msgid "Send again"
+msgstr "Erneut senden"
+
+msgid "Send an owl"
+msgstr "Eine Eule schicken"
+
+msgid "Send at"
+msgstr "Senden um"
+
+msgid "Send cubes to sibling"
+msgstr "Würfel an Geschwister senden"
+
+msgid "Send family feedback"
+msgstr "Rückmeldung der Familie senden"
+
+msgid "Send feedback"
+msgstr "Rückmeldung senden"
+
+msgid "Send gift"
+msgstr "Geschenk senden"
+
+msgid "Send reset link"
+msgstr "Link zum Zurücksetzen senden"
+
+msgid "Send signal"
+msgstr "Signal senden"
+
+msgid "Send tasks"
+msgstr "Aufgaben senden"
+
+msgid "Send {amount} points to {recipient}?"
+msgstr "{amount} Punkte an {recipient} senden?"
+
+msgid "Sender email address"
+msgstr "Absender-E-Mail-Adresse"
+
+msgid "Sent to %(email)s."
+msgstr "An %(email)s gesendet."
+
+msgid "Server"
+msgstr "Server"
+
+msgid "Set a new password here:"
+msgstr "Lege hier ein neues Passwort fest:"
+
+msgid "Set credit"
+msgstr "Vorschuss festlegen"
+
+msgid "Set name"
+msgstr "Name des Sets"
+
+msgid "Set the lowest balance this child may spend down to."
+msgstr "Lege das niedrigste Guthaben fest, bis zu dem dieses Kind ausgeben darf."
+
+msgid "Set up KinKudos"
+msgstr "KinKudos einrichten"
+
+msgid "Set up the system"
+msgstr "System einrichten"
+
+msgid "Set up this device"
+msgstr "Dieses Gerät einrichten"
+
+msgid "Settings"
+msgstr "Einstellungen"
+
+msgid "Setup code"
+msgstr "Einrichtungscode"
+
+msgid "Setup complete"
+msgstr "Einrichtung abgeschlossen"
+
+msgid "Shared reason"
+msgstr "Gemeinsamer Grund"
+
+msgid "Shared reason (optional)"
+msgstr "Gemeinsamer Grund (optional)"
+
+msgid "Share…"
+msgstr "Teilen …"
+
+msgid "Show"
+msgstr "Anzeigen"
+
+msgid "Shown in family-facing headings and messages."
+msgstr "Wird in Überschriften und Nachrichten für die Familie angezeigt."
+
+msgid "Sign in"
+msgstr "Anmelden"
+
+msgid "Signal received! Mission evidence was delivered to HQ."
+msgstr "Signal empfangen! Die Missionsbeweise wurden an die Zentrale übermittelt."
+
+msgid "Silver Mystery Canvas"
+msgstr "Silberne Geheimleinwand"
+
+msgid "Small tasks."
+msgstr "Kleine Aufgaben."
+
+msgid "Snap"
+msgstr "Knipsen"
+
+msgid "Something is not working"
+msgstr "Etwas funktioniert nicht"
+
+msgid "Spawn day"
+msgstr "Spawn-Tag"
+
+msgid "Spell complete"
+msgstr "Zauber vollbracht"
+
+msgid "Square buttons. Big taps."
+msgstr "Eckige Knöpfe. Große Tippflächen."
+
+msgid "Status"
+msgstr "Status"
+
+msgid "Storage provider"
+msgstr "Speicheranbieter"
+
+msgid "Studio priority"
+msgstr "Studio-Priorität"
+
+msgid "Studio projects are waiting"
+msgstr "Studioprojekte warten"
+
+msgid "Submit"
+msgstr "Absenden"
+
+msgid "Submit block"
+msgstr "Block einreichen"
+
+msgid "Submit project"
+msgstr "Projekt einreichen"
+
+msgid "Submit task"
+msgstr "Aufgabe einreichen"
+
+msgid "Suggest"
+msgstr "Vorschlagen"
+
+msgid "Suggest a reward or goal"
+msgstr "Eine Belohnung oder ein Ziel vorschlagen"
+
+msgid "Suggest an idea"
+msgstr "Eine Idee vorschlagen"
+
+msgid "Suggested"
+msgstr "Vorgeschlagen"
+
+msgid "Suggested point amount"
+msgstr "Vorgeschlagener Punktebetrag"
+
+msgid "Suggested token amount"
+msgstr "Vorgeschlagener Münzbetrag"
+
+msgid "Suggestion"
+msgstr "Vorschlag"
+
+msgid "Suggestion approved."
+msgstr "Vorschlag angenommen."
+
+msgid "Suggestion rejected."
+msgstr "Vorschlag abgelehnt."
+
+msgid "Sun"
+msgstr "So"
+
+msgid "Sunday"
+msgstr "Sonntag"
+
+msgid "Superhero HQ"
+msgstr "Superhelden-Zentrale"
+
+msgid "Surprise HQ"
+msgstr "Überraschungszentrale"
+
+msgid "Surprise biome"
+msgstr "Überraschungsbiom"
+
+msgid "Surprise card"
+msgstr "Überraschungskarte"
+
+msgid "Surprise card price"
+msgstr "Preis der Überraschungskarte"
+
+msgid "Surprise card result"
+msgstr "Ergebnis der Überraschungskarte"
+
+msgid "Surprise cards"
+msgstr "Überraschungskarten"
+
+msgid "Surprise cards are disabled."
+msgstr "Überraschungskarten sind deaktiviert."
+
+msgid "Surprise cards are paused until your point balance improves."
+msgstr "Überraschungskarten pausieren, bis sich dein Punktestand erholt."
+
+msgid "Surprise cards disabled"
+msgstr "Überraschungskarten deaktiviert"
+
+msgid "Surprise cards this week: %(remaining)s of %(limit)s"
+msgstr "Überraschungskarten diese Woche: %(remaining)s von %(limit)s"
+
+msgid "Surprise cards used this week. The limit resets every Monday."
+msgstr "Die Überraschungskarten dieser Woche sind aufgebraucht. Das Limit wird jeden Montag zurückgesetzt."
+
+msgid "Surprise mood"
+msgstr "Überraschungsstimmung"
+
+msgid "Surprise world"
+msgstr "Überraschungswelt"
+
+msgid "Switch profile"
+msgstr "Profil wechseln"
+
+msgid "Tablet"
+msgstr "Tablet"
+
+msgid "Take from the chest"
+msgstr "Aus der Truhe nehmen"
+
+msgid "Take photo"
+msgstr "Foto aufnehmen"
+
+msgid "Tap a world. It changes colours, words, and sounds."
+msgstr "Tippe auf eine Welt. Sie ändert Farben, Wörter und Klänge."
+
+msgid "Target amount"
+msgstr "Zielbetrag"
+
+msgid "Task"
+msgstr "Aufgabe"
+
+msgid "Task approved."
+msgstr "Aufgabe freigegeben."
+
+msgid "Task finished"
+msgstr "Aufgabe erledigt"
+
+msgid "Task name"
+msgstr "Name der Aufgabe"
+
+msgid "Task photo"
+msgstr "Aufgabenfoto"
+
+msgid "Task photo settings"
+msgstr "Einstellungen für Aufgabenfotos"
+
+msgid "Task rejected"
+msgstr "Aufgabe abgelehnt"
+
+msgid "Task rejected."
+msgstr "Aufgabe abgelehnt."
+
+msgid "Tasks"
+msgstr "Aufgaben"
+
+msgid "Tasks and rewards"
+msgstr "Aufgaben und Belohnungen"
+
+msgid "Tasks from your parents"
+msgstr "Aufgaben von deinen Eltern"
+
+msgid "Tasks were assigned to %(name)s for today."
+msgstr "%(name)s wurden Aufgaben für heute zugewiesen."
+
+msgid "Tasks, penalties and rewards"
+msgstr "Aufgaben, Strafen und Belohnungen"
+
+msgid "Tell the child what should be improved."
+msgstr "Sag dem Kind, was verbessert werden sollte."
+
+msgid "Tell us what is not working or what you would like to add."
+msgstr "Sag uns, was nicht funktioniert oder was du dir wünschst."
+
+msgid "Temporarily locked"
+msgstr "Vorübergehend gesperrt"
+
+msgid "Temporary access for grandparents, relatives, or babysitters. They sign in with a PIN. They do not receive notifications."
+msgstr "Befristeter Zugang für Großeltern, Verwandte oder Babysitter. Sie melden sich mit einer PIN an. Sie erhalten keine Benachrichtigungen."
+
+msgid "Thank you. Your feedback was sent."
+msgstr "Danke. Deine Rückmeldung wurde gesendet."
+
+msgid "The HQ arsenal unlocks after today's priority missions are complete."
+msgstr "Das Arsenal der Zentrale öffnet, sobald die wichtigen Missionen von heute erledigt sind."
+
+msgid "The PIN must contain digits only."
+msgstr "Die PIN darf nur Ziffern enthalten."
+
+msgid "The PIN must contain exactly 4 digits."
+msgstr "Die PIN muss genau 4 Ziffern haben."
+
+msgid "The PINs do not match."
+msgstr "Die PINs stimmen nicht überein."
+
+msgid "The Web Push endpoint is invalid."
+msgstr "Der Web-Push-Endpunkt ist ungültig."
+
+msgid "The Web Push key is invalid."
+msgstr "Der Web-Push-Schlüssel ist ungültig."
+
+msgid "The activity history is empty."
+msgstr "Der Aktivitätsverlauf ist leer."
+
+msgid "The assigned task was cancelled."
+msgstr "Die zugewiesene Aufgabe wurde abgebrochen."
+
+msgid "The backup could not be started: %(error)s"
+msgstr "Die Sicherung konnte nicht gestartet werden: %(error)s"
+
+msgid "The backup service is unavailable. Ask the server administrator to check the backup container."
+msgstr "Der Sicherungsdienst ist nicht verfügbar. Bitte den Server-Administrator, den Sicherungscontainer zu prüfen."
+
+msgid "The bamboo was sent to your parents for approval!"
+msgstr "Der Bambus wurde zur Freigabe an deine Eltern geschickt!"
+
+msgid "The birthday change was sent to the parents for approval."
+msgstr "Die Geburtstagsänderung wurde zur Freigabe an die Eltern geschickt."
+
+msgid "The birthday date has not changed."
+msgstr "Das Geburtsdatum hat sich nicht geändert."
+
+msgid "The changelog is empty."
+msgstr "Das Änderungsprotokoll ist leer."
+
+msgid "The child's name is required."
+msgstr "Der Name des Kindes ist erforderlich."
+
+msgid "The configured setup code is too short. Ask the server administrator to generate a longer code."
+msgstr "Der eingerichtete Einrichtungscode ist zu kurz. Bitte den Server-Administrator, einen längeren Code zu erzeugen."
+
+msgid "The corrected task was sent for approval again."
+msgstr "Die nachgebesserte Aufgabe wurde erneut zur Freigabe geschickt."
+
+msgid "The cost must be greater than zero."
+msgstr "Die Kosten müssen größer als null sein."
+
+msgid "The current IP address could not be verified."
+msgstr "Die aktuelle IP-Adresse konnte nicht überprüft werden."
+
+msgid "The current PIN is incorrect."
+msgstr "Die aktuelle PIN ist falsch."
+
+msgid "The current parent password is incorrect."
+msgstr "Das aktuelle Elternpasswort ist falsch."
+
+msgid "The family name is required."
+msgstr "Der Familienname ist erforderlich."
+
+msgid "The family name or nickname is required."
+msgstr "Der Familienname oder Spitzname ist erforderlich."
+
+msgid "The family-wide surprise card switch must also be enabled."
+msgstr "Der familienweite Schalter für Überraschungskarten muss ebenfalls aktiviert sein."
+
+msgid "The gift amount must be greater than zero."
+msgstr "Das Geschenk muss größer als null sein."
+
+msgid "The goal cannot be completed because the available balance changed."
+msgstr "Das Ziel kann nicht abgeschlossen werden, weil sich das verfügbare Guthaben geändert hat."
+
+msgid "The goal target must be greater than zero."
+msgstr "Der Zielbetrag muss größer als null sein."
+
+msgid "The goal was sent to the parents for approval."
+msgstr "Das Ziel wurde zur Freigabe an die Eltern geschickt."
+
+msgid "The goal will stay active."
+msgstr "Das Ziel bleibt aktiv."
+
+msgid "The image cannot be larger than 12 MB."
+msgstr "Das Bild darf nicht größer als 12 MB sein."
+
+msgid "The image cannot be larger than 5 MB."
+msgstr "Das Bild darf nicht größer als 5 MB sein."
+
+msgid "The image could not be processed. Choose another file."
+msgstr "Das Bild konnte nicht verarbeitet werden. Wähle eine andere Datei."
+
+msgid "The inspiration shop opens after today's commissioned projects are finished."
+msgstr "Der Inspirationsladen öffnet, sobald die heute beauftragten Projekte fertig sind."
+
+msgid "The invite was created, but the email could not be sent."
+msgstr "Die Einladung wurde erstellt, aber die E-Mail konnte nicht gesendet werden."
+
+msgid "The limit resets every Monday for each child. The default is 3."
+msgstr "Das Limit wird jeden Montag für jedes Kind zurückgesetzt. Standard ist 3."
+
+msgid "The link is valid for 6 hours or until a PIN is created."
+msgstr "Der Link ist 6 Stunden gültig oder bis eine PIN festgelegt wurde."
+
+msgid "The link is valid for one hour and can only be used once."
+msgstr "Der Link ist eine Stunde gültig und kann nur einmal verwendet werden."
+
+msgid "The magic shop opens after today's enchanted duties are complete."
+msgstr "Der Zauberladen öffnet, sobald die verzauberten Pflichten von heute erfüllt sind."
+
+msgid "The new PINs do not match."
+msgstr "Die neuen PINs stimmen nicht überein."
+
+msgid "The new price is used for every future card purchase."
+msgstr "Der neue Preis gilt für alle künftigen Kartenkäufe."
+
+msgid "The number of child profiles must be a number."
+msgstr "Die Anzahl der Kinderprofile muss eine Zahl sein."
+
+msgid "The owl carried your task to your parents."
+msgstr "Die Eule hat deine Aufgabe zu deinen Eltern gebracht."
+
+msgid "The panda is still waiting"
+msgstr "Der Panda wartet noch"
+
+msgid "The password does not meet the security requirements."
+msgstr "Das Passwort erfüllt die Sicherheitsanforderungen nicht."
+
+msgid "The password reset link will be sent to this address."
+msgstr "Der Link zum Zurücksetzen des Passworts wird an diese Adresse gesendet."
+
+msgid "The passwords do not match."
+msgstr "Die Passwörter stimmen nicht überein."
+
+msgid "The penalty amount must be negative."
+msgstr "Der Strafbetrag muss negativ sein."
+
+msgid "The point amount cannot be zero."
+msgstr "Der Punktebetrag darf nicht null sein."
+
+msgid "The point history is empty."
+msgstr "Der Punkteverlauf ist leer."
+
+msgid "The prize shop unlocks after today's assigned quests are complete."
+msgstr "Der Preisladen öffnet, sobald die heute zugewiesenen Quests erledigt sind."
+
+msgid "The profile is temporarily locked. Ask a parent to unlock it."
+msgstr "Das Profil ist vorübergehend gesperrt. Bitte ein Elternteil, es zu entsperren."
+
+msgid "The profile is temporarily locked. Try again later."
+msgstr "Das Profil ist vorübergehend gesperrt. Versuche es später erneut."
+
+msgid "The remaining assigned tasks were cancelled."
+msgstr "Die restlichen zugewiesenen Aufgaben wurden abgebrochen."
+
+msgid "The result could not be saved. Reopen the card and try again."
+msgstr "Das Ergebnis konnte nicht gespeichert werden. Öffne die Karte erneut und versuche es noch einmal."
+
+msgid "The reward chest unlocks after today's assigned missions are complete."
+msgstr "Die Belohnungstruhe öffnet, sobald die heute zugewiesenen Missionen erledigt sind."
+
+msgid "The reward request was cancelled."
+msgstr "Die Belohnungsanfrage wurde zurückgezogen."
+
+msgid "The reward request was sent to the parents."
+msgstr "Die Belohnungsanfrage wurde an die Eltern geschickt."
+
+msgid "The rewards catalog is empty."
+msgstr "Der Belohnungskatalog ist leer."
+
+msgid "The saved amount no longer reaches this goal."
+msgstr "Der gesparte Betrag reicht nicht mehr für dieses Ziel."
+
+msgid "The selected child profile is not available."
+msgstr "Das ausgewählte Kinderprofil ist nicht verfügbar."
+
+msgid "The setup code is incorrect."
+msgstr "Der Einrichtungscode ist falsch."
+
+msgid "The suggestion was sent to the parents."
+msgstr "Der Vorschlag wurde an die Eltern geschickt."
+
+msgid "The task and its proof were sent to the parents for approval."
+msgstr "Die Aufgabe und ihr Nachweis wurden zur Freigabe an die Eltern geschickt."
+
+msgid "The task was returned for improvements."
+msgstr "Die Aufgabe wurde zur Nachbesserung zurückgegeben."
+
+msgid "The task was sent to the parents for approval."
+msgstr "Die Aufgabe wurde zur Freigabe an die Eltern geschickt."
+
+msgid "The tasks expire at midnight. Completed tasks award points immediately."
+msgstr "Die Aufgaben laufen um Mitternacht ab. Erledigte Aufgaben bringen sofort Punkte."
+
+msgid "The token amount cannot be zero."
+msgstr "Der Münzbetrag darf nicht null sein."
+
+msgid "The token history is empty."
+msgstr "Der Münzverlauf ist leer."
+
+msgid "The treat chest opens after today's bamboo tasks are finished."
+msgstr "Die Leckerli-Truhe öffnet, sobald die Bambus-Aufgaben von heute erledigt sind."
+
+msgid "The values do not match."
+msgstr "Die Werte stimmen nicht überein."
+
+msgid "The way to your treasure is temporarily closed."
+msgstr "Der Weg zu deinem Schatz ist vorübergehend geschlossen."
+
+msgid "Theme"
+msgstr "Thema"
+
+msgid "Theme changed."
+msgstr "Thema geändert."
+
+msgid "There are no active goals yet."
+msgstr "Es gibt noch keine aktiven Ziele."
+
+msgid "There are no active penalties."
+msgstr "Es gibt keine aktiven Strafen."
+
+msgid "There are no active tasks."
+msgstr "Es gibt keine aktiven Aufgaben."
+
+msgid "There are no goals yet."
+msgstr "Es gibt noch keine Ziele."
+
+msgid "There are no penalties yet."
+msgstr "Es gibt noch keine Strafen."
+
+msgid "There are no pending requests"
+msgstr "Es gibt keine offenen Anfragen"
+
+msgid "There are no requests."
+msgstr "Es gibt keine Anfragen."
+
+msgid "There are no rewards yet."
+msgstr "Es gibt noch keine Belohnungen."
+
+msgid "There are no tasks yet."
+msgstr "Es gibt noch keine Aufgaben."
+
+msgid "There are no waiting tasks to cancel."
+msgstr "Es gibt keine wartenden Aufgaben zum Abbrechen."
+
+msgid "There is an update."
+msgstr "Es gibt ein Update."
+
+msgid "There is no feedback yet."
+msgstr "Es gibt noch keine Rückmeldungen."
+
+msgid "These points are reserved for this goal."
+msgstr "Diese Punkte sind für dieses Ziel reserviert."
+
+msgid "These points will become available for rewards again."
+msgstr "Diese Punkte sind wieder für Belohnungen verfügbar."
+
+msgid "These points will no longer be available for rewards."
+msgstr "Diese Punkte sind dann nicht mehr für Belohnungen verfügbar."
+
+msgid "This assigned task has expired."
+msgstr "Diese zugewiesene Aufgabe ist abgelaufen."
+
+msgid "This assigned task is no longer waiting."
+msgstr "Diese zugewiesene Aufgabe wartet nicht mehr."
+
+msgid "This browser or device mode does not support web notifications."
+msgstr "Dieser Browser oder Gerätemodus unterstützt keine Web-Benachrichtigungen."
+
+msgid "This child can spend points down to %(limit)s."
+msgstr "Dieses Kind kann Punkte bis %(limit)s ausgeben."
+
+msgid "This child can spend points down to {{ limit }}."
+msgstr "Dieses Kind kann Punkte bis {{ limit }} ausgeben."
+
+msgid "This child may spend points down to %(limit)s. After half of the available credit is used, new reward requests are paused until the balance improves."
+msgstr "Dieses Kind darf Punkte bis %(limit)s ausgeben. Ist die Hälfte des verfügbaren Vorschusses verbraucht, pausieren neue Belohnungsanfragen, bis sich das Guthaben erholt."
+
+msgid "This child name is already in use."
+msgstr "Dieser Kindername wird bereits verwendet."
+
+msgid "This code will not be shown again."
+msgstr "Dieser Code wird nicht noch einmal angezeigt."
+
+msgid "This device is not set up yet"
+msgstr "Dieses Gerät ist noch nicht eingerichtet"
+
+msgid "This device is paired as %(device)s."
+msgstr "Dieses Gerät ist als %(device)s gekoppelt."
+
+msgid "This email address is already in use."
+msgstr "Diese E-Mail-Adresse wird bereits verwendet."
+
+msgid "This field is required when email is enabled."
+msgstr "Dieses Feld ist erforderlich, wenn E-Mail aktiviert ist."
+
+msgid "This goal has no saved points to return."
+msgstr "Dieses Ziel hat keine gesparten Punkte zum Zurückgeben."
+
+msgid "This goal has not reached its target yet."
+msgstr "Dieses Ziel hat seinen Zielbetrag noch nicht erreicht."
+
+msgid "This goal is already waiting for parent approval."
+msgstr "Dieses Ziel wartet bereits auf Freigabe durch die Eltern."
+
+msgid "This goal request has already been resolved."
+msgstr "Diese Zielanfrage wurde bereits bearbeitet."
+
+msgid "This goal will be removed. This action cannot be undone."
+msgstr "Dieses Ziel wird entfernt. Das kann nicht rückgängig gemacht werden."
+
+msgid "This guest access is no longer available."
+msgstr "Dieser Gastzugang ist nicht mehr verfügbar."
+
+msgid "This is a surprise — the result is unknown until all fields are open."
+msgstr "Das ist eine Überraschung – das Ergebnis bleibt unbekannt, bis alle Felder offen sind."
+
+msgid "This message stays on your family server and is reviewed by parents."
+msgstr "Diese Nachricht bleibt auf eurem Familienserver und wird von den Eltern gelesen."
+
+msgid "This month"
+msgstr "Diesen Monat"
+
+msgid "This operation would exceed the allowed %(limit)s point limit."
+msgstr "Dieser Vorgang würde das erlaubte Limit von %(limit)s Punkten überschreiten."
+
+msgid "This operation would exceed the allowed %(limit)s token limit."
+msgstr "Dieser Vorgang würde das erlaubte Limit von %(limit)s Münzen überschreiten."
+
+msgid "This pairing link is invalid or has expired."
+msgstr "Dieser Kopplungslink ist ungültig oder abgelaufen."
+
+msgid "This proposal has already been resolved."
+msgstr "Dieser Vorschlag wurde bereits bearbeitet."
+
+msgid "This request has already been resolved."
+msgstr "Diese Anfrage wurde bereits bearbeitet."
+
+msgid "This reset link is no longer valid or has already been used."
+msgstr "Dieser Link zum Zurücksetzen ist nicht mehr gültig oder wurde bereits verwendet."
+
+msgid "This reward is already awaiting approval."
+msgstr "Diese Belohnung wartet bereits auf Freigabe."
+
+msgid "This reward is no longer active."
+msgstr "Diese Belohnung ist nicht mehr aktiv."
+
+msgid "This sign-in link is invalid or has expired."
+msgstr "Dieser Anmeldelink ist ungültig oder abgelaufen."
+
+msgid "This task is already awaiting approval."
+msgstr "Diese Aufgabe wartet bereits auf Freigabe."
+
+msgid "This task is no longer active."
+msgstr "Diese Aufgabe ist nicht mehr aktiv."
+
+msgid "This task is not awaiting corrections."
+msgstr "Diese Aufgabe wartet nicht auf Nachbesserung."
+
+msgid "This username is already in use."
+msgstr "Dieser Benutzername wird bereits verwendet."
+
+msgid "This week"
+msgstr "Diese Woche"
+
+msgid "Those tasks were already credited to this child today."
+msgstr "Diese Aufgaben wurden diesem Kind heute bereits gutgeschrieben."
+
+msgid "Thu"
+msgstr "Do"
+
+msgid "Tickets %(used)s/%(limit)s"
+msgstr "Lose %(used)s/%(limit)s"
+
+msgid "Tickets {{ used }}/{{ limit }}"
+msgstr "Lose {{ used }}/{{ limit }}"
+
+msgid "Tidy your room"
+msgstr "Räum dein Zimmer auf"
+
+msgid "Time zone"
+msgstr "Zeitzone"
+
+msgid "Title"
+msgstr "Titel"
+
+msgid "To"
+msgstr "Bis"
+
+msgid "Today's assigned missions"
+msgstr "Heute zugewiesene Missionen"
+
+msgid "Today's assigned quests"
+msgstr "Heute zugewiesene Quests"
+
+msgid "Today's assigned tasks"
+msgstr "Heute zugewiesene Aufgaben"
+
+msgid "Today's bamboo tasks"
+msgstr "Bambus-Aufgaben von heute"
+
+msgid "Today's commissioned projects"
+msgstr "Heute beauftragte Projekte"
+
+msgid "Today's enchanted duties"
+msgstr "Verzauberte Pflichten von heute"
+
+msgid "Today's priority missions"
+msgstr "Wichtige Missionen von heute"
+
+msgid "Token amount"
+msgstr "Münzbetrag"
+
+msgid "Token history"
+msgstr "Münzverlauf"
+
+msgid "Token history is empty."
+msgstr "Der Münzverlauf ist leer."
+
+msgid "Token shop"
+msgstr "Münzladen"
+
+msgid "Token transactions cannot be changed."
+msgstr "Münzbuchungen können nicht geändert werden."
+
+msgid "Token transactions cannot be deleted."
+msgstr "Münzbuchungen können nicht gelöscht werden."
+
+msgid "Tokens"
+msgstr "Münzen"
+
+msgid "Too many PIN attempts. Try again later."
+msgstr "Zu viele PIN-Versuche. Versuche es später erneut."
+
+msgid "Too many attempts. Try again later."
+msgstr "Zu viele Versuche. Versuche es später erneut."
+
+msgid "Too many guest invites. Try again later."
+msgstr "Zu viele Gasteinladungen. Versuche es später erneut."
+
+msgid "Too many incorrect PINs. Ask a parent to unlock this access."
+msgstr "Zu viele falsche PINs. Bitte ein Elternteil, diesen Zugang zu entsperren."
+
+msgid "Too many pairing attempts. Try again later."
+msgstr "Zu viele Kopplungsversuche. Versuche es später erneut."
+
+msgid "Too many reports were sent. Wait a minute and try again."
+msgstr "Es wurden zu viele Meldungen gesendet. Warte eine Minute und versuche es erneut."
+
+msgid "Too many requests. Try again later."
+msgstr "Zu viele Anfragen. Versuche es später erneut."
+
+msgid "Too many setup attempts. Try again later."
+msgstr "Zu viele Einrichtungsversuche. Versuche es später erneut."
+
+msgid "Too many sign-in attempts. Try again later."
+msgstr "Zu viele Anmeldeversuche. Versuche es später erneut."
+
+msgid "Treat Chest"
+msgstr "Leckerli-Truhe"
+
+msgid "Tue"
+msgstr "Di"
+
+msgid "Turn sounds off"
+msgstr "Töne ausschalten"
+
+msgid "Turn sounds on"
+msgstr "Töne einschalten"
+
+msgid "Turn surprise cards on or off for every child."
+msgstr "Überraschungskarten für alle Kinder ein- oder ausschalten."
+
+msgid "Type"
+msgstr "Typ"
+
+msgid "Type a task name"
+msgstr "Aufgabennamen eingeben"
+
+msgid "Unavailable today"
+msgstr "Heute nicht verfügbar"
+
+msgid "Uncover all nine fields"
+msgstr "Alle neun Felder aufdecken"
+
+msgid "Uncover every field to see the result."
+msgstr "Decke jedes Feld auf, um das Ergebnis zu sehen."
+
+msgid "Unknown device"
+msgstr "Unbekanntes Gerät"
+
+msgid "Unlock"
+msgstr "Entsperren"
+
+msgid "Unlock profile"
+msgstr "Profil entsperren"
+
+msgid "Until"
+msgstr "Bis"
+
+msgid "Up to 150 characters. Letters, numbers, and @ . + - _ are allowed."
+msgstr "Bis zu 150 Zeichen. Erlaubt sind Buchstaben, Ziffern und @ . + - _."
+
+msgid "Upload avatar"
+msgstr "Avatar hochladen"
+
+msgid "Use 0 to disable the photo bonus. The value is captured when a task is submitted."
+msgstr "0 deaktiviert den Fotobonus. Der Wert wird beim Einreichen einer Aufgabe übernommen."
+
+msgid "Use a JPEG, PNG, WebP, HEIC, or HEIF image."
+msgstr "Verwende ein JPEG-, PNG-, WebP-, HEIC- oder HEIF-Bild."
+
+msgid "Use available"
+msgstr "Verfügbare nutzen"
+
+msgid "Use available points"
+msgstr "Verfügbare Punkte nutzen"
+
+msgid "Use this world"
+msgstr "Diese Welt verwenden"
+
+msgid "Used"
+msgstr "Verwendet"
+
+msgid "Used in Lithuanian greetings. Leave blank to generate it automatically."
+msgstr "Wird in litauischen Begrüßungen verwendet. Leer lassen, um ihn automatisch zu erzeugen."
+
+msgid "Used only to award the yearly birthday gift."
+msgstr "Wird nur für das jährliche Geburtstagsgeschenk verwendet."
+
+msgid "User %(username)s already exists."
+msgstr "Der Benutzer %(username)s existiert bereits."
+
+msgid "Username"
+msgstr "Benutzername"
+
+msgid "Uses available points"
+msgstr "Nutzt verfügbare Punkte"
+
+msgid "Uses your available points. You can still spend them, so progress may change."
+msgstr "Nutzt deine verfügbaren Punkte. Du kannst sie trotzdem ausgeben, daher kann sich der Fortschritt ändern."
+
+msgid "VERSIONS"
+msgstr "VERSIONEN"
+
+msgid "Verify and save"
+msgstr "Prüfen und speichern"
+
+msgid "Version"
+msgstr "Version"
+
+msgid "Visit a world"
+msgstr "Eine Welt besuchen"
+
+msgid "Vocative name"
+msgstr "Name im Vokativ"
+
+msgid "Waiting"
+msgstr "Wartet"
+
+msgid "Waiting for HQ"
+msgstr "Wartet auf die Zentrale"
+
+msgid "Waiting for parents"
+msgstr "Wartet auf die Eltern"
+
+msgid "Waiting for the builders"
+msgstr "Wartet auf die Baumeister"
+
+msgid "Waiting for the director"
+msgstr "Wartet auf die Regie"
+
+msgid "Waiting for the panda keepers"
+msgstr "Wartet auf die Pandapfleger"
+
+msgid "Waiting for the professors"
+msgstr "Wartet auf die Professoren"
+
+msgid "Waiting for verification"
+msgstr "Wartet auf Prüfung"
+
+msgid "Wake up new"
+msgstr "Neu aufwecken"
+
+msgid "We received a request to reset the password for the %(family_display_name)s parent account."
+msgstr "Wir haben eine Anfrage erhalten, das Passwort für das Elternkonto von %(family_display_name)s zurückzusetzen."
+
+msgid "Wed"
+msgstr "Mi"
+
+msgid "Weekday"
+msgstr "Wochentag"
+
+msgid "Weekdays"
+msgstr "Wochentage"
+
+msgid "Weekend"
+msgstr "Wochenende"
+
+msgid "Weekend days"
+msgstr "Wochenendtage"
+
+msgid "Weekly card limit"
+msgstr "Wöchentliches Kartenlimit"
+
+msgid "Weekly limit reached"
+msgstr "Wochenlimit erreicht"
+
+msgid "Welcome – %(family_display_name)s"
+msgstr "Willkommen – %(family_display_name)s"
+
+msgid "Welcome, %(family_name)s"
+msgstr "Willkommen, %(family_name)s"
+
+msgid "Welcome, %(name)s!"
+msgstr "Willkommen, %(name)s!"
+
+msgid "What I did"
+msgstr "Was ich gemacht habe"
+
+msgid "What happened"
+msgstr "Was ist passiert"
+
+msgid "What happened or what would you like?"
+msgstr "Was ist passiert oder was wünschst du dir?"
+
+msgid "What should be improved?"
+msgstr "Was sollte verbessert werden?"
+
+msgid "What's fixed?"
+msgstr "Was wurde behoben?"
+
+msgid "What's new?"
+msgstr "Was ist neu?"
+
+msgid "Who is earning points today?"
+msgstr "Wer sammelt heute Punkte?"
+
+msgid "Who is earning tokens today?"
+msgstr "Wer sammelt heute Münzen?"
+
+msgid "Why was the task rejected?"
+msgstr "Warum wurde die Aufgabe abgelehnt?"
+
+msgid "Windows PC"
+msgstr "Windows-PC"
+
+msgid "Windows phone"
+msgstr "Windows-Handy"
+
+msgid "Write in the spellbook"
+msgstr "Ins Zauberbuch schreiben"
+
+msgid "You can add a photo of the finished task."
+msgstr "Du kannst ein Foto der erledigten Aufgabe hinzufügen."
+
+msgid "You can add a photo or a short note about what you did."
+msgstr "Du kannst ein Foto oder eine kurze Notiz zu dem hinzufügen, was du gemacht hast."
+
+msgid "You can add at most %(amount)s points to reach this goal."
+msgstr "Du kannst höchstens %(amount)s Punkte hinzufügen, um dieses Ziel zu erreichen."
+
+msgid "You can add at most {max} points."
+msgstr "Du kannst höchstens {max} Punkte hinzufügen."
+
+msgid "You can give only points you have already earned."
+msgstr "Du kannst nur Punkte verschenken, die du bereits verdient hast."
+
+msgid "You can now sign in with your new password."
+msgstr "Du kannst dich jetzt mit deinem neuen Passwort anmelden."
+
+msgid "You can save only points you currently have available."
+msgstr "Du kannst nur Punkte sparen, die dir gerade zur Verfügung stehen."
+
+msgid "You can save up to %(limit)s sets per child."
+msgstr "Du kannst bis zu %(limit)s Sets pro Kind speichern."
+
+msgid "You can still spend these points on rewards. Your progress may go down."
+msgstr "Du kannst diese Punkte trotzdem für Belohnungen ausgeben. Dein Fortschritt kann dadurch sinken."
+
+msgid "You can switch whenever you want."
+msgstr "Du kannst jederzeit wechseln."
+
+msgid "You cannot give points to yourself."
+msgstr "Du kannst dir nicht selbst Punkte schenken."
+
+msgid "You cannot remove the account you are currently using."
+msgstr "Du kannst das Konto, das du gerade verwendest, nicht entfernen."
+
+msgid "You cannot remove the last active parent account."
+msgstr "Du kannst das letzte aktive Elternkonto nicht entfernen."
+
+msgid "You cannot remove the last active parent administrator."
+msgstr "Du kannst den letzten aktiven Eltern-Administrator nicht entfernen."
+
+msgid "You do not have enough points for this reward."
+msgstr "Du hast nicht genug Punkte für diese Belohnung."
+
+msgid "You have already used all %(limit)s surprise cards this week."
+msgstr "Du hast diese Woche bereits alle %(limit)s Überraschungskarten verwendet."
+
+msgid "You have not bought a surprise card this week. It costs %(cost)s. Your points may go up, stay the same, or go down."
+msgstr "Du hast diese Woche noch keine Überraschungskarte gekauft. Sie kostet %(cost)s. Deine Punkte können steigen, gleich bleiben oder sinken."
+
+msgid "You may add a comment that the child will see."
+msgstr "Du kannst einen Kommentar hinzufügen, den das Kind sieht."
+
+msgid "You need %(cost)s earned %(unit)s"
+msgstr "Du brauchst %(cost)s verdiente %(unit)s"
+
+msgid "You received %(amount)s for your birthday"
+msgstr "Du hast zum Geburtstag %(amount)s bekommen"
+
+msgid "You received a gift!"
+msgstr "Du hast ein Geschenk bekommen!"
+
+msgid "Your account password"
+msgstr "Passwort deines Kontos"
+
+msgid "Your artwork was sent to the review gallery!"
+msgstr "Dein Kunstwerk wurde an die Prüfgalerie geschickt!"
+
+msgid "Your available balance counts as progress."
+msgstr "Dein verfügbares Guthaben zählt als Fortschritt."
+
+msgid "Your base"
+msgstr "Deine Basis"
+
+msgid "Your birthday change was approved"
+msgstr "Deine Geburtstagsänderung wurde freigegeben"
+
+msgid "Your birthday change was rejected"
+msgstr "Deine Geburtstagsänderung wurde abgelehnt"
+
+msgid "Your credit limit kept some points safe."
+msgstr "Deine Vorschussgrenze hat einige Punkte geschützt."
+
+msgid "Your enchanted duties are waiting"
+msgstr "Deine verzauberten Pflichten warten"
+
+msgid "Your guest PIN is ready. Sign in to continue."
+msgstr "Deine Gast-PIN ist bereit. Melde dich an, um fortzufahren."
+
+msgid "Your missions are still waiting"
+msgstr "Deine Missionen warten noch"
+
+msgid "Your point gift was sent."
+msgstr "Dein Punktegeschenk wurde gesendet."
+
+msgid "Your points may go up by up to 150, stay the same, or go down by up to 50."
+msgstr "Deine Punkte können um bis zu 150 steigen, gleich bleiben oder um bis zu 50 sinken."
+
+msgid "Your points stayed the same."
+msgstr "Deine Punkte sind gleich geblieben."
+
+msgid "Your points went down by {amount}."
+msgstr "Deine Punkte sind um {amount} gesunken."
+
+msgid "Your points went up by {amount}!"
+msgstr "Deine Punkte sind um {amount} gestiegen!"
+
+msgid "Your profile"
+msgstr "Dein Profil"
+
+msgid "Your quests are still waiting"
+msgstr "Deine Quests warten noch"
+
+msgid "Your reward request was rejected"
+msgstr "Deine Belohnungsanfrage wurde abgelehnt"
+
+msgid "Your reward was approved"
+msgstr "Deine Belohnung wurde freigegeben"
+
+msgid "Your spellbook"
+msgstr "Dein Zauberbuch"
+
+msgid "Your suggestion was approved"
+msgstr "Dein Vorschlag wurde angenommen"
+
+msgid "Your suggestion was rejected"
+msgstr "Dein Vorschlag wurde abgelehnt"
+
+msgid "Your surprise card is ready."
+msgstr "Deine Überraschungskarte ist bereit."
+
+msgid "Your task was approved"
+msgstr "Deine Aufgabe wurde freigegeben"
+
+msgid "Your task was rejected"
+msgstr "Deine Aufgabe wurde abgelehnt"
+
+msgid "Your tasks are still waiting"
+msgstr "Deine Aufgaben warten noch"
+
+msgid "Your world is ready."
+msgstr "Deine Welt ist bereit."
+
+msgid "actions"
+msgstr "Aktionen"
+
+msgid "adjust points"
+msgstr "Punkte anpassen"
+
+msgid "assign penalties"
+msgstr "Strafen vergeben"
+
+msgid "assign tasks for today"
+msgstr "Aufgaben für heute zuweisen"
+
+msgid "badge"
+msgstr "Abzeichen"
+
+msgid "badges"
+msgstr "Abzeichen"
+
+msgid "bamboo"
+msgstr "Bambus"
+
+msgid "completed task"
+msgstr "erledigte Aufgabe"
+
+msgid "credit"
+msgstr "Vorschuss"
+
+msgid "cube"
+msgstr "Würfel"
+
+msgid "cubes"
+msgstr "Würfel"
+
+msgid "emerald"
+msgstr "Smaragd"
+
+msgid "emeralds"
+msgstr "Smaragde"
+
+msgid "family"
+msgstr "Familie"
+
+msgid "family settings"
+msgstr "Familieneinstellungen"
+
+msgid "for a photo"
+msgstr "für ein Foto"
+
+msgid "galleon"
+msgstr "Galeone"
+
+msgid "galleons"
+msgstr "Galeonen"
+
+msgid "hidden"
+msgstr "ausgeblendet"
+
+msgid "iPad"
+msgstr "iPad"
+
+msgid "iPhone"
+msgstr "iPhone"
+
+msgid "one card is unfinished"
+msgstr "eine Karte ist noch offen"
+
+msgid "pearl"
+msgstr "Perle"
+
+msgid "pearls"
+msgstr "Perlen"
+
+msgid "pending request"
+msgstr "offene Anfrage"
+
+msgid "pending requests"
+msgstr "offene Anfragen"
+
+msgid "photo bonus"
+msgstr "Fotobonus"
+
+msgid "point"
+msgstr "Punkt"
+
+msgid "points"
+msgstr "Punkte"
+
+msgid "saved"
+msgstr "gespart"
+
+msgid "this device"
+msgstr "dieses Gerät"
+
+msgid "visible"
+msgstr "sichtbar"
+
+msgid "you"
+msgstr "du"
+
+msgid "{count} of 9 fields uncovered."
+msgstr "{count} von 9 Feldern aufgedeckt."
+
+msgid "“%(name)s” unlocked."
+msgstr "„%(name)s“ entsperrt."
+
+msgid "“%(title)s” deleted."
+msgstr "„%(title)s“ gelöscht."
+
+msgid "“%(title)s” is now %(state)s."
+msgstr "„%(title)s“ ist jetzt %(state)s."
+
+msgid "“%(title)s” updated."
+msgstr "„%(title)s“ aktualisiert."

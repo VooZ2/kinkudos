@@ -36,6 +36,35 @@ class LanguageSwitchFlowTests(TestCase):
         self.assertContains(redirected, '<html lang="lt">', html=False)
         self.assertContains(redirected, "Prisijungti")
 
+        response = self.switch_language("de", destination)
+
+        self.assertEqual(response.status_code, 302)
+        self.assertEqual(response.url, destination)
+        self.assertEqual(response.cookies[settings.LANGUAGE_COOKIE_NAME].value, "de")
+        redirected = self.client.get(response.url)
+        self.assertContains(redirected, '<html lang="de">', html=False)
+        self.assertContains(redirected, "Anmelden")
+        self.assertContains(
+            redirected,
+            'value="de" type="submit" aria-label="Deutsch" lang="de" aria-current="true"',
+            html=False,
+        )
+
+        response = self.switch_language("pt-br", destination)
+
+        self.assertEqual(response.status_code, 302)
+        self.assertEqual(response.url, destination)
+        self.assertEqual(response.cookies[settings.LANGUAGE_COOKIE_NAME].value, "pt-br")
+        redirected = self.client.get(response.url)
+        self.assertContains(redirected, '<html lang="pt-br">', html=False)
+        self.assertContains(redirected, "Entrar")
+        self.assertContains(
+            redirected,
+            'value="pt-br" type="submit" aria-label="Português (Brasil)" '
+            'lang="pt-BR" aria-current="true"',
+            html=False,
+        )
+
         response = self.switch_language("en", destination)
 
         self.assertEqual(response.status_code, 302)
@@ -56,7 +85,7 @@ class LanguageSwitchFlowTests(TestCase):
 
     def test_unsupported_lang_query_parameter_is_ignored(self):
         self.client.cookies[settings.LANGUAGE_COOKIE_NAME] = "en"
-        response = self.client.get(f"{reverse('parent_login')}?lang=de")
+        response = self.client.get(f"{reverse('parent_login')}?lang=xx")
         self.assertContains(response, '<html lang="en">', html=False)
         self.assertNotIn(settings.LANGUAGE_COOKIE_NAME, response.cookies)
 
@@ -119,11 +148,11 @@ class LanguageSwitchFlowTests(TestCase):
             menu = content[content.index('class="language-switcher-menu"'):]
             menu = menu[:menu.index("</form>") + 7]
             self.assertEqual(content.count('class="language-switcher-menu"'), 1)
-            self.assertEqual(menu.count('class="language-switcher-option"'), 2)
-            self.assertEqual(menu.count('type="submit"'), 2)
-            self.assertEqual(menu.count('name="language"'), 2)
-            self.assertIn('value="en"', menu)
-            self.assertIn('value="lt"', menu)
+            self.assertEqual(menu.count('class="language-switcher-option"'), len(settings.LANGUAGES))
+            self.assertEqual(menu.count('type="submit"'), len(settings.LANGUAGES))
+            self.assertEqual(menu.count('name="language"'), len(settings.LANGUAGES))
+            for language, _ in settings.LANGUAGES:
+                self.assertIn(f'value="{language}"', menu)
             self.assertIn('class="language-switcher-menu"', menu)
             self.assertNotIn('aria-disabled="true"', menu)
             self.assertNotIn('disabled="disabled"', menu)

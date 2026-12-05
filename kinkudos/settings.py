@@ -4,7 +4,7 @@ from pathlib import Path
 from django.utils.translation import gettext_lazy as _
 
 BASE_DIR = Path(__file__).resolve().parent.parent
-APP_VERSION = os.environ.get("KINKUDOS_APP_VERSION", "26.8.5")
+APP_VERSION = os.environ.get("KINKUDOS_APP_VERSION", "26.9.0")
 
 
 def env_bool(name, default=False):
@@ -117,6 +117,8 @@ LANGUAGE_CODE = os.environ.get("KINKUDOS_DEFAULT_LANGUAGE", "en")
 LANGUAGES = [
     ("en", _("English")),
     ("lt", _("Lithuanian")),
+    ("de", _("German")),
+    ("pt-br", _("Brazilian Portuguese")),
 ]
 LOCALE_PATHS = [BASE_DIR / "locale"]
 TIME_ZONE = "Europe/Vilnius"
