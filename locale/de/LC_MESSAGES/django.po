@@ -454,6 +454,9 @@ msgstr "Block zur Freigabe an deine Eltern geschickt."
 msgid "Blockville World"
 msgstr "Blockville-Welt"
 
+msgid "Brazilian Portuguese"
+msgstr "Brasilianisches Portugiesisch"
+
 msgid "Bucket name"
 msgstr "Bucket-Name"
 
@@ -2646,6 +2649,9 @@ msgstr "Link zum Zurücksetzen"
 
 msgid "Reset password"
 msgstr "Passwort zurücksetzen"
+
+msgid "Resolve the pending goal request before changing goal modes."
+msgstr "Kläre die ausstehende Zielanfrage, bevor du den Zielmodus änderst."
 
 msgid "Resolved"
 msgstr "Erledigt"

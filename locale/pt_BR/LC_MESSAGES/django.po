@@ -16,6 +16,12 @@ msgstr "%(family_display_name)s – reset de senha"
 msgid "%(name)s 4-digit PIN: "
 msgstr "PIN de 4 dígitos %(name)s: "
 
+msgid "%(name)s Family"
+msgstr "Família %(name)s"
+
+msgid "%(name)s family"
+msgstr "família %(name)s"
+
 msgid "%(name)s gave you %(currency)s."
 msgstr "%(name)s deu-te %(currency)s."
 
@@ -1447,6 +1453,9 @@ msgstr "Galeria"
 msgid "General"
 msgstr "Geral"
 
+msgid "German"
+msgstr "Alemão"
+
 msgid "Get a new link"
 msgstr "Obter um novo link"
 
@@ -2640,6 +2649,9 @@ msgstr "Link para redefinição de senha"
 
 msgid "Reset password"
 msgstr "Redefinir senha"
+
+msgid "Resolve the pending goal request before changing goal modes."
+msgstr "Resolva a solicitação de meta pendente antes de alterar os modos de economia."
 
 msgid "Resolved"
 msgstr "Resolvido"

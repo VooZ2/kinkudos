@@ -1376,5 +1376,7 @@
   "“%(name)s” unlocked.": "„%(name)s“ entsperrt.",
   "“%(title)s” deleted.": "„%(title)s“ gelöscht.",
   "“%(title)s” is now %(state)s.": "„%(title)s“ ist jetzt %(state)s.",
-  "“%(title)s” updated.": "„%(title)s“ aktualisiert."
+  "“%(title)s” updated.": "„%(title)s“ aktualisiert.",
+  "Brazilian Portuguese": "Brasilianisches Portugiesisch",
+  "Resolve the pending goal request before changing goal modes.": "Kläre die ausstehende Zielanfrage, bevor du den Zielmodus änderst."
 }

@@ -1374,5 +1374,9 @@
   "galleon": "galeão",
   "galleons": "galeões",
   "pearl": "pérola",
-  "pearls": "pérolas"
+  "pearls": "pérolas",
+  "%(name)s Family": "Família %(name)s",
+  "%(name)s family": "família %(name)s",
+  "German": "Alemão",
+  "Resolve the pending goal request before changing goal modes.": "Resolva a solicitação de meta pendente antes de alterar os modos de economia."
 }

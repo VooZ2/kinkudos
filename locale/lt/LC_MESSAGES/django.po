@@ -454,6 +454,9 @@ msgstr "Blokas perduotas tėvams patvirtinti."
 msgid "Blockville World"
 msgstr "Blockville Pasaulis"
 
+msgid "Brazilian Portuguese"
+msgstr "Brazilijos portugalų kalba"
+
 msgid "Bucket name"
 msgstr "Bucket pavadinimas"
 
@@ -4036,11 +4039,32 @@ msgstr "skirti nuobaudas"
 msgid "assign tasks for today"
 msgstr "paskirti darbus šiandienai"
 
+msgid "badge"
+msgstr "ženkliukas"
+
+msgid "badges"
+msgstr "ženkliukai"
+
+msgid "bamboo"
+msgstr "bambukas"
+
 msgid "completed task"
 msgstr "atliktas darbas"
 
 msgid "credit"
 msgstr "kreditas"
+
+msgid "cube"
+msgstr "kubas"
+
+msgid "cubes"
+msgstr "kubai"
+
+msgid "emerald"
+msgstr "smaragdas"
+
+msgid "emeralds"
+msgstr "smaragdai"
 
 msgid "family"
 msgstr "šeima"
@@ -4050,6 +4074,12 @@ msgstr "šeimos nustatymai"
 
 msgid "for a photo"
 msgstr "už nuotrauką"
+
+msgid "galleon"
+msgstr "galeonas"
+
+msgid "galleons"
+msgstr "galeonai"
 
 msgid "hidden"
 msgstr "paslėpta"
@@ -4063,6 +4093,12 @@ msgstr "iPhone"
 msgid "one card is unfinished"
 msgstr "viena kortelė neužbaigta"
 
+msgid "pearl"
+msgstr "perlas"
+
+msgid "pearls"
+msgstr "perlai"
+
 msgid "pending request"
 msgstr "laukiantis prašymas"
 
@@ -4071,6 +4107,12 @@ msgstr "laukiantys prašymai"
 
 msgid "photo bonus"
 msgstr "priedas už nuotrauką"
+
+msgid "point"
+msgstr "taškas"
+
+msgid "points"
+msgstr "taškai"
 
 msgid "saved"
 msgstr "sukaupta"
