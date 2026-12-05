@@ -452,7 +452,7 @@ msgid "Brazilian Portuguese"
 msgstr "Português (Brasil)"
 
 msgid "Bucket name"
-msgstr "Nome do baldeador"
+msgstr "Nome do bucket"
 
 msgid "Build my look"
 msgstr "Montar meu visual"
@@ -2087,7 +2087,7 @@ msgid "Old passcode"
 msgstr "Código antigo"
 
 msgid "On iPhone and iPad, notifications only work in the installed app. In Safari tap Share, choose Add to Home Screen, enable Open as Web App, then launch the app from its icon."
-msgstr "No iPhone e iPad, as notificações só funcionam no aplicativo instalado. No Safari toque em Comcompartilhar, escolha Adicionar à Tela Inicial, habilite Abrir como Aplicativo da Web e, em seguida, inicie a aplicação a partir do ícone."
+msgstr "No iPhone e no iPad, as notificações só funcionam no aplicativo instalado. No Safari, toque em Compartilhar, escolha Adicionar à Tela de Início, ative Abrir como App da Web e, em seguida, abra o aplicativo pelo ícone."
 
 msgid "Once a week"
 msgstr "Uma vez por semana"
@@ -3227,7 +3227,7 @@ msgid "The PINs do not match."
 msgstr "Os PINs não coincidem."
 
 msgid "The Web Push endpoint is invalid."
-msgstr "O parâmetro de avaliação Web Push é inválido."
+msgstr "O endpoint do Web Push é inválido."
 
 msgid "The Web Push key is invalid."
 msgstr "A chave Web Push é inválida."
