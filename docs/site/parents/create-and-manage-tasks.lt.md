@@ -27,6 +27,23 @@ Ekrano nuotraukoje naudojami tik išgalvoti demonstraciniai duomenys.
 3. Nustatykite teigiamą taškų vertę ir, jei naudinga, pasirinkite emoji.
 4. Išsaugokite užduotį ir patikrinkite, kad ji aktyvi.
 
+## Skirkite premiją už dienas iš eilės
+
+Kurdami ar redaguodami užduotį galite įjungti **Skirti premiją už dienas iš
+eilės**. Nustatykite **Dienos iš eilės** nuo 2 iki 365 ir **Premijos taškai**
+nuo 1 iki 99 999. Pavyzdžiui, nustačius 5 dienas ir 1 000 premijos taškų,
+vaikas kiekvieną tinkamą dieną gauna įprastus užduoties taškus, o po penktos
+iš eilės kalendorinės dienos papildomai gauna 1 000 taškų. Premija kartojama
+po kiekvieno pilno penkių dienų ciklo.
+
+Serija skaičiuojama atskirai kiekvienam vaikui ir užduočiai; per kalendorinę
+dieną įskaitomas ne daugiau kaip vienas atlikimas. Praleidus dieną serija
+prasideda iš naujo. Pakeitus serijos nustatymus taip pat prasideda nauja
+serija; norėdami premiją išjungti, nuimkite varnelę. Vaiko pateikta užduotis
+įskaitoma tėvams ją patvirtinus. Taip pat įskaitomas tėvų tiesiogiai užskaitytas
+darbas arba vaiko užbaigta šiandienai paskirta užduotis. Premija **Istorijoje**
+rodoma kaip atskiras įrašas.
+
 Bendras katalogas pats užduoties nepaskiria. Vaikas gali pasirinkti aktyvią jam
 matomą užduotį ir ją pateikti, o tėvai gali ją naudoti veiksmams **Pridėti
 atliktą darbą** arba **Paskirti darbus šiandienai**.
