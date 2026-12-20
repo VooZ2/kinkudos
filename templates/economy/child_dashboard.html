@@ -116,7 +116,7 @@
     <div id="task-search-results" class="task-search-results" role="listbox" hidden data-task-search-results></div>
   </div>
   <div class="item-grid">{% for task in tasks %}
-    <article id="task-card-{{ task.pk }}" class="item-card" data-task-card data-task-search-text="{{ task.title }}"><span class="item-icon">{{ task.icon|icon_symbol }}</span><div><h3>{{ task.title }}</h3><p class="amount positive">+{{ task.reward }} {{ task.reward|currency_unit:child.theme }}</p></div>
+    <article id="task-card-{{ task.pk }}" class="item-card" data-task-card data-task-search-text="{{ task.title }}"><span class="item-icon">{{ task.icon|icon_symbol }}</span><div><h3>{{ task.title }}</h3><p class="amount positive">+{{ task.reward }} {{ task.reward|currency_unit:child.theme }}</p>{% if task.streak_days %}<p class="task-streak-progress">{% blocktranslate with progress=task.streak_progress required=task.streak_days bonus=task.streak_bonus %}{{ progress }} / {{ required }} days to +{{ bonus }} bonus{% endblocktranslate %}</p>{% endif %}</div>
     {% if task.pk in pending_task_ids %}<span class="status-pill">{% if child.theme == "blockville" %}{{ child.theme|theme_text:"pending" }}{% else %}{% translate "Awaiting approval" %}{% endif %}</span>{% else %}<button class="decision-icon-button decision-approve workflow-card-button" type="button" data-open-dialog="submit-task-{{ task.pk }}" aria-label="{{ child.theme|theme_text:'task_button' }}" title="{{ child.theme|theme_text:'task_button' }}"><svg class="action-icon" aria-hidden="true"><use href="#icon-circle-check"></use></svg></button>{% endif %}</article>
     <dialog id="submit-task-{{ task.pk }}" class="action-dialog evidence-dialog"><button class="dialog-close" type="button" data-close-dialog aria-label="{% translate 'Close' %}" title="{% translate 'Close' %}">
         <svg class="action-icon" aria-hidden="true"><use href="#icon-xmark"></use></svg>
@@ -303,6 +303,8 @@
               {{ entry.task_claim.task.icon|icon_symbol }}
             {% elif entry.assigned_task_item %}
               {{ entry.assigned_task_item.icon_snapshot|icon_symbol }}
+            {% elif entry.task_streak_bonus %}
+              {{ entry.task_streak_bonus.streak_day.task.icon|icon_symbol }}
             {% elif entry.reward_request %}
               {{ entry.reward_request.reward.icon|icon_symbol }}
             {% elif entry.kind == "gift" %}

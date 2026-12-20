@@ -168,6 +168,24 @@ class ChildDecisionPushTests(SyncPushDeliveryMixin, TestCase):
         payload = json.loads(webpush.call_args.kwargs["data"])
         self.assertEqual(payload["title"], "Paskirtas darbas atliktas")
         self.assertEqual(payload["body"], "Child One: Pakloti lovą (+10 taškų)")
+
+    @patch("economy.push.webpush")
+    def test_assigned_task_completion_notification_includes_streak_bonus(self, webpush):
+        batch = AssignedTaskBatch.objects.create(
+            child=self.child,
+            assigned_by=self.parent,
+        )
+        item = AssignedTask.objects.create(
+            batch=batch,
+            title_snapshot="Pakloti lovą",
+            reward_snapshot=10,
+        )
+
+        with override("lt"):
+            notify_assigned_task_completed(item, streak_bonus=100)
+
+        payload = json.loads(webpush.call_args.kwargs["data"])
+        self.assertEqual(payload["body"], "Child One: Pakloti lovą (+110 taškų)")
         self.assertEqual(
             payload["url"],
             f"{reverse('parent_dashboard')}#parent-history",

@@ -37,6 +37,9 @@ msgstr "%(name)s atrakinta."
 msgid "%(name)s's avatar"
 msgstr "%(name)s avataras"
 
+msgid "%(progress)s / %(required)s days to +%(bonus)s bonus"
+msgstr "%(progress)s / %(required)s d. iki +%(bonus)s premijos"
+
 msgid "%(task)s: +%(amount)s"
 msgstr "%(task)s: +%(amount)s"
 
@@ -156,6 +159,9 @@ msgstr "Veiklos tipas"
 
 msgid "Add"
 msgstr "Pridėti"
+
+msgid "Add a consecutive-days bonus"
+msgstr "Skirti premiją už dienas iš eilės"
 
 msgid "Add at least one allowed IP address or network."
 msgstr "Pridėkite bent vieną leidžiamą IP adresą arba tinklą."
@@ -454,6 +460,9 @@ msgstr "Blokas perduotas tėvams patvirtinti."
 msgid "Blockville World"
 msgstr "Blockville Pasaulis"
 
+msgid "Bonus points"
+msgstr "Premijos taškai"
+
 msgid "Brazilian Portuguese"
 msgstr "Brazilijos portugalų kalba"
 
@@ -555,6 +564,9 @@ msgstr "Pakeitimų istorija"
 
 msgid "Changelog pages"
 msgstr "Pakeitimų istorijos puslapiai"
+
+msgid "Changing these settings starts a new streak. Leave this unchecked to disable the bonus."
+msgstr "Pakeitus šiuos nustatymus, serija prasidės iš naujo. Norėdami išjungti premiją, nuimkite žymėjimą."
 
 msgid "Check the PIN fields."
 msgstr "Patikrinkite PIN laukus."
@@ -1081,6 +1093,9 @@ msgstr "Duomenys ir saugojimas"
 msgid "Date"
 msgstr "Data"
 
+msgid "Days in a row"
+msgstr "Dienos iš eilės"
+
 msgid "Default language"
 msgstr "Numatytoji kalba"
 
@@ -1273,6 +1288,9 @@ msgstr "Įveskite tinkamą taškų skaičių."
 msgid "Enter both the custom task name and its point amount."
 msgstr "Įrašykite ir individualaus darbo pavadinimą, ir jo taškų skaičių."
 
+msgid "Enter how many consecutive days are required."
+msgstr "Įveskite, kiek dienų iš eilės reikia atlikti užduotį."
+
 msgid "Enter my world"
 msgstr "Įeiti į savo pasaulį"
 
@@ -1284,6 +1302,9 @@ msgstr "Kaskart išsaugodami šiuos nustatymus iš naujo įveskite SMTP slaptaž
 
 msgid "Enter the birthday date."
 msgstr "Įveskite gimimo datą."
+
+msgid "Enter the bonus point amount."
+msgstr "Įveskite premijos taškų skaičių."
 
 msgid "Enter the email address assigned to the parent account. If the account is active, we will send a link valid for one hour."
 msgstr "Įveskite tėvų paskyrai priskirtą el. pašto adresą. Jei paskyra aktyvi, išsiųsime vieną valandą galiojančią nuorodą."
@@ -3061,6 +3082,9 @@ msgstr "Būsena"
 msgid "Storage provider"
 msgstr "Saugyklos tiekėjas"
 
+msgid "Streak bonus: %(task)s (%(days)s days)"
+msgstr "Nuoseklumo premija: %(task)s (%(days)s d.)"
+
 msgid "Studio priority"
 msgstr "Studijos prioritetas"
 
@@ -3195,6 +3219,12 @@ msgstr "Darbas atmestas"
 
 msgid "Task rejected."
 msgstr "Darbas atmestas."
+
+msgid "Task streak bonus"
+msgstr "Užduoties serijos premija"
+
+msgid "Task streak bonuses added: +%(amount)s points."
+msgstr "Pridėta užduoties serijos premijų: +%(amount)s taškų."
 
 msgid "Tasks"
 msgstr "Darbai"

@@ -526,7 +526,7 @@ def parent_dashboard(request):
     if history_end_at is not None:
         goal_events_query = goal_events_query.filter(created_at__lte=history_end_at)
     activity_kinds = {
-        "tasks": [LedgerKind.TASK, LedgerKind.ASSIGNED_TASK],
+        "tasks": [LedgerKind.TASK, LedgerKind.ASSIGNED_TASK, LedgerKind.STREAK_BONUS],
         "penalties": [LedgerKind.PENALTY],
         "rewards": [LedgerKind.REWARD],
         "gifts": [LedgerKind.GIFT],

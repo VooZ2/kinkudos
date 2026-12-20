@@ -3,7 +3,7 @@
   {% elif entry.history_type == "reward_decision" %}<use href="#icon-gift"></use>
   {% elif entry.history_type == "goal_event" %}<use href="#icon-bullseye"></use>
   {% elif entry.history_type == "proposal_decision" %}{% if entry.proposal_type == "goal" %}<use href="#icon-bullseye"></use>{% else %}<use href="#icon-gift"></use>{% endif %}
-  {% elif entry.kind == "task" or entry.kind == "assigned_task" %}<use href="#icon-list-check"></use>
+  {% elif entry.kind == "task" or entry.kind == "assigned_task" or entry.kind == "streak_bonus" %}<use href="#icon-list-check"></use>
   {% elif entry.kind == "penalty" %}<use href="#icon-circle-minus"></use>
   {% elif entry.kind == "reward" %}<use href="#icon-gift"></use>
   {% elif entry.kind == "gift" %}<use href="#icon-hand-holding-heart"></use>

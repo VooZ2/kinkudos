@@ -3,11 +3,15 @@
 All notable project changes are documented in this file. The format follows
 Keep a Changelog and versions use `YY.FEATURE.FIX`.
 
-## [Unreleased]
+## [26.10.0] - 2026-12-20
 
-### Changed
+### Added
 
-- Nothing yet.
+- Added optional consecutive-day bonuses to tasks. Parents can set the number
+  of consecutive calendar days and bonus points; normal task points are still
+  awarded as usual, then a separate bonus is added after each complete run.
+  Children can see progress toward the next bonus, and the English and
+  Lithuanian task guides explain the rule.
 
 ## [26.9.0] - 2026-12-05
 

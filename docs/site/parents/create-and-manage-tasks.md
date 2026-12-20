@@ -25,6 +25,22 @@ The screenshot uses fictional demonstration data.
 3. Set the positive point value and, if useful, choose an emoji.
 4. Save the task and check that it is active.
 
+## Add a consecutive-days bonus
+
+When creating or editing a task, you can enable **Add a consecutive-days
+bonus**. Set **Days in a row** from 2 to 365 and **Bonus points** from 1 to
+99,999. For example, a five-day rule with a 1,000-point bonus gives the child
+the task's normal points for each qualifying day, then adds 1,000 points after
+the fifth consecutive calendar day. The bonus repeats after each complete
+five-day run.
+
+The streak is tracked separately for each child and task, with at most one
+counted completion per calendar day. A missed day starts a new streak. Changing
+the streak settings also starts a new streak; leave the checkbox off to disable
+the bonus. A child's submitted task counts after a parent approves it. A task
+awarded directly by a parent or completed from today's assigned tasks also
+counts. The bonus appears as its own entry in Activity History.
+
 The shared catalogue does not assign a task by itself. A child can choose an
 available active task to submit, or a parent can use it for **Add completed
 task** or **Assign tasks for today**.

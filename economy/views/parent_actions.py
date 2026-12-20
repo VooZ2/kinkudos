@@ -82,6 +82,7 @@ from economy.services import (
     ensure_task_completion,
     keep_goal_active,
     post_ledger_entry,
+    record_task_streak_completion,
     reject_proposal,
     reject_reward_request,
     reject_task_claim,
@@ -655,6 +656,7 @@ def parent_award_task(request, child_id):
         )
         return redirect("parent_dashboard")
     with transaction.atomic():
+        streak_bonus_entries = []
         for task in tasks:
             post_ledger_entry(
                 child=child,
@@ -669,12 +671,28 @@ def parent_award_task(request, child_id):
                 task=task,
                 completed_on=today,
             )
+            streak_bonus_entries.extend(
+                record_task_streak_completion(
+                    child=child,
+                    task=task,
+                    completed_on=today,
+                    required_days=task.streak_days,
+                    bonus_points=task.streak_bonus,
+                    actor=request.user,
+                )
+            )
     total = sum(task.reward for task in tasks)
-    messages.success(
-        request,
-        _("%(name)s received %(count)s task(s) (total +%(total)s).")
-        % {"name": child.name, "count": len(tasks), "total": total},
-    )
+    success_message = _("%(name)s received %(count)s task(s) (total +%(total)s).") % {
+        "name": child.name,
+        "count": len(tasks),
+        "total": total,
+    }
+    streak_bonus_total = sum(entry.delta for entry in streak_bonus_entries)
+    if streak_bonus_total:
+        success_message += " " + _(
+            "Task streak bonuses added: +%(amount)s points."
+        ) % {"amount": streak_bonus_total}
+    messages.success(request, success_message)
     return redirect("parent_dashboard")
 
 @parent_required

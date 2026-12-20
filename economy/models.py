@@ -539,6 +539,26 @@ class CatalogBase(models.Model):
 
 class Task(CatalogBase):
     reward = models.PositiveIntegerField()
+    streak_days = models.PositiveSmallIntegerField(
+        default=0,
+        validators=[MaxValueValidator(365)],
+    )
+    streak_bonus = models.PositiveIntegerField(
+        default=0,
+        validators=[MaxValueValidator(99999)],
+    )
+
+    class Meta:
+        ordering = ["sort_order", "title"]
+        constraints = [
+            models.CheckConstraint(
+                condition=(
+                    Q(streak_days=0, streak_bonus=0)
+                    | Q(streak_days__gte=2, streak_bonus__gt=0)
+                ),
+                name="task_streak_rule_is_complete",
+            )
+        ]
 
 
 class PenaltyTemplate(CatalogBase):
@@ -562,6 +582,8 @@ class TaskClaim(models.Model):
     task = models.ForeignKey(Task, on_delete=models.PROTECT, related_name="claims")
     task_title = models.CharField(max_length=120)
     reward_snapshot = models.PositiveIntegerField()
+    streak_days_snapshot = models.PositiveSmallIntegerField(default=0)
+    streak_bonus_snapshot = models.PositiveIntegerField(default=0)
     status = models.CharField(max_length=20, choices=RequestStatus.choices, default=RequestStatus.PENDING)
     rejection_reason = models.TextField(blank=True)
     revision_note = models.TextField(blank=True)
@@ -658,6 +680,8 @@ class AssignedTask(models.Model):
     title_snapshot = models.CharField(max_length=120)
     icon_snapshot = models.CharField(max_length=32, default="🧹")
     reward_snapshot = models.PositiveIntegerField()
+    streak_days_snapshot = models.PositiveSmallIntegerField(default=0)
+    streak_bonus_snapshot = models.PositiveIntegerField(default=0)
     note_snapshot = models.CharField(max_length=200, blank=True, default="")
     status = models.CharField(
         max_length=16,
@@ -792,6 +816,57 @@ class TaskCompletion(models.Model):
                 name="unique_task_completion_per_child_day",
             )
         ]
+
+
+class TaskStreakDay(models.Model):
+    child = models.ForeignKey(
+        ChildProfile,
+        on_delete=models.PROTECT,
+        related_name="task_streak_days",
+    )
+    task = models.ForeignKey(
+        Task,
+        on_delete=models.PROTECT,
+        related_name="streak_days_completed",
+    )
+    task_title_snapshot = models.CharField(max_length=120)
+    completed_on = models.DateField()
+    required_days = models.PositiveSmallIntegerField()
+    bonus_points = models.PositiveIntegerField()
+    created_at = models.DateTimeField(auto_now_add=True)
+
+    class Meta:
+        ordering: ClassVar = ["completed_on", "pk"]
+        constraints: ClassVar = [
+            models.UniqueConstraint(
+                fields=["child", "task", "completed_on"],
+                name="unique_task_streak_day_per_child",
+            ),
+            models.CheckConstraint(
+                condition=Q(required_days__gte=2),
+                name="task_streak_day_requires_multiple_days",
+            ),
+            models.CheckConstraint(
+                condition=Q(bonus_points__gt=0),
+                name="task_streak_day_bonus_positive",
+            ),
+        ]
+
+
+class TaskStreakBonus(models.Model):
+    streak_day = models.OneToOneField(
+        TaskStreakDay,
+        on_delete=models.PROTECT,
+        related_name="bonus_award",
+    )
+    ledger_entry = models.OneToOneField(
+        "LedgerEntry",
+        null=True,
+        blank=True,
+        on_delete=models.PROTECT,
+        related_name="task_streak_bonus",
+    )
+    created_at = models.DateTimeField(auto_now_add=True)
 
 
 class RewardRequest(models.Model):
@@ -1038,6 +1113,7 @@ class GoalCompletionRequest(models.Model):
 class LedgerKind(models.TextChoices):
     TASK = "task", _("Task")
     ASSIGNED_TASK = "assigned_task", _("Assigned task")
+    STREAK_BONUS = "streak_bonus", _("Task streak bonus")
     PENALTY = "penalty", _("Penalty")
     REWARD = "reward", _("Reward")
     LOTTERY = "lottery", _("Surprise card")

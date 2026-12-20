@@ -63,6 +63,8 @@ from economy.models import (
     Task,
     TaskClaim,
     TaskCompletion,
+    TaskStreakBonus,
+    TaskStreakDay,
 )
 from economy.push import (
     notify_birth_date_change,
@@ -83,6 +85,7 @@ from economy.services import (
     select_goal_mode,
     submit_reward_request,
     submit_task,
+    task_streak_progress,
     transfer_points,
 )
 
@@ -141,6 +144,16 @@ def child_dashboard(request):
             ]
         ).select_related("decided_by", "task")
     }
+    task_streak_bonuses_by_id = {
+        bonus.pk: bonus
+        for bonus in TaskStreakBonus.objects.filter(
+            pk__in=[
+                entry.source_id
+                for entry in ledger_entries
+                if entry.kind == LedgerKind.STREAK_BONUS and entry.source_id
+            ]
+        ).select_related("streak_day__task")
+    }
     reward_requests_by_id = {
         reward_request.pk: reward_request
         for reward_request in child.reward_requests.filter(
@@ -168,6 +181,11 @@ def child_dashboard(request):
         entry.task_claim = (
             task_claims_by_id.get(entry.source_id)
             if entry.kind == LedgerKind.TASK
+            else None
+        )
+        entry.task_streak_bonus = (
+            task_streak_bonuses_by_id.get(entry.source_id)
+            if entry.kind == LedgerKind.STREAK_BONUS
             else None
         )
         entry.reward_request = (
@@ -231,13 +249,17 @@ def child_dashboard(request):
         )
     )
     waiting_for_parents = _waiting_for_parents_items(child)
+    tasks = list(Task.objects.filter(is_active=True, is_deleted=False))
+    streak_progress = task_streak_progress(child=child, tasks=tasks, current_date=today)
+    for task in tasks:
+        task.streak_progress = streak_progress.get(task.pk, 0)
     return render(
         request,
         "economy/child_dashboard.html",
         {
             "child": child,
             "greeting_name": greeting_name,
-            "tasks": Task.objects.filter(is_active=True, is_deleted=False),
+            "tasks": tasks,
             "rewards": rewards,
             "pending_task_ids": pending_task_ids,
             "pending_reward_ids": pending_reward_ids,
@@ -855,7 +877,14 @@ def _child_state_payload(child):
             "task_catalog": list(
                 Task.objects.filter(is_active=True, is_deleted=False)
                 .order_by("sort_order", "title", "pk")
-                .values_list("pk", "title", "icon", "reward")
+                .values_list(
+                    "pk",
+                    "title",
+                    "icon",
+                    "reward",
+                    "streak_days",
+                    "streak_bonus",
+                )
             ),
             "reward_catalog": list(
                 Reward.objects.filter(is_active=True, is_deleted=False)
@@ -864,6 +893,11 @@ def _child_state_payload(child):
             ),
             "task_completions": _relation_watermark(
                 TaskCompletion.objects.filter(child=child),
+                "completed_on",
+                "created_at",
+            ),
+            "task_streak_days": _relation_watermark(
+                TaskStreakDay.objects.filter(child=child),
                 "completed_on",
                 "created_at",
             ),

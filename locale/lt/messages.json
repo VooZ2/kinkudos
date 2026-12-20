@@ -1380,5 +1380,15 @@
   "pearl": "perlas",
   "pearls": "perlai",
   "point": "taškas",
-  "points": "taškai"
+  "points": "taškai",
+  "Add a consecutive-days bonus": "Skirti premiją už dienas iš eilės",
+  "Bonus points": "Premijos taškai",
+  "Changing these settings starts a new streak. Leave this unchecked to disable the bonus.": "Pakeitus šiuos nustatymus, serija prasidės iš naujo. Norėdami išjungti premiją, nuimkite žymėjimą.",
+  "Days in a row": "Dienos iš eilės",
+  "Enter how many consecutive days are required.": "Įveskite, kiek dienų iš eilės reikia atlikti užduotį.",
+  "Enter the bonus point amount.": "Įveskite premijos taškų skaičių.",
+  "Streak bonus: %(task)s (%(days)s days)": "Nuoseklumo premija: %(task)s (%(days)s d.)",
+  "Task streak bonus": "Užduoties serijos premija",
+  "Task streak bonuses added: +%(amount)s points.": "Pridėta užduoties serijos premijų: +%(amount)s taškų.",
+  "%(progress)s / %(required)s days to +%(bonus)s bonus": "%(progress)s / %(required)s d. iki +%(bonus)s premijos"
 }
