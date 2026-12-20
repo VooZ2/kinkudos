@@ -164,14 +164,14 @@ def notify_assigned_tasks_nudge(batch):
     )
 
 
-def notify_assigned_task_completed(assigned_task):
+def notify_assigned_task_completed(assigned_task, *, streak_bonus=0):
     child = assigned_task.batch.child
     _send(
         {
             "title": _("An assigned task was completed"),
             "body": (
                 f"{child.name}: {assigned_task.title_snapshot} "
-                f"(+{_currency_amount(assigned_task.reward_snapshot, child)})"
+                f"(+{_currency_amount(assigned_task.reward_snapshot + streak_bonus, child)})"
             ),
             "url": f"{_parent_dashboard_url()}#parent-history",
             "tag": f"assigned-task-completed-{assigned_task.pk}",

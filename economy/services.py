@@ -38,6 +38,8 @@ from .models import (
     SavingsGoalEvent,
     TaskClaim,
     TaskCompletion,
+    TaskStreakBonus,
+    TaskStreakDay,
     Theme,
 )
 
@@ -234,6 +236,8 @@ def submit_task(*, child, task, photo_bonus_snapshot=0, child_note=""):
                 task=task,
                 task_title=task.title,
                 reward_snapshot=task.reward,
+                streak_days_snapshot=task.streak_days,
+                streak_bonus_snapshot=task.streak_bonus,
                 photo_bonus_snapshot=photo_bonus_snapshot,
                 child_note=child_note.strip()[:200],
             )
@@ -266,6 +270,15 @@ def approve_task_claim(*, claim, actor):
         source_id=locked.pk,
     )
     ensure_task_completion(child=locked.child, task=locked.task)
+    record_task_streak_completion(
+        child=locked.child,
+        task=locked.task,
+        task_title=locked.task_title,
+        completed_on=timezone.localdate(locked.submitted_at),
+        required_days=locked.streak_days_snapshot,
+        bonus_points=locked.streak_bonus_snapshot,
+        actor=actor,
+    )
     return entry
 
 
@@ -377,6 +390,143 @@ def ensure_task_completion(*, child, task, completed_on=None):
     return completion
 
 
+@transaction.atomic
+def record_task_streak_completion(
+    *,
+    child,
+    task,
+    task_title=None,
+    completed_on,
+    required_days,
+    bonus_points,
+    actor=None,
+):
+    """Record one verified calendar day and award each completed streak cycle."""
+    if task is None or required_days < 2 or bonus_points <= 0:
+        return []
+
+    day, created = TaskStreakDay.objects.get_or_create(
+        child=child,
+        task=task,
+        completed_on=completed_on,
+        defaults={
+            "task_title_snapshot": task_title or task.title,
+            "required_days": required_days,
+            "bonus_points": bonus_points,
+        },
+    )
+    if not created:
+        return []
+
+    days = list(
+        TaskStreakDay.objects.filter(child=child, task=task)
+        .order_by("completed_on", "pk")
+        .only(
+            "pk",
+            "completed_on",
+            "task_title_snapshot",
+            "required_days",
+            "bonus_points",
+        )
+    )
+    streaks = []
+    for streak_day in days:
+        if (
+            streaks
+            and streak_day.completed_on
+            == streaks[-1][-1].completed_on + timedelta(days=1)
+            and streak_day.required_days == streaks[-1][0].required_days
+            and streak_day.bonus_points == streaks[-1][0].bonus_points
+        ):
+            streaks[-1].append(streak_day)
+        else:
+            streaks.append([streak_day])
+
+    bonus_entries = []
+    for streak in streaks:
+        required = streak[0].required_days
+        for index in range(required - 1, len(streak), required):
+            milestone_day = streak[index]
+            bonus, created = TaskStreakBonus.objects.get_or_create(
+                streak_day=milestone_day,
+            )
+            if not created:
+                continue
+            entry = post_ledger_entry(
+                child=child,
+                delta=milestone_day.bonus_points,
+                kind=LedgerKind.STREAK_BONUS,
+                description=_("Streak bonus: %(task)s (%(days)s days)")
+                % {
+                    "task": milestone_day.task_title_snapshot,
+                    "days": required,
+                },
+                actor=actor,
+                source_id=bonus.pk,
+            )
+            TaskStreakBonus.objects.filter(pk=bonus.pk).update(ledger_entry=entry)
+            bonus_entries.append(entry)
+    return bonus_entries
+
+
+def task_streak_progress(*, child, tasks, current_date=None):
+    """Return the active streak-cycle progress for each configured task."""
+    current_date = current_date or timezone.localdate()
+    task_rules = {
+        task.pk: (task.streak_days, task.streak_bonus)
+        for task in tasks
+        if task.streak_days >= 2 and task.streak_bonus > 0
+    }
+    if not task_rules:
+        return {}
+
+    rows_by_task = {}
+    cutoff = current_date - timedelta(days=365)
+    rows = TaskStreakDay.objects.filter(
+        child=child,
+        task_id__in=task_rules,
+        completed_on__gte=cutoff,
+        completed_on__lte=current_date,
+    ).select_related("bonus_award").order_by("task_id", "completed_on")
+    for streak_day in rows:
+        rows_by_task.setdefault(streak_day.task_id, []).append(streak_day)
+
+    progress_by_task = {}
+    for task_id, (required, bonus_points) in task_rules.items():
+        streak = []
+        for streak_day in rows_by_task.get(task_id, []):
+            if (
+                streak
+                and streak_day.completed_on == streak[-1].completed_on + timedelta(days=1)
+                and streak_day.required_days == required
+                and streak_day.bonus_points == bonus_points
+                and streak_day.required_days == streak[-1].required_days
+                and streak_day.bonus_points == streak[-1].bonus_points
+            ):
+                streak.append(streak_day)
+            else:
+                streak = [streak_day]
+        last_day = streak[-1] if streak else None
+        if (
+            last_day
+            and last_day.completed_on >= current_date - timedelta(days=1)
+            and last_day.required_days == required
+            and last_day.bonus_points == bonus_points
+        ):
+            latest_award_index = max(
+                (
+                    index
+                    for index, streak_day in enumerate(streak)
+                    if getattr(streak_day, "bonus_award", None) is not None
+                ),
+                default=-1,
+            )
+            progress_by_task[task_id] = len(streak) - latest_award_index - 1
+        else:
+            progress_by_task[task_id] = 0
+    return progress_by_task
+
+
 def unavailable_assignment_task_ids(child):
     today = timezone.localdate()
     pending_claim_ids = child.task_claims.filter(
@@ -448,6 +598,8 @@ def assign_tasks(
                 title_snapshot=task.title,
                 icon_snapshot=task.icon,
                 reward_snapshot=task.reward,
+                streak_days_snapshot=task.streak_days,
+                streak_bonus_snapshot=task.streak_bonus,
                 note_snapshot=(notes.get(task.pk) or "").strip(),
             )
             for task in tasks
@@ -731,11 +883,21 @@ def complete_assigned_task(*, assigned_task, child):
         source_id=locked.pk,
     )
     AssignedTask.objects.filter(pk=locked.pk).update(ledger_entry=entry)
+    streak_bonus = 0
     if locked.task_id:
         ensure_task_completion(child=child, task=locked.task)
+        bonus_entries = record_task_streak_completion(
+            child=child,
+            task=locked.task,
+            task_title=locked.title_snapshot,
+            completed_on=timezone.localdate(locked.completed_at),
+            required_days=locked.streak_days_snapshot,
+            bonus_points=locked.streak_bonus_snapshot,
+        )
+        streak_bonus = sum(bonus_entry.delta for bonus_entry in bonus_entries)
     from .push import notify_assigned_task_completed
 
-    notify_assigned_task_completed(locked)
+    notify_assigned_task_completed(locked, streak_bonus=streak_bonus)
     return entry
 
 

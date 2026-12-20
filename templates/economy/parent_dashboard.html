@@ -513,6 +513,10 @@
             <label>{% translate "Task" %}<input class="field-control" name="title" value="{{ item.title }}" maxlength="120" required></label>
             <label>{% translate "Points" %}<input class="field-control" name="reward" type="number" min="1" max="99999" maxlength="5" inputmode="numeric" value="{{ item.reward }}" required></label>
             <label>{% translate "Icon" %}<input class="field-control emoji-input" name="icon" value="{{ item.icon|icon_symbol }}" list="emoji-options" maxlength="8" required></label>
+            <label class="checkbox-field"><input name="streak_enabled" type="checkbox"{% if item.streak_days %} checked{% endif %}><span>{% translate "Add a consecutive-days bonus" %}</span></label>
+            <label>{% translate "Days in a row" %}<input class="field-control" name="streak_days" type="number" min="2" max="365" value="{% if item.streak_days %}{{ item.streak_days }}{% endif %}"></label>
+            <label>{% translate "Bonus points" %}<input class="field-control" name="streak_bonus" type="number" min="1" max="99999" value="{% if item.streak_bonus %}{{ item.streak_bonus }}{% endif %}"></label>
+            <small class="helptext">{% translate "Changing these settings starts a new streak. Leave this unchecked to disable the bonus." %}</small>
             <div class="form-actions catalog-edit-actions">
               <button class="button button-primary" type="submit">{% translate "Save" %}</button>
               <button class="button button-secondary" type="button" data-cancel-edit>{% translate "Cancel" %}</button>

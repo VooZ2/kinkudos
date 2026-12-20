@@ -153,6 +153,25 @@ class ChildPinForm(StyledFormMixin, forms.Form):
 
 class TaskForm(EmojiFormMixin, forms.ModelForm):
     empty_icon_by_default = True
+    streak_enabled = forms.BooleanField(
+        label=_("Add a consecutive-days bonus"),
+        required=False,
+        help_text=_(
+            "Changing these settings starts a new streak. Leave this unchecked to disable the bonus."
+        ),
+    )
+    streak_days = forms.IntegerField(
+        label=_("Days in a row"),
+        min_value=2,
+        max_value=365,
+        required=False,
+    )
+    streak_bonus = forms.IntegerField(
+        label=_("Bonus points"),
+        min_value=1,
+        max_value=MAX_POINT_AMOUNT,
+        required=False,
+    )
     reward = forms.IntegerField(
         label=_("Points"),
         min_value=1,
@@ -164,6 +183,36 @@ class TaskForm(EmojiFormMixin, forms.ModelForm):
         model = Task
         fields = ["title", "reward", "icon"]
         labels = {"title": _("Task"), "reward": _("Points"), "icon": _("Icon")}
+
+    def __init__(self, *args, **kwargs):
+        super().__init__(*args, **kwargs)
+        instance = self.instance
+        if instance and instance.pk and not self.is_bound:
+            self.initial["streak_enabled"] = instance.streak_days > 0
+            self.initial["streak_days"] = instance.streak_days or None
+            self.initial["streak_bonus"] = instance.streak_bonus or None
+
+    def clean(self):
+        cleaned_data = super().clean()
+        if cleaned_data.get("streak_enabled"):
+            if not cleaned_data.get("streak_days"):
+                self.add_error("streak_days", _("Enter how many consecutive days are required."))
+            if not cleaned_data.get("streak_bonus"):
+                self.add_error("streak_bonus", _("Enter the bonus point amount."))
+        return cleaned_data
+
+    def save(self, commit=True):
+        task = super().save(commit=False)
+        if self.cleaned_data.get("streak_enabled"):
+            task.streak_days = self.cleaned_data["streak_days"]
+            task.streak_bonus = self.cleaned_data["streak_bonus"]
+        else:
+            task.streak_days = 0
+            task.streak_bonus = 0
+        if commit:
+            task.save()
+            self.save_m2m()
+        return task
 
     def clean_reward(self):
         reward = self.cleaned_data["reward"]

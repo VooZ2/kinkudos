@@ -104,9 +104,12 @@ SQLite so limits remain consistent across Gunicorn workers. Keys are HMAC
 digests of IP, account, profile, or device dimensions and old rows are removed
 by daily maintenance.
 
-**Task** / **TaskClaim** — shared task catalog, positive point reward. A
-child may hold several claims for different tasks at once, but only one
-active `pending`/`needs_changes` claim per task.
+**Task** / **TaskClaim** — shared task catalog, positive point reward. A task
+may also define a consecutive-calendar-day threshold and bonus; both values
+are zero when the bonus is disabled. A child may hold several claims for
+different tasks at once, but only one active `pending`/`needs_changes` claim
+per task. A submitted claim snapshots its task's streak rule so later catalog
+edits do not alter a request awaiting review.
 
 Lifecycle:
 - `pending → approved`
@@ -130,7 +133,8 @@ and whether new reward requests are blocked while any item is waiting. Each
 item snapshots its title, icon, point value, and optional parent note so later
 catalog edits do not change work that was already sent. Notes are entered only
 in the Assign dialog (not in Manage → Tasks) and are shown clearly on the
-child’s assigned-task row in the active theme.
+child’s assigned-task row in the active theme. Assigned catalog tasks also
+snapshot the configured streak rule.
 
 Assigned items have `pending`, `completed`, or `cancelled` status. A child
 completes each item separately and receives its points immediately in the
@@ -149,6 +153,20 @@ catalog task approved multiple times in one day (for example unloading the
 dishwasher twice). Each approval posts its own ledger credit. Approval uses
 `get_or_create` for `TaskCompletion` so a second same-day credit never raises
 an integrity error, while the day-marker still prevents a second Assign.
+
+**TaskStreakDay** / **TaskStreakBonus** — verified streak days are recorded
+separately from `TaskCompletion`, which remains the same-day Assign/Award
+marker. At most one streak day is stored per child, catalog task, and local
+calendar date. An approved child claim uses the date it was submitted, an
+assigned task uses the date it was completed, and a parent Award uses the
+award date. Each streak day snapshots the task title, threshold, and bonus
+amount. Only adjacent dates with the same rule snapshots form a streak; a
+missed date or changed streak rule starts a new streak. Every complete block
+of the configured number of days creates one immutable `streak_bonus` ledger
+entry in the same transaction that records the verified day. The day and
+bonus uniqueness constraints prevent duplicate progress and duplicate awards
+when the same task is credited more than once in a day or requests are
+approved out of order. The child dashboard shows progress toward the next block.
 
 Pending items are active only when `AssignedTaskBatch.assigned_on` equals the
 server-local calendar date. At midnight they disappear from the child's
