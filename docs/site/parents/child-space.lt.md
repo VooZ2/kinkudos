@@ -8,7 +8,7 @@ vaiko privačios informacijos, PIN, balanso ar prašymų.
 
 | Sritis | Ką vaikas gali daryti |
 | --- | --- |
-| **Darbai** | Pasirinkti galimą katalogo darbą, prireikus pridėti nuotrauką ir pasirenkamą trumpą pastabą, tada pateikti tėvų patvirtinimui. Jei darbas grąžintas taisyti, jį pataisyti ir pateikti iš naujo. |
+| **Darbai** | Pasirinkti galimą katalogo darbą, prireikus pridėti nuotrauką ir pasirenkamą trumpą pastabą, tada pateikti tėvų patvirtinimui. Jei darbas grąžintas taisyti, jį pataisyti ir pateikti iš naujo. Darbo su premija už dienas iš eilės kortelėje rodoma pažanga iki kitos premijos. |
 | **Šiandien paskirti darbai** | Užbaigti tėvų atsiųstus darbus. Kiekvienas užbaigtas darbas iškart prideda taškus ir dingsta iš dienos sąrašo. Prie to užbaigimo vaiko pastabos nėra. Jei tėvai dialoge **Paskirti darbus šiandienai** įrašė pastabą, ji aiškiai rodoma po pavadinimu, vaiko temos spalvomis ir žodžiais. |
 | **Prizai** | Prašyti galimo prizo, jei tai leidžia išleidžiamas balansas ir kredito taisyklė. Kol prašymas laukia, vaikas gali jį atšaukti. |
 | **Tikslai ir pasiūlymai** | Pasirinkti **Pasiūlyk prizą ar tikslą** ir pasiūlyti prizą ar taupymo tikslą. Tėvams patvirtinus tikslo pasiūlymą, tikslo kortelėje pasirinkti **Naudoti turimus taškus** arba **Taupyti atskirai**. |
@@ -25,6 +25,12 @@ Katalogo pateikime ar pakartotiniame pateikime eilė tokia: nuotrauka, tada
 automatiškai neaktyvinama. Tai vienkartinė pastaba tėvams, ne pokalbis.
 Paskirto darbo užbaigimas šios pastabos nenaudoja; tėvų instrukcija lieka tik
 paskirtame punkte.
+
+Tėvams patvirtinus pateiktą darbą, pridedami įprasti jo taškai. Jei šis
+atlikimas pasiekia nustatytą dienų iš eilės tikslą, premija pridedama
+automatiškai ir **Istorijoje** rodoma kaip atskiras įrašas. Praleidus
+kalendorinę dieną arba pakeitus užduoties serijos nustatymus, prasideda nauja
+serija.
 
 Kai tėvų sprendimo vis dar reikia — pateiktam darbui, pataisymui, prizo
 prašymui, tikslo užbaigimui, pasiūlymui ar gimtadienio keitimui — po pasveikinimu

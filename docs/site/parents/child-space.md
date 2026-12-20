@@ -8,7 +8,7 @@ information, PIN, balance, or requests.
 
 | Area | What the child can do |
 | --- | --- |
-| **Tasks** | Choose an available catalogue task, optionally attach a photo and a short note, and submit it for parent approval. If work is returned for improvement, revise it and submit it again. |
+| **Tasks** | Choose an available catalogue task, optionally attach a photo and a short note, and submit it for parent approval. If work is returned for improvement, revise it and submit it again. A task with a consecutive-days bonus shows progress toward the next bonus. |
 | **Today’s assigned tasks** | Complete tasks sent by a parent. Each completion awards its points immediately and the task disappears from today’s list. There is no child note on that check. If the parent added a note in **Assign tasks for today**, it appears clearly under the title in the child’s current theme. |
 | **Rewards** | Request an available reward when the spendable balance and credit rule allow it. A child may cancel their own request while it is pending. |
 | **Goals and suggestions** | Suggest a reward or savings goal. After a parent approves a goal suggestion, choose **Use available points** or **Save separately** from the goal card. |
@@ -25,6 +25,11 @@ then the check. The note is optional, at most 200 characters, and is not
 focused automatically. It is a one-way note for parents, not a chat. Completing
 an assigned task does not use this note; that parent instruction lives only on
 the assigned item.
+
+When a parent approves a submitted task, its normal points are awarded. If that
+completion reaches the configured consecutive-days target, the bonus is added
+automatically and appears as a separate Activity History entry. A missed
+calendar day or a change to the task's streak settings starts a new streak.
 
 When anything still needs a parent decision — a submitted task, a revision to
 fix, a reward request, a goal completion, a suggestion, or a birthday change —
