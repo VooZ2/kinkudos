@@ -5,11 +5,15 @@ Visi reikšmingi projekto pakeitimai dokumentuojami šiame faile.
 Formatas paremtas „Keep a Changelog“, o versijoms naudojama `YY.FEATURE.FIX`
 schema.
 
-## [Unreleased]
+## [26.10.0] - 2026-12-20
 
-### Pakeista
+### Pridėta
 
-- Kol kas nieko.
+- Pridėtos pasirenkamos premijos už užduoties atlikimą dienas iš eilės. Tėvai
+  gali nustatyti iš eilės einančių kalendorinių dienų skaičių ir premijos
+  taškus; įprasti užduoties taškai skiriami kaip anksčiau, o atskira premija
+  pridedama po kiekvieno pilno ciklo. Vaiko kortelėje rodoma pažanga iki kitos
+  premijos, o angliškame ir lietuviškame užduočių vadovuose paaiškinta taisyklė.
 
 ## [26.9.0] - 2026-12-05
 
