@@ -1,6 +1,6 @@
 from django.core.mail.backends.smtp import EmailBackend as DjangoEmailBackend
 
-from .email_config import smtp_config
+from .email_config import smtp_config, smtp_connection_class
 
 
 class EmailBackend(DjangoEmailBackend):
@@ -13,3 +13,8 @@ class EmailBackend(DjangoEmailBackend):
         kwargs.setdefault("use_tls", config.get("security") == "tls")
         kwargs.setdefault("use_ssl", config.get("security") == "ssl")
         super().__init__(*args, **kwargs)
+
+    @property
+    def connection_class(self):
+        security = "ssl" if self.use_ssl else "tls" if self.use_tls else "none"
+        return smtp_connection_class(security)

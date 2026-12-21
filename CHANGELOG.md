@@ -3,6 +3,26 @@
 All notable project changes are documented in this file. The format follows
 Keep a Changelog and versions use `YY.FEATURE.FIX`.
 
+## [26.10.1] - 2026-12-22
+
+### Changed
+
+- Improved text contrast across existing themes, added keyboard navigation to
+  task search suggestions, and honored reduced-motion preferences.
+- Added child and request context to parent decision labels for assistive
+  technology and limited parent history loading to the selected page.
+
+### Fixed
+
+- Added bottom space to child pages on narrow screens so fixed action buttons
+  do not cover content.
+
+### Security
+
+- Pinned SMTP connections to addresses validated for each connection, preventing
+  DNS rebinding between validation and delivery while preserving hostname-based
+  TLS certificate verification.
+
 ## [26.10.0] - 2026-12-20
 
 ### Added
