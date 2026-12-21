@@ -131,17 +131,106 @@ class ChildExperienceTests(TestCase):
     def test_settings_theme_grid_stays_two_columns_on_mobile(self):
         stylesheet = Path(__file__).resolve().parents[2] / "static" / "css" / "app.css"
         css = stylesheet.read_text(encoding="utf-8")
-        mobile = css.split("@media (max-width: 720px)")[1]
+        mobile = css.split("@media (max-width: 760px)")[1]
         self.assertIn(".theme-choice-grid { grid-template-columns: 1fr; }", mobile)
         self.assertIn(
             ".child-settings-theme-grid { grid-template-columns: repeat(2, minmax(0, 1fr));",
             mobile,
         )
-        self.assertIn(".child-area .page { padding-bottom: 28px; }", mobile)
+        self.assertIn(
+            ".child-area .page { padding-bottom: calc(132px + var(--safe-area-bottom)); }",
+            css,
+        )
         self.assertNotIn(
             "var(--fab-size) * 2",
             mobile.split(".child-area .page")[1].split("}")[0],
         )
+
+    def test_child_theme_text_and_motion_respect_dark_and_reduced_motion_modes(self):
+        root = Path(__file__).resolve().parents[2]
+        css = (root / "static" / "css" / "app.css").read_text(encoding="utf-8")
+        dark_theme_rules = css[css.index("@media (prefers-color-scheme: dark)", css.index(".theme-blockville {")) :]
+        for color in ("#e6a0b1", "#92cf89", "#9db8ff", "#f09a81", "#92d3a9", "#5bc4ff"):
+            self.assertIn(f"--primary-text: {color}", dark_theme_rules)
+        self.assertIn(".eyebrow", css)
+        self.assertIn("color: var(--primary-text)", css)
+        reduced_motion = css[css.index("@media (prefers-reduced-motion: reduce)") :]
+        self.assertIn("scroll-behavior: auto !important", reduced_motion)
+        self.assertIn("animation-duration: 0.01ms !important", reduced_motion)
+        self.assertIn("transition-duration: 0.01ms !important", reduced_motion)
+
+        javascript = (root / "static" / "js" / "app.js").read_text(encoding="utf-8")
+        self.assertIn('event.key === "ArrowDown"', javascript)
+        self.assertIn('event.key === "ArrowUp"', javascript)
+        self.assertIn('setAttribute("aria-activedescendant"', javascript)
+        self.assertIn('setAttribute("aria-selected"', javascript)
+
+    def test_theme_text_and_action_colors_meet_contrast(self):
+        root = Path(__file__).resolve().parents[2]
+        css = (root / "static" / "css" / "app.css").read_text(encoding="utf-8")
+
+        def luminance(color):
+            channels = [int(color[index : index + 2], 16) / 255 for index in (1, 3, 5)]
+            channels = [
+                channel / 12.92
+                if channel <= 0.04045
+                else ((channel + 0.055) / 1.055) ** 2.4
+                for channel in channels
+            ]
+            return sum(value * weight for value, weight in zip(channels, (0.2126, 0.7152, 0.0722)))
+
+        def contrast_ratio(first, second):
+            lighter, darker = sorted((luminance(first), luminance(second)), reverse=True)
+            return (lighter + 0.05) / (darker + 0.05)
+
+        text_pairs = (
+            ("#6b1d32", "#efe7d7"),
+            ("#2d6329", "#dfead5"),
+            ("#1e3a8a", "#eef2ff"),
+            ("#963b29", "#f4f1de"),
+            ("#2d6a4f", "#f8f9fa"),
+            ("#e6a0b1", "#150d10"),
+            ("#92cf89", "#101910"),
+            ("#9db8ff", "#10172d"),
+            ("#f09a81", "#211713"),
+            ("#92d3a9", "#101914"),
+            ("#5bc4ff", "#191b1d"),
+            ("#087443", "#ffffff"),
+            ("#3c6b55", "#f4f1de"),
+            ("#82b991", "#0d0b18"),
+            ("#81b29a", "#211713"),
+            ("#00e676", "#191b1d"),
+            ("#b42318", "#ffffff"),
+            ("#b42318", "#eef2ff"),
+            ("#e3948c", "#0d0b18"),
+            ("#ff3b30", "#191b1d"),
+        )
+        for foreground, background in text_pairs:
+            with self.subTest(foreground=foreground, background=background):
+                self.assertIn(foreground, css)
+                self.assertGreaterEqual(contrast_ratio(foreground, background), 4.5)
+
+        for action_color in (
+            "#4c1d95",
+            "#6b46c1",
+            "#4f3592",
+            "#6b1d32",
+            "#397a35",
+            "#1e3a8a",
+            "#963b29",
+            "#b95640",
+            "#2d6a4f",
+            "#00699f",
+            "#004a70",
+            "#087443",
+            "#346b45",
+            "#007f42",
+            "#b42318",
+            "#9c3d36",
+        ):
+            with self.subTest(action_color=action_color):
+                self.assertIn(action_color, css)
+                self.assertGreaterEqual(contrast_ratio(action_color, "#ffffff"), 4.5)
 
     def test_child_can_enable_daily_random_theme(self):
         self.sign_in_child()

@@ -141,26 +141,47 @@ function closeTaskSuggestions() {
   taskSearch.removeAttribute("aria-activedescendant");
 }
 
+function setActiveTaskSuggestion(index) {
+  if (!taskSearchResults || !taskSearch) return -1;
+  const options = [...taskSearchResults.querySelectorAll('[role="option"]')];
+  if (!options.length) {
+    taskSearch.removeAttribute("aria-activedescendant");
+    return -1;
+  }
+  const activeIndex = Math.max(0, Math.min(index, options.length - 1));
+  options.forEach((option, optionIndex) => {
+    const active = optionIndex === activeIndex;
+    option.setAttribute("aria-selected", String(active));
+    if (active) taskSearch.setAttribute("aria-activedescendant", option.id);
+  });
+  options[activeIndex].scrollIntoView({ block: "nearest" });
+  return activeIndex;
+}
+
 function selectTaskSuggestion(card) {
   if (!taskSearch || !card) return;
   taskSearch.value = card.dataset.taskSearchText || "";
   updateTaskSearch(false);
   closeTaskSuggestions();
-  card.scrollIntoView({ behavior: "smooth", block: "center" });
+  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  card.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "center" });
   window.setTimeout(() => {
     card.querySelector("button:not([disabled]), a, input:not([disabled])")?.focus();
-  }, 300);
+  }, reduceMotion ? 0 : 300);
 }
 
 function showTaskSuggestions(matches) {
   if (!taskSearchResults || !taskSearch) return;
   taskSearchResults.replaceChildren();
+  taskSearch.removeAttribute("aria-activedescendant");
   matches.slice(0, 8).forEach((card, index) => {
     const option = document.createElement("button");
     option.type = "button";
     option.className = "task-search-option";
     option.id = `task-search-option-${index}`;
+    option.tabIndex = -1;
     option.setAttribute("role", "option");
+    option.setAttribute("aria-selected", "false");
     option.dataset.taskTarget = card.id;
     option.textContent = card.dataset.taskSearchText || "";
     option.addEventListener("pointerdown", event => event.preventDefault());
@@ -194,11 +215,27 @@ function updateTaskSearch(showSuggestions = true) {
 
 taskSearch?.addEventListener("input", () => updateTaskSearch(true));
 taskSearch?.addEventListener("keydown", event => {
-  if (event.key === "Enter") {
+  if (event.key === "ArrowDown" || event.key === "ArrowUp") {
     event.preventDefault();
-    const firstTarget = taskSearchResults
-      ?.querySelector("[data-task-target]")
-      ?.getAttribute("data-task-target");
+    if (!taskSearchResults || taskSearchResults.hidden) updateTaskSearch(true);
+    const options = taskSearchResults?.querySelectorAll('[role="option"]') || [];
+    if (!options.length) return;
+    const currentIndex = [...options].findIndex(
+      option => option.id === taskSearch.getAttribute("aria-activedescendant"),
+    );
+    const direction = event.key === "ArrowDown" ? 1 : -1;
+    const nextIndex = currentIndex < 0
+      ? direction > 0 ? 0 : options.length - 1
+      : currentIndex + direction;
+    setActiveTaskSuggestion(nextIndex);
+  } else if (event.key === "Enter") {
+    event.preventDefault();
+    const activeOptionId = taskSearch.getAttribute("aria-activedescendant");
+    const activeOption = activeOptionId
+      ? taskSearchResults?.querySelector(`#${CSS.escape(activeOptionId)}`)
+      : null;
+    const firstOption = activeOption || taskSearchResults?.querySelector("[data-task-target]");
+    const firstTarget = firstOption?.getAttribute("data-task-target");
     const firstMatch = firstTarget
       ? document.getElementById(firstTarget)
       : updateTaskSearch(false)[0];

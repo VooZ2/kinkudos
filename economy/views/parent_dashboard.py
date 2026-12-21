@@ -566,11 +566,37 @@ def parent_dashboard(request):
         )
     else:
         history_child_id = ""
-    ledger_entries = list(ledger_query.order_by("-created_at", "-pk"))
-    reward_decisions = list(reward_decisions.order_by("-decided_at", "-pk"))
+    history_count = sum(
+        query.count()
+        for query in (
+            ledger_query,
+            reward_decisions,
+            task_decisions,
+            proposal_decisions,
+            goal_events_query,
+        )
+    )
+    ledger_page = Paginator(range(history_count), 10).get_page(
+        request.GET.get("history_page", 1)
+    )
+    history_start = ledger_page.start_index() - 1 if history_count else 0
+    history_end = ledger_page.end_index() if history_count else 0
+    ledger_entries = list(
+        ledger_query.order_by("-created_at", "-pk")[:history_end]
+    )
+    reward_decisions = list(
+        reward_decisions.order_by("-decided_at", "-pk")[:history_end]
+    )
+    reward_request_ids = {
+        entry.source_id
+        for entry in ledger_entries
+        if entry.kind == LedgerKind.REWARD and entry.source_id
+    }
     reward_decisions_by_id = {
         reward_request.pk: reward_request
-        for reward_request in reward_decisions
+        for reward_request in RewardRequest.objects.filter(
+            pk__in=reward_request_ids
+        ).select_related("child", "decided_by")
     }
     for entry in ledger_entries:
         entry.history_type = "ledger"
@@ -588,15 +614,19 @@ def parent_dashboard(request):
         reward_request.history_timestamp = reward_request.decided_at
         rejected_reward_decisions.append(reward_request)
     rejected_task_decisions = []
-    for task_claim in task_decisions.order_by("-decided_at", "-pk"):
+    for task_claim in task_decisions.order_by("-decided_at", "-pk")[:history_end]:
         task_claim.history_type = "task_decision"
         task_claim.history_timestamp = task_claim.decided_at
         rejected_task_decisions.append(task_claim)
-    proposal_history = list(proposal_decisions.order_by("-decided_at", "-pk"))
+    proposal_history = list(
+        proposal_decisions.order_by("-decided_at", "-pk")[:history_end]
+    )
     for proposal in proposal_history:
         proposal.history_type = "proposal_decision"
         proposal.history_timestamp = proposal.decided_at
-    goal_events = list(goal_events_query.order_by("-created_at", "-pk"))
+    goal_events = list(
+        goal_events_query.order_by("-created_at", "-pk")[:history_end]
+    )
     for event in goal_events:
         event.history_type = "goal_event"
         event.history_timestamp = event.created_at
@@ -612,9 +642,7 @@ def parent_dashboard(request):
         key=lambda entry: (entry.history_timestamp, entry.pk),
         reverse=True,
     )
-    ledger_page = Paginator(history_entries, 10).get_page(
-        request.GET.get("history_page", 1)
-    )
+    ledger_page.object_list = history_entries[history_start:history_end]
     task_source_ids = [
         entry.source_id
         for entry in ledger_page.object_list
