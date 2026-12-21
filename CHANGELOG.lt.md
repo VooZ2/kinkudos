@@ -5,6 +5,27 @@ Visi reikšmingi projekto pakeitimai dokumentuojami šiame faile.
 Formatas paremtas „Keep a Changelog“, o versijoms naudojama `YY.FEATURE.FIX`
 schema.
 
+## [26.10.1] - 2026-12-22
+
+### Pakeista
+
+- Pagerintas teksto kontrastas esamose temose, užduočių paieškos pasiūlymus
+  galima valdyti klaviatūra, o animacijos atsižvelgia į sumažinto judesio
+  nuostatą.
+- Prie tėvų veiksmų mygtukų įtraukta vaiko ir prašymo informacija ekrano
+  skaitytuvams; tėvų istorijai įkeliami tik pasirinkto puslapio įrašai.
+
+### Pataisyta
+
+- Mažuose ekranuose pridėta vietos po vaiko puslapio turiniu, kad fiksuoti
+  veiksmų mygtukai jo neuždengtų.
+
+### Saugumas
+
+- SMTP jungtys naudoja kiekvieno ryšio metu patvirtintus IP adresus, todėl DNS
+  atsakymo pakeitimas tarp patikros ir prisijungimo neperadresuoja siuntimo.
+  TLS sertifikatas toliau tikrinamas pagal sukonfigūruotą serverio vardą.
+
 ## [26.10.0] - 2026-12-20
 
 ### Pridėta
