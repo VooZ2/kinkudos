@@ -14,6 +14,7 @@ schema.
   nuostatą.
 - Prie tėvų veiksmų mygtukų įtraukta vaiko ir prašymo informacija ekrano
   skaitytuvams; tėvų istorijai įkeliami tik pasirinkto puslapio įrašai.
+- Vaikai dabar mato visą savo asmeninę istoriją.
 
 ### Pataisyta
 

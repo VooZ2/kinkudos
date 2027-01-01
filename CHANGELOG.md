@@ -11,6 +11,7 @@ Keep a Changelog and versions use `YY.FEATURE.FIX`.
   task search suggestions, and honored reduced-motion preferences.
 - Added child and request context to parent decision labels for assistive
   technology and limited parent history loading to the selected page.
+- Children can now see their complete personal history.
 
 ### Fixed
 
