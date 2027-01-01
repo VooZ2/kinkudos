@@ -133,7 +133,7 @@ def child_dashboard(request):
     )
     for goal in goals:
         goal.has_pending_completion = goal.pk in pending_goal_ids
-    ledger_entries = list(child.ledger_entries.select_related("actor").all()[:5])
+    ledger_entries = list(child.ledger_entries.select_related("actor").all())
     task_claims_by_id = {
         claim.pk: claim
         for claim in child.task_claims.filter(
@@ -204,7 +204,7 @@ def child_dashboard(request):
             decided_at__isnull=False,
         )
         .select_related("decided_by", "task")
-        .order_by("-decided_at", "-pk")[:5]
+        .order_by("-decided_at", "-pk")
     )
     for task_claim in rejected_task_decisions:
         task_claim.history_type = "task_decision"
@@ -215,7 +215,7 @@ def child_dashboard(request):
             decided_at__isnull=False,
         )
         .select_related("decided_by", "reward")
-        .order_by("-decided_at", "-pk")[:5]
+        .order_by("-decided_at", "-pk")
     )
     for reward_request in rejected_reward_decisions:
         reward_request.history_type = "reward_decision"
@@ -223,7 +223,7 @@ def child_dashboard(request):
     goal_events = list(
         SavingsGoalEvent.objects.filter(goal__child=child)
         .select_related("goal", "actor")
-        .order_by("-created_at", "-pk")[:5]
+        .order_by("-created_at", "-pk")
     )
     for event in goal_events:
         event.history_type = "goal_event"
@@ -237,7 +237,7 @@ def child_dashboard(request):
         ],
         key=lambda entry: (entry.history_timestamp, entry.pk),
         reverse=True,
-    )[:5]
+    )
     pending_task_ids = set(
         child.task_claims.filter(
             status__in=[RequestStatus.PENDING, RequestStatus.NEEDS_CHANGES]

@@ -271,7 +271,7 @@ class AccessAndWorkflowTests(TestCase):
         self.assertEqual(notify.call_count, 1)
         self.assertEqual(Reward.objects.filter(title="Cinema").count(), 1)
 
-    def test_child_dashboard_shows_only_five_latest_history_entries(self):
+    def test_child_dashboard_shows_all_personal_history_entries(self):
         for index in range(7):
             post_ledger_entry(
                 child=self.child_one,
@@ -283,9 +283,9 @@ class AccessAndWorkflowTests(TestCase):
 
         response = self.login_child(self.child_one, "1234")
 
-        self.assertEqual(len(response.context["ledger"]), 5)
+        self.assertEqual(len(response.context["ledger"]), 7)
         self.assertContains(response, "First child action 6")
-        self.assertNotContains(response, "First child action 0")
+        self.assertContains(response, "First child action 0")
 
     def test_child_must_choose_a_world_on_first_sign_in(self):
         self.child_one.theme = "neutral"
