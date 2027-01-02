@@ -23,6 +23,7 @@ schema.
 
 ### Saugumas
 
+- Pillow atnaujinta iki 13.1.0, taip ištaisant CVE-2026-137940.
 - SMTP jungtys naudoja kiekvieno ryšio metu patvirtintus IP adresus, todėl DNS
   atsakymo pakeitimas tarp patikros ir prisijungimo neperadresuoja siuntimo.
   TLS sertifikatas toliau tikrinamas pagal sukonfigūruotą serverio vardą.

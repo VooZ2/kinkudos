@@ -20,6 +20,7 @@ Keep a Changelog and versions use `YY.FEATURE.FIX`.
 
 ### Security
 
+- Updated Pillow to 13.1.0 to address CVE-2026-137940.
 - Pinned SMTP connections to addresses validated for each connection, preventing
   DNS rebinding between validation and delivery while preserving hostname-based
   TLS certificate verification.
