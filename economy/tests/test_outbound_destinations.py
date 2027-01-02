@@ -1,10 +1,11 @@
 import ipaddress
 import socket
-from unittest.mock import patch
+from unittest.mock import MagicMock, patch
 
 from django.core.exceptions import ValidationError
 from django.test import SimpleTestCase, override_settings
 
+from economy.email_backend import EmailBackend
 from economy.email_config import verify_smtp
 from economy.net import require_global_destination
 
@@ -32,25 +33,38 @@ class OutboundDestinationPolicyTests(SimpleTestCase):
             require_global_destination("smtp.internal.test", 587)
 
     @override_settings(SMTP_ALLOW_PRIVATE_DESTINATIONS=True)
-    @patch(
-        "economy.net.socket.getaddrinfo",
-        return_value=_addrinfo("10.0.0.5"),
-    )
-    @patch("economy.email_config.smtplib.SMTP")
-    def test_smtp_private_escape_hatch_allows_lan_host(self, smtp_class, _getaddrinfo):
-        client = smtp_class.return_value.__enter__.return_value
-        verify_smtp(
-            {
-                "host": "smtp.lan.test",
-                "port": 587,
-                "security": "tls",
-                "username": "user",
-                "password": "pass",
-            }
+    def test_smtp_private_escape_hatch_allows_lan_host(self):
+        with (
+            patch(
+                "economy.email_config.require_global_destination",
+                return_value=[ipaddress.ip_address("10.0.0.5")],
+            ) as check_destination,
+            patch("economy.email_config.socket.create_connection"),
+            patch(
+                "economy.email_config._PinnedSMTP.getreply",
+                return_value=(220, b"ready"),
+            ),
+            patch("economy.email_config._PinnedSMTP.starttls") as starttls,
+            patch("economy.email_config._PinnedSMTP.login") as login,
+            patch("economy.email_config._PinnedSMTP.__exit__", return_value=False),
+        ):
+            verify_smtp(
+                {
+                    "host": "smtp.lan.test",
+                    "port": 587,
+                    "security": "tls",
+                    "username": "user",
+                    "password": "pass",
+                }
+            )
+
+        check_destination.assert_called_once_with(
+            "smtp.lan.test",
+            587,
+            allow_private=True,
         )
-        smtp_class.assert_called_once()
-        client.starttls.assert_called_once()
-        client.login.assert_called_once_with("user", "pass")
+        starttls.assert_called_once()
+        login.assert_called_once_with("user", "pass")
 
     @override_settings(SMTP_ALLOW_PRIVATE_DESTINATIONS=False)
     @patch(
@@ -58,7 +72,7 @@ class OutboundDestinationPolicyTests(SimpleTestCase):
         return_value=_addrinfo("169.254.169.254"),
     )
     def test_smtp_verify_blocks_link_local_metadata_targets(self, _getaddrinfo):
-        with self.assertRaises(ValueError):
+        with self.assertRaises(OSError):
             verify_smtp(
                 {
                     "host": "metadata.example.test",
@@ -68,6 +82,79 @@ class OutboundDestinationPolicyTests(SimpleTestCase):
                     "password": "pass",
                 }
             )
+
+    @override_settings(SMTP_ALLOW_PRIVATE_DESTINATIONS=False)
+    @patch(
+        "economy.email_config.require_global_destination",
+        return_value=[ipaddress.ip_address("8.8.8.8")],
+    )
+    @patch("economy.email_config.socket.create_connection")
+    def test_smtp_send_connects_to_the_checked_address(self, create_connection, _check):
+        connection_class = EmailBackend(
+            host="smtp.example.test",
+            port=587,
+            username="user",
+            password="pass",
+            use_tls=False,
+        ).connection_class
+        with patch.object(connection_class, "getreply", return_value=(220, b"ready")):
+            connection_class(
+                "smtp.example.test",
+                587,
+                local_hostname="kin.example.test",
+                timeout=15,
+            )
+        create_connection.assert_called_once_with(("8.8.8.8", 587), 15, None)
+
+    @override_settings(SMTP_ALLOW_PRIVATE_DESTINATIONS=False)
+    @patch(
+        "economy.email_config.require_global_destination",
+        side_effect=ValueError("private destination"),
+    )
+    def test_smtp_backend_rejects_a_destination_before_connecting(self, _check):
+        backend = EmailBackend(
+            host="smtp.example.test",
+            port=587,
+            username="user",
+            password="pass",
+            use_tls=False,
+        )
+        with self.assertRaises(OSError):
+            backend.open()
+
+    @patch(
+        "economy.email_config.require_global_destination",
+        return_value=[ipaddress.ip_address("8.8.8.8")],
+    )
+    @patch("economy.email_config.socket.create_connection")
+    def test_smtp_ssl_preserves_hostname_for_certificate_validation(
+        self,
+        create_connection,
+        _check,
+    ):
+        context = MagicMock()
+        context.wrap_socket.return_value = object()
+        connection_class = EmailBackend(
+            host="smtp.example.test",
+            port=465,
+            username="user",
+            password="pass",
+            use_tls=False,
+            use_ssl=True,
+        ).connection_class
+        with patch.object(connection_class, "getreply", return_value=(220, b"ready")):
+            connection_class(
+                "smtp.example.test",
+                465,
+                local_hostname="kin.example.test",
+                timeout=15,
+                context=context,
+            )
+        create_connection.assert_called_once_with(("8.8.8.8", 465), 15, None)
+        context.wrap_socket.assert_called_once_with(
+            create_connection.return_value,
+            server_hostname="smtp.example.test",
+        )
 
 
 class PushDestinationResolutionTests(SimpleTestCase):

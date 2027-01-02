@@ -135,7 +135,7 @@ class FinalReviewTests(TestCase):
 
     def test_mobile_feedback_summary_is_compact_and_left_aligned(self):
         css = (ROOT / "static/css/app.css").read_text(encoding="utf-8")
-        mobile_feedback = css[css.index(".feedback-summary {", css.index("@media (max-width: 720px)")) :]
+        mobile_feedback = css[css.index(".feedback-summary {", css.index("@media (max-width: 760px)")) :]
         mobile_feedback = mobile_feedback[: mobile_feedback.index(".feedback-actions {", mobile_feedback.index(".feedback-summary {"))]
         self.assertIn("display: grid", mobile_feedback)
         self.assertIn("padding: 14px 16px", mobile_feedback)
@@ -164,7 +164,7 @@ class FinalReviewTests(TestCase):
         self.assertIn(".notice-block.notice-warning", css)
         self.assertIn(".notice-block.notice-danger", css)
         pending_css = css[css.index(".pending-empty-state") : css.index(".empty-panel")]
-        self.assertIn("color: var(--success)", pending_css)
+        self.assertIn("color: var(--success-text)", pending_css)
         self.assertIn(".pending-empty-state .action-icon", pending_css)
         self.assertIn(".pending-empty-state[hidden] { display: none; }", pending_css)
         self.assertIn(".goal-manage-heading { grid-column: 1 / -1; }", css)
@@ -440,7 +440,7 @@ class FinalReviewTests(TestCase):
     def test_mobile_footer_has_compact_labels_and_dynamic_version(self):
         response = self.parent_response()
         self.assertContains(response, 'class="footer-release"', html=False)
-        self.assertContains(response, "v26.10.0")
+        self.assertContains(response, "v26.10.1")
         self.assertContains(response, 'class="footer-docs-short">Docs', html=False)
         css = (ROOT / "static/css/app.css").read_text(encoding="utf-8")
         self.assertIn(".footer-product, .footer-docs-long { display: none; }", css)

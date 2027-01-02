@@ -8,10 +8,12 @@ from django.utils import timezone
 from economy.models import (
     BirthDateChangeRequest,
     ChildProfile,
+    GoalCompletionRequest,
     LedgerKind,
     RequestStatus,
     Reward,
     RewardRequest,
+    SavingsGoal,
     Task,
     TaskClaim,
 )
@@ -134,12 +136,49 @@ class ParentWorkflowTests(TestCase):
             self.parent,
         )
 
+    def test_pending_task_action_names_include_the_child_and_task(self):
+        task = Task.objects.create(title="Read a book", reward=10)
+        TaskClaim.objects.create(
+            child=self.child,
+            task=task,
+            task_title=task.title,
+            reward_snapshot=task.reward,
+            status=RequestStatus.PENDING,
+        )
+        self.client.force_login(self.parent)
+        response = self.client.get(reverse("parent_dashboard"))
+        self.assertContains(response, 'aria-label="Approve: Child — Read a book"')
+        self.assertContains(
+            response,
+            'aria-label="Ask to improve: Child — Read a book"',
+        )
+        self.assertContains(response, 'aria-label="Reject: Child — Read a book"')
+
+    def test_pending_goal_and_birthday_actions_include_context(self):
+        goal = SavingsGoal.objects.create(
+            child=self.child,
+            title="New bike",
+            target_amount=100,
+        )
+        GoalCompletionRequest.objects.create(goal=goal)
+        BirthDateChangeRequest.objects.create(
+            child=self.child,
+            requested_birth_date=date(2018, 7, 29),
+            status=RequestStatus.PENDING,
+        )
+        self.client.force_login(self.parent)
+        response = self.client.get(reverse("parent_dashboard"))
+        self.assertContains(response, 'aria-label="Complete goal: Child — New bike"')
+        self.assertContains(response, 'aria-label="Keep active: Child — New bike"')
+        self.assertContains(response, 'aria-label="Approve birthday change: Child"')
+        self.assertContains(response, 'aria-label="Reject birthday change: Child"')
+
     def test_authenticated_header_uses_logo_and_footer_version(self):
         self.client.force_login(self.parent)
         response = self.client.get(reverse("parent_dashboard"))
         self.assertContains(response, 'class="brand-mark brand-logo"', html=False)
         self.assertContains(response, 'class="footer-product">KinKudos · ', html=False)
-        self.assertContains(response, "v26.10.0")
+        self.assertContains(response, "v26.10.1")
         self.assertNotContains(response, 'class="app-version"', html=False)
 
     def test_reward_approval_uses_task_decision_icons(self):
@@ -161,8 +200,8 @@ class ParentWorkflowTests(TestCase):
         )
         self.assertIn('href="#icon-circle-check"', fragment)
         self.assertIn('href="#icon-circle-xmark"', fragment)
-        self.assertIn('aria-label="Approve"', fragment)
-        self.assertIn('aria-label="Reject"', fragment)
+        self.assertIn('aria-label="Approve: Child — Reward"', fragment)
+        self.assertIn('aria-label="Reject: Child — Reward"', fragment)
 
     def test_account_creation_actions_use_short_lithuanian_labels(self):
         self.client.cookies["django_language"] = "lt"

@@ -480,7 +480,9 @@ file under `secrets/`, never in the database, logs, or repository. SMTP
 verification resolves the configured host and, by default, refuses
 non-global destinations (private, loopback, link-local). Self-hosted LAN
 SMTP requires an explicit `KINKUDOS_SMTP_ALLOW_PRIVATE_DESTINATIONS=true`
-escape hatch.
+escape hatch. Verification and later mail delivery pin each connection to an
+address resolved and checked for that connection; SSL/TLS certificate checks
+continue to use the configured hostname.
 
 ## Versioning
 MIT license, calendar-based `YY.FEATURE.FIX` versioning, and `main` must always

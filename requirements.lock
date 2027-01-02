@@ -15,7 +15,7 @@ gunicorn==27.0.1
 http_ece==1.2.1
 idna==3.21
 multidict==7.2.1
-pillow==13.0.0
+pillow==13.1.0
 pillow_heif==1.9.0
 propcache==0.5.4
 py-vapid==1.9.6

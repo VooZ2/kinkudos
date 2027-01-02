@@ -1,6 +1,6 @@
 [project]
 name = "kinkudos"
-version = "26.10.0"
+version = "26.10.1"
 description = "Self-hosted family tasks, points, and rewards PWA"
 readme = "README.md"
 requires-python = ">=3.12"
@@ -11,7 +11,7 @@ dependencies = [
   "argon2-cffi==25.1.0",
   "cryptography==51.0.1",
   "gunicorn==27.0.1",
-  "Pillow==13.0.0",
+  "Pillow==13.1.0",
   "pillow-heif==1.9.0",
   "pywebpush==2.5.0",
   "whitenoise==6.12.0",
